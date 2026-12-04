@@ -216,6 +216,8 @@ The basis for confirming station names is the Seoul Metro public data and the re
 
 ## Representative changes
 
+> Pre-v4 record: the old states S01–S16 and their names below were abolished in the v4 canon (canon 2.10). They remain only to link stable IDs. The current factions are the Government, the Free Cities, and the Arc.
+
 | ID | Previous name | Changed name | Representative anchor |
 | --- | --- | --- | --- |
 | S01 | Yeoui-Sinjeong Floodgate Government | Yeongdeungpo Floodgate Government | Yeongdeungpo |
@@ -279,6 +281,8 @@ Players can find the names of states, organizations, and strongholds they see in
 역명 확인 기준은 서울교통공사 공개 데이터와 저장소의 역 그래프다. 서울교통공사 관할 밖의 외부전구는 실제 지역명을 사용한다.
 
 ## 대표 변경
+
+> v4 이전 기록: 아래 S01–S16 옛 국가와 그 이름은 v4 정본에서 폐지됐다(정본 2.10). 안정 ID 연결을 위해서만 남긴다. 현재 세력은 정부·자유도시들·아크 셋이다.
 
 | ID | 이전 명칭 | 변경 명칭 | 대표 앵커 |
 | --- | --- | --- | --- |
@@ -6941,7 +6945,7 @@ The current design version is the SP-1.0.0 single-player build. Actions, titles,
 
 《Seoul Metro Dynasties》 is a character-driven grand strategy RPG that uses the subway network of **post-collapse Seoul** as the framework for territory, logistics, survival, and legitimacy. The collapse began with the Great Blackout around 2026, and that night is recorded in the prologue. The game is set in 2126 CE, a century later. The order the campaign depicts is a line society split by what people watch over and by faith. The player is a nobody. Being a nobody is only one rooting path. Follow the [Online User Journey](/gdd/design/online-user-journey/) for the full sequence. Starting with a small party, you move between stations and lines, building livelihood, relationships, rank, and influence within factions.
 
-v4 canon: there are three factions, the Government (President Kim Yeongyu), the Free Cities (Chair of the Board I Ilseop), and the Arc (Hierophant Go Ye-jin). All three share one rank skeleton set by the number of station masters below a person (Station Master, Headquarters Chief, Bureau Director or Bishop or Cooperative Head, Commissioner or Cardinal or Director). The deeper underground people live, the higher their class, and anyone who crosses to another faction falls to the lowest class. Details are in [Power Structure section 3.0](/gdd/rules/power-and-institutions/).
+v4 canon: there are three factions, the Government (Kim Yeongyu, leading candidate for the vacant presidency), the Free Cities (Chair of the Board I Ilseop), and the Arc (Hierophant Go Ye-jin). All three share one rank skeleton set by the number of station masters below a person (Station Master, Headquarters Chief, Bureau Director or Bishop or Cooperative Head, Commissioner or Cardinal or Director). The deeper underground people live, the higher their class, and anyone who crosses to another faction falls to the lowest class. Details are in [Power Structure section 3.0](/gdd/rules/power-and-institutions/).
 
 In combat, each individual soldier''s attack is resolved by weapon, armor, combat skill, physical condition, and mood. Before engagement, the player deploys squads and directs movement, attack targets, fire, and ambushes, but gives no new orders to squads in melee engagement. Retreat is a battle-wide command. Characters aim for natural, realistic proportions, restrained expressions, and low-saturation flat colors, outlines, and hatching. Livelihood, subsistence, production, logistics, marriage, diplomacy, technology transfer, and mobilization are within the design scope of being linked through the same characters and world time, and are not yet implemented.
 
@@ -7045,7 +7049,7 @@ Generated art slots are not yet connected to the runtime screens. Approving and 
 
 《서울:전국》은 아포칼립스 이후 **후세 서울**의 지하철망을 영토·물류·생존·정통성의 골격으로 삼는 인물 중심 대전략 RPG입니다. 약 2026년 대정전으로 붕괴가 시작됐고, 그 밤은 프롤로그에 적혀 있습니다. 게임의 배경은 그로부터 한 세기가 지난 서기 2126입니다. 캠페인이 그리는 질서는 사람이 지켜보는 일과 신앙이 갈라진 노선 사회입니다. 플레이어는 무명 인물입니다. 무명은 착생 갈래 하나다. 전체 순서는 [온라인 유저 여정](/gdd/design/online-user-journey/)을 따른다. 소규모 파티로 시작해 역과 노선을 오가며 생업, 관계, 직위와 세력 내 영향력을 쌓습니다.
 
-v4 정본: 세력은 정부(대통령 김연규), 자유도시들(이사회장 이일섭), 아크(교주 고예진) 셋이다. 세 세력은 산하 역장 수로 정하는 같은 계급 골격(역장, 본부장, 국장·주교·조합장, 청장·추기경·이사)을 쓴다. 지하로 깊이 살수록 상류이고, 다른 세력으로 넘어간 사람은 최하층민이 된다. 상세는 [권력 구조 3.0절](/gdd/rules/power-and-institutions/)에 있다.
+v4 정본: 세력은 정부(대통령 공석, 유력 후보 김연규), 자유도시들(이사회장 이일섭), 아크(교주 고예진) 셋이다. 세 세력은 산하 역장 수로 정하는 같은 계급 골격(역장, 본부장, 국장·주교·조합장, 청장·추기경·이사)을 쓴다. 지하로 깊이 살수록 상류이고, 다른 세력으로 넘어간 사람은 최하층민이 된다. 상세는 [권력 구조 3.0절](/gdd/rules/power-and-institutions/)에 있다.
 
 전투는 병사 한 사람 한 사람의 공격을 무기·방어구·전투 기술·몸 상태·기분으로 판정한다. 플레이어는 교전 전에 분대를 배치하고 이동·공격 대상·사격·매복을 지시하며 근접 교전에 들어간 분대에는 새 명령을 내리지 않는다. 후퇴는 전투 전체 명령이다. 인물은 자연·실사풍 비례, 절제된 표정과 낮은 채도의 평면 색·외곽선·해칭을 목표로 한다. 생활·생계·생산·물류·혼인·외교·기술 전승·동원은 같은 인물과 세계 시간으로 연결하는 설계 범위이며 구현 완료는 아니다.
 
@@ -7455,7 +7459,7 @@ Layers can be mixed even within a single sentence. Use the common name of equipm
 - Keep the display names for competence, proficiency, traits, and body-part status distinct in meaning. Do not group individual combat skill, unit deployment, production work, and administrative authority under the same name or suffix system.
 
 - The faction names are the Government, the Free Cities (one city is a Free City), and the Arc. The Free Cities have no confederation name. The Arc is always written as the Arc and is not translated into another word.
-- The President of the Government is Kim Yeongyu.
+- The presidency of the Government is vacant at the opening; Kim Yeongyu is the leading candidate.
 - v4 rank names use real Korean titles, and no new words are coined. English renderings: Station Master, Headquarters Chief, Bureau Director, Commissioner, President, Bishop, Cardinal, Hierophant, Cooperative Head, Director, Chair of the Board.
 - Weapon and equipment codes follow `<faction>-<family><tier>-<serial>` (for example `G-V4-01`). Screens show the Korean name, and the code is used only as a data identifier.
 
@@ -7567,7 +7571,7 @@ Before adding a new term, ask the following.
 - 역량·숙련·특성·부위 상태의 표시명은 각각의 의미를 구분한다. 개인 전투 기량, 부대 배치, 생산 작업과 행정 권한을 같은 이름이나 접미사 체계로 묶지 않는다.
 
 - 세력 이름은 정부, 자유도시들(도시 하나는 자유도시), 아크다. 자유도시들에는 연합 이름이 없다. 아크는 ''아크''로 적고 다른 말로 옮기지 않는다.
-- 정부 대통령은 김연규다.
+- 정부 대통령직은 개막 시점 공석이고 김연규가 유력 후보다.
 - v4 계급 이름은 실제 한국어 직함을 쓰고 새 말을 만들지 않는다. 영문 표기는 역장 Station Master, 본부장 Headquarters Chief, 국장 Bureau Director, 청장 Commissioner, 대통령 President, 주교 Bishop, 추기경 Cardinal, 교주 Hierophant, 조합장 Cooperative Head, 이사 Director, 이사회장 Chair of the Board다.
 - 무기·장비 코드는 `<세력>-<계열><단계>-<일련>`을 따른다(예: `G-V4-01`). 화면에는 한국어 이름을 보이고 코드는 데이터 식별자로만 쓴다.
 
@@ -9727,7 +9731,7 @@ External product source: https://github.com/islee23520/seoul-dengoku/tree/main (
 
 ## 3.0 The Three Factions and the Station Master Ladder (v4 canon)
 
-v4 canon (owner decision, 2026-11-16): Seoul has three factions, the Government, the Free Cities, and the Arc. This section takes precedence over sections 3.1 to 3.6 below, over SP-1.0.0, and over older state and title descriptions elsewhere in the GDD. The leaders are President Kim Yeongyu of the Government, Chair of the Board I Ilseop of the Free Cities, and Hierophant Go Ye-jin of the Arc. The three factions share one rank skeleton, and rank is set by the number of station masters under a person. A station means a subway station together with the fortified surface area above it.
+v4 canon (owner decision, 2026-11-16): Seoul has three factions, the Government, the Free Cities, and the Arc. This section takes precedence over sections 3.1 to 3.6 below, over SP-1.0.0, and over older state and title descriptions elsewhere in the GDD. The leaders are Kim Yeongyu of the Government (leading candidate for the vacant presidency), Chair of the Board I Ilseop of the Free Cities, and Hierophant Go Ye-jin of the Arc. The three factions share one rank skeleton, and rank is set by the number of station masters under a person. A station means a subway station together with the fortified surface area above it.
 
 | Station masters under the holder | Government | Arc | Free Cities |
 | --- | --- | --- | --- |
@@ -9735,7 +9739,7 @@ v4 canon (owner decision, 2026-11-16): Seoul has three factions, the Government,
 | 2 to 4 | Headquarters Chief | Headquarters Chief | Headquarters Chief |
 | 5 to 9 | Bureau Director | Bishop | Cooperative Head |
 | 10 or more (total station masters below) | Commissioner | Cardinal | Director |
-| Top | President (Kim Yeongyu) | Hierophant (Go Ye-jin) | Chair of the Board (I Ilseop) |
+| Top | President (vacant at the opening; leading candidate Kim Yeongyu) | Hierophant (Go Ye-jin) | Chair of the Board (I Ilseop) |
 
 - The ten-station tier counts the total number of station masters below a person, regardless of how many headquarters chiefs they lead.
 - Informal standing among headquarters chiefs is set by the number of station masters they lead and by the value of their stations.
@@ -9821,7 +9825,7 @@ CK3 reference only: depth-verification-20261027.md:1871-1875 confirms, for the c
 
 ## 3.0 세 세력과 역장 계층 (v4 정본)
 
-v4 정본(소유자 확정 2026-11-16): 서울의 세력은 정부, 자유도시들, 아크 셋이다. 이 절은 아래 3.1~3.6절, SP-1.0.0과 다른 GDD 문서의 옛 국가·직함 서술보다 우선한다. 지도자는 정부 대통령 김연규, 자유도시들 이사회장 이일섭, 아크 교주 고예진이다. 세 세력은 같은 계급 골격을 쓰고, 계급은 산하에 둔 역장 수로 정한다. ''역''은 지하철역과 그 위 지상 성채 영역을 함께 이른다.
+v4 정본(소유자 확정 2026-11-16): 서울의 세력은 정부, 자유도시들, 아크 셋이다. 이 절은 아래 3.1~3.6절, SP-1.0.0과 다른 GDD 문서의 옛 국가·직함 서술보다 우선한다. 지도자는 정부 김연규(공석 대통령직의 유력 후보), 자유도시들 이사회장 이일섭, 아크 교주 고예진이다. 세 세력은 같은 계급 골격을 쓰고, 계급은 산하에 둔 역장 수로 정한다. ''역''은 지하철역과 그 위 지상 성채 영역을 함께 이른다.
 
 | 산하 역장 수 | 정부 | 아크 | 자유도시 |
 | --- | --- | --- | --- |
@@ -88477,7 +88481,7 @@ The methods below are the starting settings recorded in the existing design. Do 
 
 | Faction | Recorded Method | Detailed Inputs Needed |
 | --- | --- | --- |
-| Government | The President is at the top (currently Kim Yeongyu). The President appoints commissioners | Presidential succession procedure (undecided), check of the appointee station master count, vacancy proxies |
+| Government | The President is at the top (vacant at the opening; leading candidate Kim Yeongyu). The President appoints commissioners | Presidential succession procedure (undecided), check of the appointee station master count, vacancy proxies |
 | Arc | The Hierophant is at the top (Go Ye-jin). The Hierophant ordains cardinals | Succession procedure for the Hierophant (undecided), check of ordination candidates, vacancy proxies |
 | Free Cities | The Chair of the Board is at the top (held by the I Ilseop family for generations). The board appoints directors | Board composition and voting, succession to the chair (undecided), vacancy proxies |
 | Lower tiers common to all three factions | Station Master, Headquarters Chief, and Bureau Director (Bishop, Cooperative Head) follow the number of station masters below | Recalculation of tier when station ownership changes, record of station value |
@@ -88557,7 +88561,7 @@ The following are proposals before adoption. Do not treat any alternative as app
 | --- | --- | --- | --- | --- |
 | Candidacy, election, quorum, ties, and ratification by state | The institutional officer confirms an eligible person as a leader with a documented basis | Only the name of the starting method exists, and election details are undecided | For the elective type, confirm by a registered electoral roll and ratification, or confirm by council agreement; for a tie, confirm after a revote or arbitration by the ratifying body | Is it ensured that no leader without a basis arises from ties, candidate exhaustion, or missing votes? |
 | Heredity and Family Law | Check lineage and eligibility for public office separately | Marriage, adoption, order of eligible children, and exceptions are undecided by state | Follow the order of eligible lineage, but require ratification, or independent ratification after a house nomination | Even if the new body and the leader are the same, is there an independent basis? Is nothing inherited by a relationship notation alone? |
-| Standards League·Agwansa | Connect the roles of multiple bodies consistently | Connection between the apprentice lineage and the council, and the order for dual vacancies, are undecided | Restrict candidates by apprentice lineage, then use council election or lineage recommendation plus council ratification; for dual authority, use independent acting roles or joint ratification | Does a vacancy in one seat avoid automatically absorbing the authority of another seat? |
+| Apprentice-lineage and council dual bodies | Connect the roles of multiple bodies consistently | Connection between the apprentice lineage and the council, and the order for dual vacancies, are undecided | Restrict candidates by apprentice lineage, then use council election or lineage recommendation plus council ratification; for dual authority, use independent acting roles or joint ratification | Does a vacancy in one seat avoid automatically absorbing the authority of another seat? |
 | Acting Role and Regency | Distinguish vacancy duties from assisting the existing leader | Registering party, scope changes, revocation, and duration are undecided | Maintain only the pre-registered scope, or change the scope by a separate, lawful institutional decision | Does it block unregistered persons and out-of-scope requests? |
 | Legitimacy | Shows the grounds for ratification, cooperation, and disputes | Facts, figures, and thresholds to record are undecided | Display only event records of ratifications and disputes, or add separately approved figures and fixed classifications | Does a change in personal support leave the fixed thresholds themselves unchanged? |
 | Title, Ratification, and War Effects | Links D10''s judgment of rights and beneficiaries, D16''s casus belli and war termination, and D17''s negotiation and settlement | Actual titles, territories, superior contracts, ratifying bodies, and detailed termination effects are undecided | Confirm the right through an institution''s recognition document, or ratify separately after the parties agree | Does it distinguish the attacker from the beneficiary and terminate only the casus belli that remains valid? |
@@ -88648,7 +88652,7 @@ There are no approved numbers for legitimacy scores, exam scores, quorums, actin
 
 | 세력 | 적힌 방식 | 필요한 상세 입력 |
 | --- | --- | --- |
-| 정부 | 대통령이 최상단이다(현재 김연규). 청장은 대통령이 임명한다 | 대통령 승계 절차(미정), 임명 대상의 산하 역장 수 확인, 공석 대행 |
+| 정부 | 대통령이 최상단이다(개막 시점 공석, 유력 후보 김연규). 청장은 대통령이 임명한다 | 대통령 승계 절차(미정), 임명 대상의 산하 역장 수 확인, 공석 대행 |
 | 아크 | 교주가 최상단이다(고예진). 추기경은 교주가 서품한다 | 교주 승계 절차(미정), 서품 대상 확인, 공석 대행 |
 | 자유도시들 | 이사회장이 최상단이다(이일섭 가문이 대대로 맡는다). 이사는 이사회가 임명한다 | 이사회 구성과 의결, 이사회장 승계(미정), 공석 대행 |
 | 세 세력 공통 하위 단계 | 역장·본부장·국장(주교·조합장)은 산하 역장 수로 정해진다 | 역 소유 변경 때 단계 재계산, 역의 가치 기록 |
@@ -88728,7 +88732,7 @@ There are no approved numbers for legitimacy scores, exam scores, quorums, actin
 | --- | --- | --- | --- | --- |
 | 국가별 후보·선출·정족수·동점·인준 | 제도 담당자가 적격자를 근거 있는 수장으로 확정 | 시작 방식 이름만 있고 선출 상세가 미정 | 선거형은 등록된 유권 명부와 인준으로 확정 또는 회의 합의로 확정; 동수는 재표결 또는 인준기관 중재 뒤 확정 | 동수·후보 소진·누락 표에서 근거 없는 수장이 생기지 않는가? |
 | 세습과 가족법 | 계보와 공직 자격을 따로 검사 | 혼인·양자·적격 자녀 순서·예외가 국가별 미정 | 적격 계보 순서를 따르되 인준 또는 가문 지명 후 독립 인준 | 새 몸과 수장이 같아도 독립 근거가 있는가? 관계 표기만으로 상속되지 않는가? |
-| 규격맹·아관사 | 복수 기구의 역할을 일관되게 연결 | 도제 계보와 평의회 연결·이원 공석 순서 미정 | 도제 계보로 후보를 제한하고 평의회 선출 또는 계보 추천과 평의회 인준; 이원 권한은 독립 대행 또는 공동 인준 | 한 자리 공석이 다른 자리 권한을 자동 흡수하지 않는가? |
+| 도제 계보·평의회 겸직 기구 | 복수 기구의 역할을 일관되게 연결 | 도제 계보와 평의회 연결·이원 공석 순서 미정 | 도제 계보로 후보를 제한하고 평의회 선출 또는 계보 추천과 평의회 인준; 이원 권한은 독립 대행 또는 공동 인준 | 한 자리 공석이 다른 자리 권한을 자동 흡수하지 않는가? |
 | 대행·섭정 | 공석 업무와 기존 수장 보조를 구별 | 등록 주체·범위 변경·해제·기간 미정 | 사전 등록 범위만 유지 또는 별도 적법한 기관 결정으로 범위를 변경 | 등록 없는 인물과 범위 밖 요청을 막는가? |
 | 정통성 | 인준·협조·분쟁의 근거를 보여 줌 | 기록할 사실·수치·문턱값 미정 | 인준과 분쟁의 사건 기록만 표시 또는 별도 승인된 수치·고정 분류를 추가 | 개인 지지 변화가 고정 문턱 자체를 바꾸지 않는가? |
 | 직함·인준·전쟁 효과 | D10의 권리·수혜자 판단, D16의 명분·전쟁 종결, D17의 협상·정산을 연결 | 실제 직함·영역·상위 계약·인준기관·세부 종결 효과 미정 | 기관의 인정 문서로 권리 확정 또는 당사자 합의 후 별도 인준 | 공격자와 수혜자를 구별하고 계속 유효한 명분만 종결하는가? |
@@ -89053,7 +89057,7 @@ Whether any action is permitted follows a fixed order of checks: **target existe
 
 **Recall (reversal of a contract)** — Requires all of an existing contract''s recall clause, evidence of breach, and a ratification procedure. If there is only an allegation of breach and no recall clause or procedure, no automatic recall is established. Recalling only the relic without revoking the delegation opens a betrayal issue.
 
-**Signing an appointment contract** — An appointment relationship is established not by a state-relations number but by a contract with signatories and clauses. A single line of the contract specifies the superior and subordinate titles, the proposer, signatory, and ratifier on each side, the distinction between attribution to the office and attribution to the person, and the clauses actually to be performed among water supply, passage, rations, escort, record ratification, and levy. The public faith is written down, and a hidden faith is kept only in the non-public ledger. Also specified are both sides'' culture keys, the ritual clauses actually to be attended, and one of automatic continuation, re-ratification, or termination for when a signatory dies or loses their post. A contract missing the public faith, culture key, or ritual calendar opens a re-ratification issue. The same goods cannot be bound to two contracts at once, nor the same relic placed in two shrines at once. A levy clause does not summon combat troops; it only determines to whom the mobilization roster, armory keys, and desertion ledger are opened. A contract that places a levy on merchant tradespeople is rejected. A station held directly by the chief is directly administered; a station given to a named subordinate stationmaster is delegated.
+**Signing an appointment contract** — An appointment relationship is established not by a state-relations number but by a contract with signatories and clauses. A single line of the contract specifies the superior and subordinate titles, the proposer, signatory, and ratifier on each side, the distinction between attribution to the office and attribution to the person, and the clauses actually to be performed among passage, rations, escort, record ratification, and levy. The public faith is written down, and a hidden faith is kept only in the non-public ledger. Also specified are both sides'' culture keys, the ritual clauses actually to be attended, and one of automatic continuation, re-ratification, or termination for when a signatory dies or loses their post. A contract missing the public faith, culture key, or ritual calendar opens a re-ratification issue. The same goods cannot be bound to two contracts at once, nor the same relic placed in two shrines at once. A levy clause does not summon combat troops; it only determines to whom the mobilization roster, armory keys, and desertion ledger are opened. A contract that places a levy on merchant tradespeople is rejected. A station held directly by the chief is directly administered; a station given to a named subordinate stationmaster is delegated.
 
 **Realm of the Central Record Culture** — In that realm, a grant is void if record ratification or relic inspection is missing. Even when it becomes void, the title is neither newly created nor passed to someone else.
 
@@ -89070,7 +89074,7 @@ Draft → authority/target check → recipient''s consent → ratification/appro
 
 ### 5.2 Change to the Rights Ledger 【Approved】
 
-Once ratification is recorded, that title identifier is removed from the grantor''s holdings and registered in the recipient''s list **under the same identifier**. No copy is created. Subordinate contracts, taxes/water supply/passage, and ritual obligations record the signatory and the succession policy. Buildings, institutional treasuries, public stockpiles, and unit command are not transferred automatically unless the inclusion of each is stated. Even included targets must satisfy the relevant ownership and transfer authority and contract. Taking over management, use, and command authority differs from transferring ownership, and without an actual rights input for the target, the transfer is not confirmed.
+Once ratification is recorded, that title identifier is removed from the grantor''s holdings and registered in the recipient''s list **under the same identifier**. No copy is created. Subordinate contracts, taxes/passage, and ritual obligations record the signatory and the succession policy. Buildings, institutional treasuries, public stockpiles, and unit command are not transferred automatically unless the inclusion of each is stated. Even included targets must satisfy the relevant ownership and transfer authority and contract. Taking over management, use, and command authority differs from transferring ownership, and without an actual rights input for the target, the transfer is not confirmed.
 
 The ledger of title holdings, rights, obligations, and superior contracts and the effective-control ledger are independent. The two ledgers display unrecovered stations, disputes, and occupants together. A claim to a title differs from holding the title, and a claim is not converted into a grant.
 
@@ -89096,7 +89100,7 @@ Whether a grant is permitted is determined only by the actual per-route checks i
 
 - Record the draft''s required inputs (grantor, recipient, state membership status, target title and version, grant authority, superior contract, rights, obligations, and term, ratifying body, and delivery conditions for relics, documents, and keys).
 - When rights change, record that the title was removed from the grantor''s holdings and registered to the recipient under the same title ID. No copies are made.
-- Record subordinate contracts and tax, water-supply, passage, and ritual obligations together with their signatories and succession policy.
+- Record subordinate contracts and tax, passage, and ritual obligations together with their signatories and succession policy.
 - Buildings, institutional vaults, public stockpiles, and unit commands whose inclusion is not explicitly stated are recorded as not transferred.
 - A delegation is stored together with its status (valid, suspended, expired, revoked), the event it is based on, and its scope.
 - Record the title-holding ledger and the effective-control ledger separately, and display unrecovered domains, disputes, and occupants together.
@@ -89315,7 +89319,7 @@ The grant cost, delegation duration, revocation deadline, number of subordinate 
 
 **회수(계약의 되돌림)** — 이미 있는 계약의 회수 조항, 위반 증거, 인준 절차를 모두 요구한다. 위반 주장만 있고 회수 조항·절차가 없으면 자동 회수가 성립하지 않는다. 위임을 철회하지 않은 채 유물만 회수하면 배신의 쟁점을 연다.
 
-**위임·임명 계약의 서명** — 임명 관계는 국가 관계 수치가 아니라 서명자와 조항을 가진 계약으로 성립한다. 계약 한 줄에는 상급·하급 직함, 양측 제안자·서명자·비준자, 직위 귀속과 인물 귀속의 구분, 급수·통행·배급·호송·기록 인준·소집 가운데 실제로 이행할 조항을 적는다. 공개 신앙을 적고 숨은 신앙은 비공개 원장에만 둔다. 양측 문화 키와 실제로 출석할 의례 조항, 서명자가 죽거나 직위를 잃을 때의 자동 유지·재비준·종료 가운데 하나를 함께 적는다. 공개 신앙·문화 키·의례 달력이 빠진 계약은 재비준 쟁점을 연다. 같은 물자를 두 계약에 동시에 묶거나 같은 유물을 두 사당에 동시에 둘 수 없다. 소집 조항은 전투 병력을 불러내지 않고 동원 명부·무기고 열쇠·탈영 장부를 누구에게 열지만 정한다. 상인 생업자에게 소집을 거는 계약은 거부된다. 수장이 직접 쥔 역은 직할, 이름 있는 산하 역장에게 준 역은 위임이다.
+**위임·임명 계약의 서명** — 임명 관계는 국가 관계 수치가 아니라 서명자와 조항을 가진 계약으로 성립한다. 계약 한 줄에는 상급·하급 직함, 양측 제안자·서명자·비준자, 직위 귀속과 인물 귀속의 구분, 통행·배급·호송·기록 인준·소집 가운데 실제로 이행할 조항을 적는다. 공개 신앙을 적고 숨은 신앙은 비공개 원장에만 둔다. 양측 문화 키와 실제로 출석할 의례 조항, 서명자가 죽거나 직위를 잃을 때의 자동 유지·재비준·종료 가운데 하나를 함께 적는다. 공개 신앙·문화 키·의례 달력이 빠진 계약은 재비준 쟁점을 연다. 같은 물자를 두 계약에 동시에 묶거나 같은 유물을 두 사당에 동시에 둘 수 없다. 소집 조항은 전투 병력을 불러내지 않고 동원 명부·무기고 열쇠·탈영 장부를 누구에게 열지만 정한다. 상인 생업자에게 소집을 거는 계약은 거부된다. 수장이 직접 쥔 역은 직할, 이름 있는 산하 역장에게 준 역은 위임이다.
 
 **중앙 기록 문화의 권역** — 그 권역에서는 기록 인준이나 유물 열람이 빠지면 그 수여는 무효다. 무효가 되어도 직함이 새로 생기거나 다른 사람에게 넘어가지 않는다.
 
@@ -89332,7 +89336,7 @@ The grant cost, delegation duration, revocation deadline, number of subordinate 
 
 ### 5.2 권리 원장의 변경 【승인】
 
-인준이 기록되면 그 직함 식별은 수여자의 보유 목록에서 빠지고 수령자 목록에 **같은 식별로** 등록된다. 사본은 생기지 않는다. 하위 계약·세금/급수/통행·의례 의무는 서명자와 승계 정책을 기록한다. 건물·기관 금고·공공 재고·부대 지휘는 각각 포함 여부를 명시하지 않으면 자동 이전하지 않는다. 포함된 대상도 해당 소유·이전 권한과 계약을 충족해야 한다. 관리·사용·지휘 권한의 인수와 소유권 이전은 다르며, 실제 대상의 권리 입력이 없으면 이전을 확정하지 않는다.
+인준이 기록되면 그 직함 식별은 수여자의 보유 목록에서 빠지고 수령자 목록에 **같은 식별로** 등록된다. 사본은 생기지 않는다. 하위 계약·세금/통행·의례 의무는 서명자와 승계 정책을 기록한다. 건물·기관 금고·공공 재고·부대 지휘는 각각 포함 여부를 명시하지 않으면 자동 이전하지 않는다. 포함된 대상도 해당 소유·이전 권한과 계약을 충족해야 한다. 관리·사용·지휘 권한의 인수와 소유권 이전은 다르며, 실제 대상의 권리 입력이 없으면 이전을 확정하지 않는다.
 
 직함 보유·권리·의무·상위 계약 원장과 실효 지배 원장은 독립한다. 두 원장은 미회복 영지·분쟁·점유자를 함께 표시한다. 직함에 대한 청구는 직함 보유와 다르고, 청구를 수여로 바꾸지 않는다.
 
@@ -89358,7 +89362,7 @@ The grant cost, delegation duration, revocation deadline, number of subordinate 
 
 - 초안의 필수 입력(수여자, 수령자, 국가 가입 상태, 대상 직함과 판본, 수여 권한, 상위 계약, 권리·의무·기간, 인준기관, 유물/문서/열쇠의 인도 조건)을 남긴다.
 - 권리 변경 시 수여자 보유 목록에서 제거하고 수령자에게 같은 직함 식별로 등록한 사실을 남긴다. 사본 없음.
-- 하위 계약·세금/급수/통행·의례 의무는 서명자와 승계 정책과 함께 기록한다.
+- 하위 계약·세금/통행·의례 의무는 서명자와 승계 정책과 함께 기록한다.
 - 포함 여부를 명시하지 않은 건물·기관 금고·공공 재고·부대 지휘는 이전하지 않은 사실로 남는다.
 - 위임은 상태(유효·정지·만료·회수)와 근거 사건·범위를 함께 저장한다.
 - 직함 보유 원장과 실효 지배 원장을 분리해 기록하고, 미회복 영지·분쟁·점유자를 함께 표시한다.
@@ -89472,7 +89476,7 @@ D11은 수여·임명·위임·회수와 위임·임명 계약의 골격을 소�
 
 ### 12.3 수여·위임·회수 계약
 
-실제 권한·기간·세금·급수·통행·의례 의무, 동의·인준, 위반 증거, 죽음·만료·충돌 정산과 인수·반환 조항은 미정이다. 계약 조항·증거·인준 절차 없이 무조건 회수를 만들지 않는다. 건물·금고·공공 재고·부대 각각의 소유·이전·관리·지휘 권리도 실제 입력을 기다린다. 포함 명시는 그 권한을 대신하지 않는다.
+실제 권한·기간·세금·통행·의례 의무, 동의·인준, 위반 증거, 죽음·만료·충돌 정산과 인수·반환 조항은 미정이다. 계약 조항·증거·인준 절차 없이 무조건 회수를 만들지 않는다. 건물·금고·공공 재고·부대 각각의 소유·이전·관리·지휘 권리도 실제 입력을 기다린다. 포함 명시는 그 권한을 대신하지 않는다.
 
 ### 12.4 전쟁·외교 정산
 
@@ -89573,7 +89577,7 @@ The already approved rules are these.
 - **Preservation of delegation.** When a deputy dies, the original holder''s right does not disappear. A vacancy does not take over that delegation.
 - **Per-effect marriage adjudication.** On death, detention, or loss of office, the contracts for each effect (alliance, property, confirmation, succession) are checked separately and sorted into maintained, terminated, or needing reconfirmation; they are not all terminated at once. If the applicable institution is undetermined, then formation and effects are also undetermined, not "no effect."
 - **War recheck.** When the leader of an ongoing war dies, the validity of the previously registered casus belli, the legal object of the right, and the beneficiary and exercise eligibility are rechecked first, and then the new responsible party is confirmed. In a claim-backed war, the approver and the beneficiary are distinguished, and the victory right goes to the eligible beneficiary. Personal promises and office promises are adjudicated item by item for maintenance, reratification, or termination, and succession is not used to erase debts, truces, or damage records. The rule for choosing the actual war-ending type after this check has not yet been decided.
-- **Names of starting successions.** In v4 the starting leaders are the tops of the three factions: the Government President (Kim Yeongyu), the Arc Hierophant (Go Ye-jin), and the Free Cities Chair of the Board (held by the I Ilseop family for generations). The ten-station tier (Commissioner, Cardinal, Director) is appointed. The succession method names of the old opening polities were retired in v4. Who elects, how many must gather, and what happens in a tie are not yet decided.
+- **Names of starting successions.** In v4 the starting leaders are the tops of the three factions: the Government''s leading presidential candidate (Kim Yeongyu), the Arc Hierophant (Go Ye-jin), and the Free Cities Chair of the Board (held by the I Ilseop family for generations). The ten-station tier (Commissioner, Cardinal, Director) is appointed. The succession method names of the old opening polities were retired in v4. Who elects, how many must gather, and what happens in a tie are not yet decided.
 
 There are no approved numbers for this domain. The formula for squad capacity, how weak an interim squad leader''s command is, the duration or threshold of detention, the score that decides succession, and the time limit for succession are not set, and this document does not create them. Succession, election, and death figures from other games are not Seoul''s numbers.
 
@@ -89764,7 +89768,7 @@ The items below are boundaries where the current rules cannot fix the outcome. E
 - **위임 보존.** 대리인이 죽어도 원 보유자의 권리는 사라지지 않는다. 공석이 그 위임을 대신하지 않는다.
 - **혼인 효과별 판정.** 사망·구금·관직 상실 때 동맹·재산·인준·후계 효과별 계약을 검사해 유지·종료·재인준을 나누며 일괄 종료하지 않는다. 적용 제도가 미정이면 성립과 효과도 미정이지, 효과 없음이 아니다.
 - **전쟁 재검사.** 진행 전쟁의 수장 사망은 먼저 등록된 명분의 유효·무효, 권리의 법적 대상과 수혜자·행사 자격을 다시 검사한 뒤 새 책임자를 확인한다. 주장 지원 전쟁에서는 승인자와 수혜자를 구분하고, 승리 권리는 적격한 수혜자에게 간다. 개인 약속과 직위 약속의 유지·재비준·종료를 항목별로 판정하며 계승을 이용해 빚·휴전·피해 기록을 지우지 않는다. 이 검사 뒤 실제 전쟁 종결 유형을 고르는 규칙은 아직 정해지지 않았다.
-- **시작 계승의 이름.** v4에서 시작 수장은 세 세력의 최상단이다. 정부 대통령(김연규), 아크 교주(고예진), 자유도시 이사회장(이일섭 가문이 대대로 맡는다). 10명 단계(청장·추기경·이사)는 임명제다. 옛 개막 정치체별 계승 방식 이름은 v4에서 폐기했다. 누가 뽑는지, 몇 명이 모여야 하는지, 동점이면 어떻게 되는지는 아직 정하지 않았다.
+- **시작 계승의 이름.** v4에서 시작 수장은 세 세력의 최상단이다. 정부 대통령(개막 시점 공석, 유력 후보 김연규), 아크 교주(고예진), 자유도시 이사회장(이일섭 가문이 대대로 맡는다). 10명 단계(청장·추기경·이사)는 임명제다. 옛 개막 정치체별 계승 방식 이름은 v4에서 폐기했다. 누가 뽑는지, 몇 명이 모여야 하는지, 동점이면 어떻게 되는지는 아직 정하지 않았다.
 
 이 영역에 승인된 수는 없다. 분대 정원을 정하는 식, 임시 분대장의 지휘가 약한 정도, 구금의 기간이나 문턱, 후계를 가르는 점수, 계승의 제한 시간은 정해져 있지 않고 이 문서가 만들지 않는다. 다른 게임의 계승·선거·사망 수치는 서울의 수가 아니다.
 
@@ -92199,7 +92203,7 @@ Even if a post is vacant after a leader''s death, the institution and the state 
 
 | Faction/Type | Current Worldbuilding Approach | Inputs Needed for Detailed Design |
 | --- | --- | --- |
-| Government | The President is at the top (currently Kim Yeongyu). The President appoints commissioners | Presidential succession procedure (undecided), check of the appointee station master count, vacancy proxies |
+| Government | The President is at the top (vacant at the opening; leading candidate Kim Yeongyu). The President appoints commissioners | Presidential succession procedure (undecided), check of the appointee station master count, vacancy proxies |
 | Arc | The Hierophant is at the top (Go Ye-jin). The Hierophant ordains cardinals | Succession procedure for the Hierophant (undecided), check of ordination candidates, vacancy proxies |
 | Free Cities | The Chair of the Board is at the top (held by the I Ilseop family for generations). The board appoints directors | Board composition and voting, succession to the chair (undecided), vacancy proxies |
 | Lower tiers common to all three factions | Station Master, Headquarters Chief, and Bureau Director (Bishop, Cooperative Head) follow the number of station masters below | Recalculation of tier when station ownership changes, record of station value |
@@ -92505,7 +92509,7 @@ A truce stores the ending type, casus belli, signatory/office attribution, start
 
 | 국가/유형 | 현재 세계관의 방식 | 상세 기획에서 필요한 입력 |
 | --- | --- | --- |
-| 정부 | 대통령이 최상단이다(현재 김연규). 청장은 대통령이 임명한다 | 대통령 승계 절차(미정), 임명 대상의 산하 역장 수 확인, 공석 대행 |
+| 정부 | 대통령이 최상단이다(개막 시점 공석, 유력 후보 김연규). 청장은 대통령이 임명한다 | 대통령 승계 절차(미정), 임명 대상의 산하 역장 수 확인, 공석 대행 |
 | 아크 | 교주가 최상단이다(고예진). 추기경은 교주가 서품한다 | 교주 승계 절차(미정), 서품 대상 확인, 공석 대행 |
 | 자유도시들 | 이사회장이 최상단이다(이일섭 가문이 대대로 맡는다). 이사는 이사회가 임명한다 | 이사회 구성과 의결, 이사회장 승계(미정), 공석 대행 |
 | 세 세력 공통 하위 단계 | 역장·본부장·국장(주교·조합장)은 산하 역장 수로 정해진다 | 역 소유 변경 때 단계 재계산, 역의 가치 기록 |
