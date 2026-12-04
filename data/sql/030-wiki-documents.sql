@@ -589,7 +589,7 @@ INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, bo
 
 ## The Three Factions
 
-At the opening in 2126, Seoul is divided among three factions. The fourteen districts north of the Han River are the **Government**''s; the seven southwestern districts are the **Free City**''s; the four Gangnam districts are **Arc**''s. The smallest unit of rule is the station.
+At the opening in 2126, Seoul is divided among three factions. The fourteen districts north of the Han River are the **Government**''s; the ten districts south of the Han River are the **Free City**''s; Gangnam-gu is **Arc**''s. The smallest unit of rule is the station.
 
 **A. The Government**
 
@@ -601,7 +601,7 @@ The Free City is not a single power. Each city stands on its own, and they hold 
 
 **C. Arc**
 
-Arc is a faith community that split from the Free City and settled in the four Gangnam districts. Its Hierophant is Go Ye-jin, a former engineer, and the believers call her the Messiah. Her aide is Ji Yeon-hui, and the Commander of the Eastern Command, the hereditary rifle guard, is Bae Ujin. Believers receive baptism, the replacement of body parts with machines. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor. The culture of the faith is treated separately in [Faith and Culture](/wiki/Faith-Culture-Schism/).
+Arc is a faith community that split from the Free City and settled in Gangnam-gu. Its Hierophant is Go Ye-jin, a former engineer, and the believers call her the Messiah. Her aide is Ji Yeon-hui, and the Commander of the Eastern Command, the hereditary rifle guard, is Bae Ujin. Believers receive baptism, the replacement of body parts with machines. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor. The culture of the faith is treated separately in [Faith and Culture](/wiki/Faith-Culture-Schism/).
 
 <a id="세습-생업"></a>
 
@@ -714,7 +714,7 @@ The people known by name at the opening are listed below. English spellings foll
 
 ## 세 세력
 
-2126년 개막 시점의 서울은 세 세력으로 나뉜다. 한강 북쪽 14구는 **정부**(Government), 남서쪽 7구는 **자유도시**(Free City), 강남 4구는 **아크**(Arc)의 땅이다. 다스림의 가장 작은 단위는 역이다.
+2126년 개막 시점의 서울은 세 세력으로 나뉜다. 한강 북쪽 14구는 **정부**(Government), 한강 이남 10구는 **자유도시**(Free City), 강남구는 **아크**(Arc)의 땅이다. 다스림의 가장 작은 단위는 역이다.
 
 **가. 정부**
 
@@ -726,7 +726,7 @@ The people known by name at the opening are listed below. English spellings foll
 
 **다. 아크**
 
-아크는 자유도시에서 갈라져 나와 강남 4구에 자리 잡은 신앙 공동체다. 교주는 엔지니어 출신 고예진(Go Ye-jin)이며, 신도들은 그를 메시아(Messiah)라고 부른다. 고예진의 측근은 지연희(Ji Yeon-hui)이고, 세습 소총 근위대 동방사의 사령관은 배우진(Bae Ujin)이다. 신도는 몸의 부위를 기계로 바꾸는 세례(baptism)를 받는다. 아크가 붙이는 기계 몸은 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다. 신앙의 문화는 [신앙과 문화](/wiki/Faith-Culture-Schism/)에서 따로 다룬다.
+아크는 자유도시에서 갈라져 나와 강남구에 자리 잡은 신앙 공동체다. 교주는 엔지니어 출신 고예진(Go Ye-jin)이며, 신도들은 그를 메시아(Messiah)라고 부른다. 고예진의 측근은 지연희(Ji Yeon-hui)이고, 세습 소총 근위대 동방사의 사령관은 배우진(Bae Ujin)이다. 신도는 몸의 부위를 기계로 바꾸는 세례(baptism)를 받는다. 아크가 붙이는 기계 몸은 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다. 신앙의 문화는 [신앙과 문화](/wiki/Faith-Culture-Schism/)에서 따로 다룬다.
 
 <a id="세습-생업"></a>
 
@@ -1470,7 +1470,7 @@ In the Seoul of 2126, Arc is the one organised religion. Arc replaced every reli
 
 **A. Arc''s Place**
 
-Arc is a faith community that split from the Free City and settled in the four Gangnam districts. Its Hierophant is Go Ye-jin, and the believers call her the Messiah. Go Ye-jin is a former engineer who grew up in the Free City, and she claims no occupation other than Hierophant.
+Arc is a faith community that split from the Free City and settled in Gangnam-gu. Its Hierophant is Go Ye-jin, and the believers call her the Messiah. Go Ye-jin is a former engineer who grew up in the Free City, and she claims no occupation other than Hierophant.
 
 **B. Baptism**
 
@@ -1530,7 +1530,7 @@ Go Ye-jin keeps no humanoid at her side. To command something better than onesel
 
 **가. 아크의 자리**
 
-아크는 자유도시에서 갈라져 나와 강남 4구에 자리 잡은 신앙 공동체다. 교주는 고예진(Go Ye-jin)이며, 신도들은 그를 메시아(Messiah)라고 부른다. 고예진은 자유도시에서 자란 엔지니어 출신이고, 교주 말고 다른 직업을 내세우지 않는다.
+아크는 자유도시에서 갈라져 나와 강남구에 자리 잡은 신앙 공동체다. 교주는 고예진(Go Ye-jin)이며, 신도들은 그를 메시아(Messiah)라고 부른다. 고예진은 자유도시에서 자란 엔지니어 출신이고, 교주 말고 다른 직업을 내세우지 않는다.
 
 **나. 세례**
 
@@ -1719,8 +1719,8 @@ INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, bo
 ## Factions
 
 - **Government**: the faction ruling the fourteen districts north of the Han River. Its top office is the President.
-- **Free City**, **Free Cities**: the independent cities standing on their own across the seven southwestern districts. They hold that refusing to be ruled is freedom. There is no name for them taken together.
-- **Arc**: the faith community of the four Gangnam districts, split from the Free City.
+- **Free City**, **Free Cities**: the independent cities standing on their own across the ten districts south of the Han River. They hold that refusing to be ruled is freedom. There is no name for them taken together.
+- **Arc**: the faith community of Gangnam-gu, split from the Free City.
 - **Station**: a subway station together with the fortified ground above it. It is the smallest unit of territory.
 
 <a id="glossary-s3"></a>
@@ -1812,10 +1812,10 @@ District names stay as names of the land, and the unit of rule is the station. T
 | Geumcheon-gu | Free City |
 | Dongjak-gu | Free City |
 | Gwanak-gu | Free City |
-| Seocho-gu | Arc |
+| Seocho-gu | Free City |
 | Gangnam-gu | Arc |
-| Songpa-gu | Arc |
-| Gangdong-gu | Arc |
+| Songpa-gu | Free City |
+| Gangdong-gu | Free City |
 
 <a id="glossary-s8"></a>
 
@@ -1848,8 +1848,8 @@ District names stay as names of the land, and the unit of rule is the station. T
 ## 세력
 
 - **정부**(Government): 한강 북쪽 14구를 다스리는 세력. 최상단은 대통령이다.
-- **자유도시**(Free City), **자유도시들**(Free Cities): 남서쪽 7구에 각자 선 독립 도시들. 지배를 거부하는 것을 자유로 여긴다. 묶어 부르는 이름은 없다.
-- **아크**(Arc): 강남 4구의 신앙 공동체. 자유도시에서 갈라져 나왔다.
+- **자유도시**(Free City), **자유도시들**(Free Cities): 한강 이남 10구에 각자 선 독립 도시들. 지배를 거부하는 것을 자유로 여긴다. 묶어 부르는 이름은 없다.
+- **아크**(Arc): 강남구의 신앙 공동체. 자유도시에서 갈라져 나왔다.
 - **역**(station): 지하철역과 그 위 지상 성채 영역을 함께 이르는 말. 가장 작은 영토 단위다.
 
 <a id="glossary-s3"></a>
@@ -1941,10 +1941,10 @@ District names stay as names of the land, and the unit of rule is the station. T
 | 금천구 | Geumcheon-gu | 자유도시 |
 | 동작구 | Dongjak-gu | 자유도시 |
 | 관악구 | Gwanak-gu | 자유도시 |
-| 서초구 | Seocho-gu | 아크 |
+| 서초구 | Seocho-gu | 자유도시 |
 | 강남구 | Gangnam-gu | 아크 |
-| 송파구 | Songpa-gu | 아크 |
-| 강동구 | Gangdong-gu | 아크 |
+| 송파구 | Songpa-gu | 자유도시 |
+| 강동구 | Gangdong-gu | 자유도시 |
 
 <a id="glossary-s8"></a>
 
@@ -20214,7 +20214,7 @@ The fourteen districts north of the Han. Government stationmasters sit in a sing
 
 ## Free City Stationmaster Houses
 
-The seven southwestern districts. The Free Cities are independent cities each standing on its own, and their stationmaster houses live by their hands too.
+The ten districts south of the Han River. The Free Cities are independent cities each standing on its own, and their stationmaster houses live by their hands too.
 
 - **Yeongdeungpo Waiting Hall, the Byeon Goun house.** Holds the waiting hall duty, receiving and sending off the people and loads that pass through.
 - **Guro Concourse, the Byeon Siram house.** Holds the same waiting hall duty and also does audit work.
@@ -20225,7 +20225,7 @@ In the Free Cities, workshop and investment work is organized by guilds rather t
 
 ## Arc Stationmaster Houses
 
-The four Gangnam districts. Arc stationmasters sit under the Hierophant in the ladder of bishops and cardinals.
+Gangnam-gu. Arc stationmasters sit under the Hierophant in the ladder of bishops and cardinals.
 
 - **Samseong Station, the O Gyeongjae house.** Holds the duty roster as stationmaster and keeps the original will.
 - **Gangnam Station, the Yongdubong house.** Checks maintenance and armament loading before the rail cavalry sorties.
@@ -20263,7 +20263,7 @@ Houses of stations not listed here aren''t in the public record yet. Who holds e
 
 ## 자유도시들의 역장 집안
 
-남서쪽 7구다. 자유도시는 각자 선 독립 도시들이고, 역장 집안도 저마다 손일로 먹고산다.
+한강 이남 10구다. 자유도시는 각자 선 독립 도시들이고, 역장 집안도 저마다 손일로 먹고산다.
 
 - **영등포 대합실, 변고운 집안.** 대합실 당직을 맡는다. 오가는 사람과 짐을 대합실에서 맞고 내보낸다.
 - **구로 대합실, 변시람 집안.** 같은 대합실 당직을 맡고, 감사 일을 겸한다.
@@ -20274,7 +20274,7 @@ Houses of stations not listed here aren''t in the public record yet. Who holds e
 
 ## 아크의 역장 집안
 
-강남 4구다. 아크의 역장은 교주 아래 주교·추기경 위계에 든다.
+강남구다. 아크의 역장은 교주 아래 주교·추기경 위계에 든다.
 
 - **삼성역, 오경재 집안.** 역장으로서 당직 명부를 맡고 유언 원본을 관리한다.
 - **강남역, 용두봉 집안.** 궤도기병이 출격하기 전 정비와 무장 탑재를 확인한다.
@@ -20513,8 +20513,8 @@ The Gangnam shelters lived behind shut doors for decades because they feared the
 ## The Three Factions
 
 - **Government**: the fourteen districts north of the Han. On paper it keeps ministries for the three branches and a multiparty system, but in practice there are only two parties, the OMO Party and the Claw Party. The presidency is for life; at the opening it is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu is the leading candidate, with Stationmasters, Division Chiefs, Bureau Chiefs and Commissioners below. It counts as citizens only the people on its own ledger. It thinks of the far bank as the place where barbarians live.
-- **Free City**: seven districts in the southwest. It isn''t one power but a set of independent cities, each standing on its own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. Its weapons are people and food, and its doctors let it hold out longest. There''s no name for them as a whole. Its ranks are Stationmaster, Division Chief, Guild Master and Director, and at the top is the Chair of the Board, I Ilseop. He is heir of a medical house of neural-link medicine, and people want that house to lead them.
-- **Arc**: the four Gangnam districts. It split off from the Free City. Go Ye-jin, a former engineer, is its Hierophant, and the faithful call her the Messiah. Its ranks are Stationmaster, Division Chief, Bishop and Cardinal. The faithful replace parts of their bodies with machines, and this is called baptism. In the Arc, faith is counted by the number of implanted parts. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor.
+- **Free City**: ten districts south of the Han River. It isn''t one power but a set of independent cities, each standing on its own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. Its weapons are people and food, and its doctors let it hold out longest. There''s no name for them as a whole. Its ranks are Stationmaster, Division Chief, Guild Master and Director, and at the top is the Chair of the Board, I Ilseop. He is heir of a medical house of neural-link medicine, and people want that house to lead them.
+- **Arc**: Gangnam-gu. It split off from the Free City. Go Ye-jin, a former engineer, is its Hierophant, and the faithful call her the Messiah. Its ranks are Stationmaster, Division Chief, Bishop and Cardinal. The faithful replace parts of their bodies with machines, and this is called baptism. In the Arc, faith is counted by the number of implanted parts. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor.
 
 Scarcity made people pass their work on to their children, and that''s how rigid classes formed. Each shelter first chose its leader by vote, but it soon became hereditary.
 
@@ -20575,8 +20575,8 @@ AI가 직접 죽인 사람은 없다. 사람들은 추위를 피해 지하철역
 ## 세 세력
 
 - **정부**: 한강 북쪽 14구. 서류상으로는 삼권 부처와 다당제를 두지만 실제로는 OMO당과 클로당 두 당뿐이다. 최상단은 종신 대통령직이며 개막 시점에 공석이다(개막 첫날 대통령 윤서린이 죽었다). 김연규가 유력 후보이고, 그 아래 역장, 본부장, 국장, 청장이 있다. 자기 장부에 오른 사람만 국민으로 친다. 강 건너는 야만인들이 사는 곳이라고 여긴다.
-- **자유도시**: 남서쪽 7구. 하나의 권력이 아니라 도시마다 따로 선 독립 도시들이고, 지배를 거부하는 것을 자유로 여긴다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다. 묶어 부르는 이름은 없다. 계급은 역장, 본부장, 조합장, 이사이고, 최상단은 이사회장 이일섭이다. 이일섭은 신경 연결 의술 의료 가문의 후계자이고, 사람들은 그 가문이 이끌어 주기를 바란다.
-- **아크**: 강남 4구. 자유도시에서 갈라져 나왔다. 엔지니어 출신 고예진이 교주이고, 신도들은 그를 메시아라고 부른다. 계급은 역장, 본부장, 주교, 추기경이다. 신도는 몸의 부위를 기계로 바꾸며, 이것을 세례라고 한다. 아크에서는 신앙을 이식한 부위 수로 센다. 아크가 붙이는 기계 몸은 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다.
+- **자유도시**: 한강 이남 10구. 하나의 권력이 아니라 도시마다 따로 선 독립 도시들이고, 지배를 거부하는 것을 자유로 여긴다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다. 묶어 부르는 이름은 없다. 계급은 역장, 본부장, 조합장, 이사이고, 최상단은 이사회장 이일섭이다. 이일섭은 신경 연결 의술 의료 가문의 후계자이고, 사람들은 그 가문이 이끌어 주기를 바란다.
+- **아크**: 강남구. 자유도시에서 갈라져 나왔다. 엔지니어 출신 고예진이 교주이고, 신도들은 그를 메시아라고 부른다. 계급은 역장, 본부장, 주교, 추기경이다. 신도는 몸의 부위를 기계로 바꾸며, 이것을 세례라고 한다. 아크에서는 신앙을 이식한 부위 수로 센다. 아크가 붙이는 기계 몸은 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다.
 
 결핍 때문에 사람들은 하던 일을 자식에게 물려주게 됐고, 그래서 굳은 계층이 생겼다. 대피소마다 처음에는 투표로 지도자를 뽑았으나 금방 세습이 됐다.
 
@@ -20665,9 +20665,9 @@ In 2126, Seoul has only three factions: the Government, the Free City, and the A
 
 The Government holds the 14 districts north of the Han River. On paper it maintains ministries representing the three branches of the Republic of Korea and a multiparty system, but in practice only two parties remain, and in reality it is a modern feudal system. The presidency is for life; at the opening it is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu is the leading candidate. Commissioners are appointed by the President. Since the collapse, the Government recognizes only those recorded in its own registers as citizens, and they are effectively serfs. The Government keeps holding elections, but the result is the same every time. It regards the land across the river as "where the barbarians live." When the Government took on this form is not recorded.
 
-The Free City lies in the 7 districts southwest of the Han River. It is not a single power but a set of independent city-states scattered between stations, each city standing on its own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work; because no single city holds doctors, tools, and food all at once, the cities have come through the winters by trading parts, expertise, and labor with one another. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. Its weapons are people and food, and its doctors let it hold out longest. There is no name for them taken together. At the top is the Chair of the Board, held by I Ilseop, heir of a medical house of neural-link medicine. By rank his house is a Director like any other, but because people want them to lead, it has held the Chair of the Board for generations. Directors are appointed by the Board.
+The Free City lies in the 10 districts south of the Han River. It is not a single power but a set of independent city-states scattered between stations, each city standing on its own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work; because no single city holds doctors, tools, and food all at once, the cities have come through the winters by trading parts, expertise, and labor with one another. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. Its weapons are people and food, and its doctors let it hold out longest. There is no name for them taken together. At the top is the Chair of the Board, held by I Ilseop, heir of a medical house of neural-link medicine. By rank his house is a Director like any other, but because people want them to lead, it has held the Chair of the Board for generations. Directors are appointed by the Board.
 
-Arc holds the 4 Gangnam districts and split off from the Free City. Go Ye-jin, raised in a Free City family of power and wiring workers, followed a dead cable in 2112 and found a station that was on no map, then spent five years reading the manuals there. When Go Ye-jin halted the machines outside Seoul, the Gangnam shelters gathered into Arc. Arc teaches machine implants as a way to endure the winter, and the faithful receive a baptism in which parts of their bodies are replaced with machinery. Twelve people received the first baptism around 2117, and around 2122 the Gangnam shelters were united as Arc. The faithful call Go Ye-jin the Messiah, and her title is Hierophant. Cardinals are ordained by the Hierophant. Arc replaced every earlier religion.
+Arc holds Gangnam-gu and split off from the Free City. Go Ye-jin, raised in a Free City family of power and wiring workers, followed a dead cable in 2112 and found a station that was on no map, then spent five years reading the manuals there. When Go Ye-jin halted the machines outside Seoul, the Gangnam shelters gathered into Arc. Arc teaches machine implants as a way to endure the winter, and the faithful receive a baptism in which parts of their bodies are replaced with machinery. Twelve people received the first baptism around 2117, and around 2122 the Gangnam shelters were united as Arc. The faithful call Go Ye-jin the Messiah, and her title is Hierophant. Cardinals are ordained by the Hierophant. Arc replaced every earlier religion.
 
 ## Opening of the Story
 
@@ -20738,9 +20738,9 @@ In her third report, Ji Yeon-hui presented radio recordings, entry logs from the
 
 정부는 한강 북쪽 14구를 차지한다. 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지하지만 실제로 남은 당은 둘뿐이고, 실상은 현대의 봉건제다. 최상단은 종신 대통령직이며, 개막 시점에 공석이다. 개막 첫날 대통령 윤서린이 죽었고, 김연규가 유력 후보다. 청장은 대통령이 임명한다. 붕괴 뒤로 정부는 자기 장부에 기록된 사람만 국민으로 인정하며, 이들은 사실상 농노다. 정부는 선거를 계속 치르지만 매번 같은 답이 나온다. 강 건너는 "야만인들 사는 데"로 여긴다. 정부가 이런 형태를 갖춘 시기는 기록되지 않았다.
 
-자유도시는 한강 남서쪽 7구에 있다. 하나의 권력이 아니라 역과 역 사이에 흩어진 독립 도시국가들이며, 도시마다 각자 서 있고, 지배를 거부하는 것을 자유로 여긴다. 주민 대부분은 손으로 먹고사는 기술자로, 한 도시가 의사와 공구와 식량을 모두 갖추지 못해 도시끼리 부품과 기술과 일손을 맞바꾸며 겨울을 났다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다. 이들을 묶어 부르는 이름은 없다. 최상단은 이사회장이며, 신경 연결 의술 의료 가문의 후계자 이일섭이 맡는다. 이일섭의 가문은 계급으로는 다른 이사와 같은 이사지만, 사람들이 그들이 이끌어 주기를 바라므로 대대로 이사회장이다. 이사는 이사회가 임명한다.
+자유도시는 한강 이남 10구에 있다. 하나의 권력이 아니라 역과 역 사이에 흩어진 독립 도시국가들이며, 도시마다 각자 서 있고, 지배를 거부하는 것을 자유로 여긴다. 주민 대부분은 손으로 먹고사는 기술자로, 한 도시가 의사와 공구와 식량을 모두 갖추지 못해 도시끼리 부품과 기술과 일손을 맞바꾸며 겨울을 났다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다. 이들을 묶어 부르는 이름은 없다. 최상단은 이사회장이며, 신경 연결 의술 의료 가문의 후계자 이일섭이 맡는다. 이일섭의 가문은 계급으로는 다른 이사와 같은 이사지만, 사람들이 그들이 이끌어 주기를 바라므로 대대로 이사회장이다. 이사는 이사회가 임명한다.
 
-아크는 강남 4구를 차지하며 자유도시에서 갈라져 나왔다. 자유도시의 전력·배선 집안에서 자란 고예진은 2112년 죽은 케이블을 따라가 지도에 없는 역을 찾았고, 그곳의 매뉴얼을 다섯 해 동안 읽었다. 고예진이 서울 밖 기계를 세우자 강남 대피소들이 아크로 모였다. 아크는 기계 이식을 겨울을 견디는 방법으로 가르치며, 신도는 몸의 부위를 기계로 바꾸는 세례를 받는다. 2117년 무렵 첫 세례를 받은 사람은 열두 명이었고, 2122년 무렵 강남 대피소들이 아크로 묶였다. 신도들은 고예진을 메시아라 부르며, 고예진의 직위는 교주다. 추기경은 교주가 서품한다. 아크는 이전의 모든 종교를 대체했다.
+아크는 강남구를 차지하며 자유도시에서 갈라져 나왔다. 자유도시의 전력·배선 집안에서 자란 고예진은 2112년 죽은 케이블을 따라가 지도에 없는 역을 찾았고, 그곳의 매뉴얼을 다섯 해 동안 읽었다. 고예진이 서울 밖 기계를 세우자 강남 대피소들이 아크로 모였다. 아크는 기계 이식을 겨울을 견디는 방법으로 가르치며, 신도는 몸의 부위를 기계로 바꾸는 세례를 받는다. 2117년 무렵 첫 세례를 받은 사람은 열두 명이었고, 2122년 무렵 강남 대피소들이 아크로 묶였다. 신도들은 고예진을 메시아라 부르며, 고예진의 직위는 교주다. 추기경은 교주가 서품한다. 아크는 이전의 모든 종교를 대체했다.
 
 ## 이야기 개막
 
@@ -20780,7 +20780,7 @@ A station is worth more the more transfer lines meet in it and the deeper it goe
 
 C. Territory by faction
 
-The Government holds 153 station strongholds in the 14 districts north of the Han, the Free City 77 in the 7 southwestern districts, and the Arc 77 in the 4 Gangnam districts. The stronghold count under each district below counts the 307 strongholds in [Station Strongholds](/wiki/strongholds/) by district; it differs from the number of table rows because of alias rows and map entries not counted as strongholds.
+The Government holds 153 station strongholds in the 14 districts north of the Han, the Free City 130 in the 10 districts south of the Han, and the Arc 24 in Gangnam-gu. The stronghold count under each district below counts the 307 strongholds in [Station Strongholds](/wiki/strongholds/) by district; it differs from the number of table rows because of alias rows and map entries not counted as strongholds.
 
 ## Gangnam-gu (24)
 
@@ -21929,7 +21929,7 @@ The stations below lie on tracks physically connected to Seoul. Track continuity
 
 다. 세력별 영토
 
-정부는 한강 북쪽 14구의 역 거점 153곳, 자유도시는 남서쪽 7구의 77곳, 아크는 강남 4구의 77곳을 쥔다. 아래 구별 표의 ''역 거점'' 수는 [역 거점](/wiki/strongholds/)에 실린 307곳을 구별로 센 것이며, 별칭 행과 거점으로 세지 않는 지도 항목 때문에 표의 행 수와 다르다.
+정부는 한강 북쪽 14구의 역 거점 153곳, 자유도시는 한강 이남 10구의 130곳, 아크는 강남구의 24곳을 쥔다. 아래 구별 표의 ''역 거점'' 수는 [역 거점](/wiki/strongholds/)에 실린 307곳을 구별로 센 것이며, 별칭 행과 거점으로 세지 않는 지도 항목 때문에 표의 행 수와 다르다.
 
 ## 강남구 (24)
 
@@ -23395,10 +23395,10 @@ The unit of land for all three factions is the **station**. Here a station means
 | Faction | Land | Districts | Stations (provisional) | People (provisional) | Head | Has | Lacks |
 |---|---|---|---|---|---|---|---|
 | The Government | North of the Han River | 14 | 153 | about 300,000 | Presidency vacant at the opening; leading candidate Kim Yeongyu | Large university hospital buildings, the officer class, heavy weapons, tanks, original seed stock | Medical technicians, weapons software |
-| The Free City | Southwest of the Han River | 7 | 77 | about 180,000 | Chair of the Board I Ilseop | Doctors and neural-link medicine, people and food, the Capital Defense Command equipment left in its territory | The officer class, medical-robot software, original seed stock |
-| The Arc | Gangnam | 4 | 77 | about 120,000 | Hierophant Go Ye-jin | A monopoly on ancient data-center software, machine bodies | Factories, heavy weapons, hospitals, direct neural-link surgery |
+| The Free City | South of the Han River | 10 | 130 | about 180,000 | Chair of the Board I Ilseop | Doctors and neural-link medicine, people and food, the Capital Defense Command equipment left in its territory | The officer class, medical-robot software, original seed stock |
+| The Arc | Gangnam-gu | 1 | 24 | about 120,000 | Hierophant Go Ye-jin | A monopoly on ancient data-center software, machine bodies | Factories, heavy weapons, hospitals, direct neural-link surgery |
 
-Station and population counts are provisional values from the [station strongholds](/wiki/strongholds/) data. The Government holds the 14 districts north of the Han River, the Free City holds the 7 districts of Gangseo, Yangcheon, Yeongdeungpo, Guro, Geumcheon, Dongjak, and Gwanak, and the Arc holds the 4 districts of Gangnam, Seocho, Songpa, and Gangdong.
+Station and population counts are provisional values from the [station strongholds](/wiki/strongholds/) data. The Government holds the 14 districts north of the Han River, the Free City holds the 10 districts of Gangseo, Yangcheon, Yeongdeungpo, Guro, Geumcheon, Dongjak, Gwanak, Seocho, Songpa, and Gangdong, and the Arc holds Gangnam-gu.
 
 ## The Shared Rank Skeleton
 
@@ -23433,7 +23433,7 @@ The Government Complex Seoul (209 Sejong-daero, Jongno-gu) and Cheong Wa Dae (1 
 
 ## The Free City
 
-The Free City is a set of cities spread over 7 districts and 77 stations southwest of the Han River. Most residents are technicians who live by their hands. Almost all of Seoul''s doctors and neural-link surgeons are in the Free City. The Free City''s weapons are people and food, and because it has doctors, it holds out a long time.
+The Free City is a set of cities spread over 10 districts and 130 stations south of the Han River. Most residents are technicians who live by their hands. Almost all of Seoul''s doctors and neural-link surgeons are in the Free City. The Free City''s weapons are people and food, and because it has doctors, it holds out a long time.
 
 - **The Board.** The one common body that joins the cities is the Board. A person who commands ten or more stationmasters is a director, and directors are appointed by the Board. There is no separate name for the Free City as a group.
 - **The Chair of the Board.** The Chair of the Board is I Ilseop. The I family is a medical family that has handed down neural-link medicine for generations, and I Ilseop is its heir. The family''s home ground is Gwanak. I Ilseop''s close aide is Min Ung-gi.
@@ -23450,7 +23450,7 @@ Yet the people of the Free City want the I family to lead them. The I family has
 
 ## The Arc
 
-The Arc holds the 4 districts of Gangnam and 77 stations. It originally split off from the Free City. Its Hierophant is Go Ye-jin, an engineer by training. The faithful call her the Messiah. Below the Hierophant come cardinals, bishops, division chiefs, and stationmasters. Cardinals are ordained by the Hierophant.
+The Arc holds Gangnam-gu and 24 stations. It originally split off from the Free City. Its Hierophant is Go Ye-jin, an engineer by training. The faithful call her the Messiah. Below the Hierophant come cardinals, bishops, division chiefs, and stationmasters. Cardinals are ordained by the Hierophant.
 
 - **Baptism.** The faithful replace parts of their bodies with machines. This is baptism. In the Arc, faith is counted by the number of implanted parts. The machine bodies the Arc fits take only simple commands. A direct neural link that moves by thought has to be performed by a Free City doctor.
 - **The power of software.** The Arc holds a monopoly on ancient data-center software. It has no material base such as factories, heavy weapons, or hospitals, and it is armed only at the rifle level. The Arc''s weapon is the power to switch other people''s hardware on and off. Every time it uses that power, the other side suspects a backdoor.
@@ -23505,10 +23505,10 @@ Doctors, officers, and technicians are resources that cannot simply cross a fact
 | 19 | Geumcheon-gu | Free City | 3 |
 | 20 | Dongjak-gu | Free City | 14 |
 | 21 | Gwanak-gu | Free City | 8 |
-| 22 | Seocho-gu | Arc | 18 |
+| 22 | Seocho-gu | Free City | 18 |
 | 23 | Gangnam-gu | Arc | 23 |
-| 24 | Songpa-gu | Arc | 23 |
-| 25 | Gangdong-gu | Arc | 13 |
+| 24 | Songpa-gu | Free City | 23 |
+| 25 | Gangdong-gu | Free City | 13 |
 
 Districts remain as geographic units that divide the land. Rank is counted by stations, not by districts. Holding an entire district carries no separate title.
 
@@ -23526,12 +23526,12 @@ Stations remain the places people live even after the Great Blackout. Undergroun
 | Central | Anguk | Jongno-gu | Government |
 | Central | Yongsan | Yongsan-gu | Government |
 | East | Jegi-dong | Dongdaemun-gu | Government |
-| East | Amsa | Gangdong-gu | Arc |
+| East | Amsa | Gangdong-gu | Free City |
 | East | Guui | Gwangjin-gu | Government |
 | Northeast | Sinnae | Jungnang-gu | Government |
 | South | Samseong | Gangnam-gu | Arc |
 | South | Gangnam | Seocho-gu | Arc |
-| South | Yangjae | Seocho-gu | Arc |
+| South | Yangjae | Seocho-gu | Free City |
 | South | Noksapyeong | Yongsan-gu | Government |
 
 <a id="비운-권역"></a>
@@ -23581,10 +23581,10 @@ The strength of the three factions is not settled. How many stations each holds,
 | 세력 | 땅 | 구 | 역(잠정) | 사람(잠정) | 최상단 | 가진 것 | 없는 것 |
 |---|---|---|---|---|---|---|---|
 | 정부 Government | 한강 북쪽 | 14 | 153 | 약 30만 | 대통령 김연규 | 대형 대학병원 건물, 장교층, 중화기, 전차, 원종 씨앗 | 의료기술자, 무기 소프트웨어 |
-| 자유도시들 Free City | 한강 남서쪽 | 7 | 77 | 약 18만 | 이사회장 이일섭 | 의사와 신경 연결 의술, 사람과 식량, 영토 안의 수방사 장비 | 장교층, 의료로봇 소프트웨어, 원종 씨앗 |
-| 아크 Arc | 강남 | 4 | 77 | 약 12만 | 교주 고예진 | 고대 데이터센터 소프트웨어 독점, 기계 신체 | 공장, 중화기, 병원, 신경 직결 시술 |
+| 자유도시들 Free City | 한강 이남 | 10 | 130 | 약 18만 | 이사회장 이일섭 | 의사와 신경 연결 의술, 사람과 식량, 영토 안의 수방사 장비 | 장교층, 의료로봇 소프트웨어, 원종 씨앗 |
+| 아크 Arc | 강남구 | 1 | 24 | 약 12만 | 교주 고예진 | 고대 데이터센터 소프트웨어 독점, 기계 신체 | 공장, 중화기, 병원, 신경 직결 시술 |
 
-역 수와 사람 수는 [역 거점](/wiki/strongholds/) 자료의 잠정 값이다. 구 배정은 정부가 한강 북쪽 14구, 자유도시들이 강서·양천·영등포·구로·금천·동작·관악 7구, 아크가 강남·서초·송파·강동 4구다.
+역 수와 사람 수는 [역 거점](/wiki/strongholds/) 자료의 잠정 값이다. 구 배정은 정부가 한강 북쪽 14구, 자유도시들이 강서·양천·영등포·구로·금천·동작·관악·서초·송파·강동 10구, 아크가 강남구다.
 
 ## 세 세력 공통의 계급 골격
 
@@ -23619,7 +23619,7 @@ The strength of the three factions is not settled. How many stations each holds,
 
 ## 자유도시들
 
-자유도시들은 한강 남서쪽 7구와 77개 역에 흩어진 도시들이다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다.
+자유도시들은 한강 이남 10구와 130개 역에 흩어진 도시들이다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다.
 
 - **이사회.** 도시들을 잇는 공동 기구는 이사회 하나다. 역장 10명 이상을 거느린 사람이 이사이고, 이사는 이사회가 임명한다. 자유도시들을 묶어 부르는 이름은 따로 없다.
 - **이사회장.** 이사회장은 이일섭이다. 이씨 가문은 신경 연결 의술을 대대로 이어 온 의료 가문이고, 이일섭은 그 후계자다. 가문의 근거지는 관악이다. 이일섭의 측근은 민웅기다.
@@ -23636,7 +23636,7 @@ The strength of the three factions is not settled. How many stations each holds,
 
 ## 아크
 
-아크는 강남 4구와 77개 역을 가진다. 원래 자유도시에서 갈라져 나왔다. 교주는 엔지니어 출신의 고예진이다. 신도들은 그를 메시아(Messiah)라고 부른다. 교주 아래로 추기경, 주교, 본부장, 역장이 이어진다. 추기경은 교주가 서품한다.
+아크는 강남구와 24개 역을 가진다. 원래 자유도시에서 갈라져 나왔다. 교주는 엔지니어 출신의 고예진이다. 신도들은 그를 메시아(Messiah)라고 부른다. 교주 아래로 추기경, 주교, 본부장, 역장이 이어진다. 추기경은 교주가 서품한다.
 
 - **세례.** 신도는 몸의 부위를 기계로 바꾼다. 이것이 세례(baptism)다. 아크에서는 신앙을 이식한 부위 수로 센다. 아크가 붙이는 기계 몸은 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다.
 - **소프트웨어의 힘.** 아크는 고대 데이터센터 소프트웨어를 독점한다. 공장, 중화기, 병원 같은 물적 기반은 없고 무장은 소총 수준이다. 아크의 무기는 남의 하드웨어를 켜고 끄는 힘이다. 그 힘을 쓸 때마다 상대는 백도어를 의심한다.
@@ -23691,10 +23691,10 @@ AI는 공동의 적이 아니다. 드론과 감시 장비는 세력이 나중에
 | 19 | 금천구 Geumcheon-gu | 자유도시들 | 3 |
 | 20 | 동작구 Dongjak-gu | 자유도시들 | 14 |
 | 21 | 관악구 Gwanak-gu | 자유도시들 | 8 |
-| 22 | 서초구 Seocho-gu | 아크 | 18 |
+| 22 | 서초구 Seocho-gu | 자유도시들 | 18 |
 | 23 | 강남구 Gangnam-gu | 아크 | 23 |
-| 24 | 송파구 Songpa-gu | 아크 | 23 |
-| 25 | 강동구 Gangdong-gu | 아크 | 13 |
+| 24 | 송파구 Songpa-gu | 자유도시들 | 23 |
+| 25 | 강동구 Gangdong-gu | 자유도시들 | 13 |
 
 구는 땅을 나누는 지리 단위로 남아 있다. 계급은 구가 아니라 역으로 센다. 구 하나를 통째로 가진다고 해서 따로 붙는 칭호는 없다.
 
@@ -23712,12 +23712,12 @@ AI는 공동의 적이 아니다. 드론과 감시 장비는 세력이 나중에
 | 중앙 | 안국 | 종로구 | 정부 Government |
 | 중앙 | 용산 | 용산구 | 정부 Government |
 | 동부 | 제기동 | 동대문구 | 정부 Government |
-| 동부 | 암사 | 강동구 | 아크 Arc |
+| 동부 | 암사 | 강동구 | 자유도시들 Free City |
 | 동부 | 구의 | 광진구 | 정부 Government |
 | 동북 | 신내 | 중랑구 | 정부 Government |
 | 남부 | 삼성 | 강남구 | 아크 Arc |
 | 남부 | 강남 | 서초구 | 아크 Arc |
-| 남부 | 양재 | 서초구 | 아크 Arc |
+| 남부 | 양재 | 서초구 | 자유도시들 Free City |
 | 남부 | 녹사평 | 용산구 | 정부 Government |
 
 <a id="비운-권역"></a>
@@ -23945,7 +23945,7 @@ A station has six layers: the surface stronghold, the concourse, platforms and t
 
 **B. What a station covers and what it is worth**
 
-A "station" means the subway station together with the surface stronghold above it. One station is the smallest unit of territory, and a person who holds one station is a stationmaster. A station is worth more the more transfer lines meet in it and the deeper it goes. Surface and elevated stations are worth the least, and the stationmaster of a surface station ranks lowest among stationmasters. The Government holds 153 station strongholds in the 14 districts north of the Han, the Free City 77 in the 7 southwestern districts, and the Arc 77 in the 4 Gangnam districts.
+A "station" means the subway station together with the surface stronghold above it. One station is the smallest unit of territory, and a person who holds one station is a stationmaster. A station is worth more the more transfer lines meet in it and the deeper it goes. Surface and elevated stations are worth the least, and the stationmaster of a surface station ranks lowest among stationmasters. The Government holds 153 station strongholds in the 14 districts north of the Han, the Free City 130 in the 10 districts south of the Han, and the Arc 24 in Gangnam-gu.
 
 Depth also divides standing. The deeper the level, the higher the people who live there. Deep levels keep intruders out behind shutters, make the exits easy to control and watch, and are warmed by the ground. Above ground, the higher the floor, the lower the people: high floors are cold and windy and lie open to watching and attack from the air, drones included.
 
@@ -24020,7 +24020,7 @@ Garak Market, Gangseo Market, Yanggok Market, and Noryangjin Fish Market are fac
 
 **나. 역의 범위와 가치**
 
-''역''은 지하철역과 그 위 지상 성채 영역을 함께 이른다. 역 하나가 가장 작은 영토 단위이며, 역 하나를 가진 사람이 역장이다. 역의 가치는 환승 노선이 많을수록, 지하로 깊을수록 높다. 지상역과 고가역이 가장 낮고, 지상역 역장은 역장 가운데 최하급이다. 정부는 한강 북쪽 14구의 역 거점 153곳, 자유도시는 남서쪽 7구의 77곳, 아크는 강남 4구의 77곳을 쥔다.
+''역''은 지하철역과 그 위 지상 성채 영역을 함께 이른다. 역 하나가 가장 작은 영토 단위이며, 역 하나를 가진 사람이 역장이다. 역의 가치는 환승 노선이 많을수록, 지하로 깊을수록 높다. 지상역과 고가역이 가장 낮고, 지상역 역장은 역장 가운데 최하급이다. 정부는 한강 북쪽 14구의 역 거점 153곳, 자유도시는 한강 이남 10구의 130곳, 아크는 강남구의 24곳을 쥔다.
 
 깊이는 신분도 가른다. 지하로 깊을수록 윗사람이 산다. 깊은 층은 셔터로 침입을 막고, 출구를 통제하고 감시하기 쉽고, 지열로 따뜻하다. 지상은 높은 층일수록 아랫사람이 산다. 높은 층은 춥고 바람이 세며 드론을 포함한 공중의 감시와 공격에 드러난다.
 
@@ -28044,7 +28044,7 @@ The principal markets where bulk goods moved — Garak Market, Gangseo Market, Y
 
 A. Basis of territory
 
-Faction territory does not replace the districts. Place names, stations, and facilities remain as they were. The smallest unit of territory is the station, and a "station" means the subway station together with the surface stronghold above it. Counted by the stations they hold, the Government has 153 station strongholds in the 14 districts north of the Han River, the Free City 77 in the 7 southwestern districts, and the Arc 77 in the 4 Gangnam districts.
+Faction territory does not replace the districts. Place names, stations, and facilities remain as they were. The smallest unit of territory is the station, and a "station" means the subway station together with the surface stronghold above it. Counted by the stations they hold, the Government has 153 station strongholds in the 14 districts north of the Han River, the Free City 130 in the 10 districts south of the Han River, and the Arc 24 in Gangnam-gu.
 
 | District | Faction |
 |---|---|
@@ -28069,10 +28069,10 @@ Faction territory does not replace the districts. Place names, stations, and fac
 | Geumcheon-gu | Free City |
 | Dongjak-gu | Free City |
 | Gwanak-gu | Free City |
-| Seocho-gu | Arc |
+| Seocho-gu | Free City |
 | Gangnam-gu | Arc |
-| Songpa-gu | Arc |
-| Gangdong-gu | Arc |
+| Songpa-gu | Free City |
+| Gangdong-gu | Free City |
 
 B. Ownership and occupation
 
@@ -28176,7 +28176,7 @@ The passages joining layer to layer and station to station changed state without
 
 가. 영토의 기준
 
-세력의 영토는 구를 대체하지 않는다. 지명과 역과 시설은 그대로 남는다. 영토의 가장 작은 단위는 역이며, ''역''은 지하철역과 그 위 지상 성채 영역을 함께 이른다. 역이 모인 범위로 보면 정부가 한강 북쪽 14구의 역 거점 153곳, 자유도시가 남서쪽 7구의 77곳, 아크가 강남 4구의 77곳을 쥔다.
+세력의 영토는 구를 대체하지 않는다. 지명과 역과 시설은 그대로 남는다. 영토의 가장 작은 단위는 역이며, ''역''은 지하철역과 그 위 지상 성채 영역을 함께 이른다. 역이 모인 범위로 보면 정부가 한강 북쪽 14구의 역 거점 153곳, 자유도시가 한강 이남 10구의 130곳, 아크가 강남구의 24곳을 쥔다.
 
 | 구 | 세력 |
 |---|---|
@@ -28201,10 +28201,10 @@ The passages joining layer to layer and station to station changed state without
 | 금천구 | 자유도시 |
 | 동작구 | 자유도시 |
 | 관악구 | 자유도시 |
-| 서초구 | 아크 |
+| 서초구 | 자유도시 |
 | 강남구 | 아크 |
-| 송파구 | 아크 |
-| 강동구 | 아크 |
+| 송파구 | 자유도시 |
+| 강동구 | 자유도시 |
 
 나. 소유와 점령
 
@@ -28266,8 +28266,8 @@ The setting is Seoul in the winter of 2126. About a hundred years ago, around 20
 Seoul has only three political powers. The details are in [The Three Factions of Seoul](/wiki/Sixteen-States/) and [Characters, Factions, and Trades](/wiki/Characters-Factions-and-Professions/).
 
 - **Government**: the 14 districts north of the Han River. On paper it keeps the ministries of the three branches and a multi-party system, but in practice there are only two parties, the OMO Party and the Claw Party. The Government recognizes as citizens only the people recorded in its own ledgers. At the opening its presidency is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu is the leading candidate.
-- **Free City**: the 7 southwestern districts. Independent cities standing on their own, holding that refusing to be ruled is freedom. There is no name for them taken together. The Chair of the Board is I Ilseop. Most residents are skilled hands who live by their work. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. The Free City''s weapons are people and food, and its doctors let it hold out longest.
-- **Arc**: the 4 Gangnam districts. It split off from the Free City and is led by the Hierophant, Go Ye-jin, a former engineer.
+- **Free City**: the 10 districts south of the Han River. Independent cities standing on their own, holding that refusing to be ruled is freedom. There is no name for them taken together. The Chair of the Board is I Ilseop. Most residents are skilled hands who live by their work. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. The Free City''s weapons are people and food, and its doctors let it hold out longest.
+- **Arc**: Gangnam-gu. It split off from the Free City and is led by the Hierophant, Go Ye-jin, a former engineer.
 
 How families hold their places inside the three factions is covered in [Families and the Three Factions](/wiki/Chaebol-Houses-and-Century-Factions/). Scarcity made children take over their parents'' work, and that is how a vertical class structure hardened.
 
@@ -28363,8 +28363,8 @@ Look up characters on the [People](/wiki/people/) page. The additional people ta
 서울의 정치 세력은 셋뿐이다. 자세한 내용은 [서울의 세 세력](/wiki/Sixteen-States/)과 [인물·세력·생업](/wiki/Characters-Factions-and-Professions/)에 있다.
 
 - **정부**(Government): 한강 북쪽 14구. 서류상 삼권 부처와 다당제를 유지하지만 실제로는 OMO당과 클로당 두 당뿐이다. 정부는 자기 장부에 기록된 사람만 국민으로 인정한다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 김연규가 유력 후보다.
-- **자유도시**(Free City): 남서쪽 7구. 각자 선 독립 도시들이며, 지배를 거부하는 것을 자유로 여긴다. 묶어 부르는 이름은 없다. 이사회장은 이일섭이다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다.
-- **아크**(Arc): 강남 4구. 자유도시에서 갈라져 나왔고, 엔지니어 출신 교주 고예진이 이끈다.
+- **자유도시**(Free City): 한강 이남 10구. 각자 선 독립 도시들이며, 지배를 거부하는 것을 자유로 여긴다. 묶어 부르는 이름은 없다. 이사회장은 이일섭이다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다.
+- **아크**(Arc): 강남구. 자유도시에서 갈라져 나왔고, 엔지니어 출신 교주 고예진이 이끈다.
 
 가문이 세 세력 안에서 자리를 잇는 방식은 [가문과 세 세력](/wiki/Chaebol-Houses-and-Century-Factions/)이 다룬다. 결핍 때문에 자식이 부모의 일을 이어 하게 됐고, 그렇게 수직 계층이 굳었다.
 
@@ -28568,7 +28568,7 @@ Beyond Seoul, the war machines used during the Great Blackout still remain. Thes
 | Beyond Seoul | War machines from the Great Blackout roam, carrying out their last orders |
 | Builders of the machines | All dead |
 
-The people who survived in the stations later divided into the Government north of the Han River, the Free City in the southwest, and the Arc in Gangnam. How the three factions split is covered in each faction''s article.
+The people who survived in the stations later divided into the Government north of the Han River, the Free City south of the Han River, and the Arc in Gangnam-gu. How the three factions split is covered in each faction''s article.
 
 <a id="왜-백-년인가"></a>
 
@@ -28601,8 +28601,8 @@ In 2126, about a hundred years after the Great Blackout, three factions remain i
 | Faction | Territory | Districts | Top office |
 |---|---|---|---|
 | Government | North of the Han River | 14 | Presidency vacant at the opening; leading candidate Kim Yeongyu |
-| Free City | Southwest | 7 | Chair of the Board I Ilseop |
-| Arc | Gangnam | 4 | Hierophant Go Ye-jin |
+| Free City | South of the Han River | 10 | Chair of the Board I Ilseop |
+| Arc | Gangnam-gu | 1 | Hierophant Go Ye-jin |
 
 **A. The Government**
 
@@ -28610,11 +28610,11 @@ The Government rules the 14 districts north of the Han River. On paper it mainta
 
 **B. The Free City**
 
-The Free City consists of the 7 districts in the southwest. Rather than a single power, it is a collection of independent cities standing on their own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. The Free City''s weapons are people and food, and its doctors let it hold out longest. Its ranks are Stationmaster, Division Chief, Guild Master and Director, and Directors are appointed by the Board. At the top is the Chair of the Board, I Ilseop. By rank his house is a Director like any other, but because people want them to lead and they do in fact act as leaders, the house has held the Chair of the Board for generations. Refusing to be ruled while leaning on one house is the contradiction of the Free City. There is no name for these cities taken together.
+The Free City consists of the 10 districts south of the Han River. Rather than a single power, it is a collection of independent cities standing on their own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. The Free City''s weapons are people and food, and its doctors let it hold out longest. Its ranks are Stationmaster, Division Chief, Guild Master and Director, and Directors are appointed by the Board. At the top is the Chair of the Board, I Ilseop. By rank his house is a Director like any other, but because people want them to lead and they do in fact act as leaders, the house has held the Chair of the Board for generations. Refusing to be ruled while leaning on one house is the contradiction of the Free City. There is no name for these cities taken together.
 
 **C. The Arc**
 
-The Arc consists of the 4 districts of Gangnam. It split off from the Free City, and the Gangnam shelters were united under the name Arc around 2122. Go Ye-jin, a former engineer, is the Messiah and Hierophant. Its ranks are Stationmaster, Division Chief, Bishop and Cardinal, and Cardinals are ordained by the Hierophant. The Arc has replaced all earlier religions. Believers receive baptism, in which parts of the body are replaced with machinery, and in the Arc faith is counted by the number of implanted body parts.
+The Arc consists of Gangnam-gu. It split off from the Free City, and the Gangnam shelters were united under the name Arc around 2122. Go Ye-jin, a former engineer, is the Messiah and Hierophant. Its ranks are Stationmaster, Division Chief, Bishop and Cardinal, and Cardinals are ordained by the Hierophant. The Arc has replaced all earlier religions. Believers receive baptism, in which parts of the body are replaced with machinery, and in the Arc faith is counted by the number of implanted body parts.
 
 **D. Beyond Seoul**
 
@@ -28624,7 +28624,7 @@ Beyond Seoul, the war machines used during the Great Blackout roam about carryin
 
 ## Faith
 
-After the Great Blackout, the only organized faith in Seoul is the Arc. The Arc replaced every religion that came before it, and none of the old religions'' hierarchies or titles survive. The Arc is a faction occupying the 4 districts of Gangnam, and it split off from the Free City.
+After the Great Blackout, the only organized faith in Seoul is the Arc. The Arc replaced every religion that came before it, and none of the old religions'' hierarchies or titles survive. The Arc is a faction occupying Gangnam-gu, and it split off from the Free City.
 
 **A. Origins**
 
@@ -28707,7 +28707,7 @@ Go Ye-jin calls the First AI "God," because human language has no other word for
 | 서울 밖 | 대정전 때의 전쟁 기계가 마지막 명령을 수행하며 돌아다님 |
 | 기계를 만든 사람 | 모두 죽음 |
 
-역에서 살아남은 사람들은 이후 한강 북쪽의 정부, 남서쪽의 자유도시, 강남의 아크로 나뉘었다. 세 세력이 갈라진 경위는 각 세력 문서에서 다룬다.
+역에서 살아남은 사람들은 이후 한강 북쪽의 정부, 한강 이남 10구의 자유도시, 강남구의 아크로 나뉘었다. 세 세력이 갈라진 경위는 각 세력 문서에서 다룬다.
 
 <a id="왜-백-년인가"></a>
 
@@ -28740,8 +28740,8 @@ Go Ye-jin calls the First AI "God," because human language has no other word for
 | 세력 | 영역 | 구 | 최상단 |
 |---|---|---|---|
 | 정부 | 한강 북쪽 | 14 | 대통령 김연규 |
-| 자유도시 | 남서쪽 | 7 | 이사회장 이일섭 |
-| 아크 | 강남 | 4 | 교주 고예진 |
+| 자유도시 | 한강 이남 | 10 | 이사회장 이일섭 |
+| 아크 | 강남구 | 1 | 교주 고예진 |
 
 **가. 정부**
 
@@ -28749,11 +28749,11 @@ Go Ye-jin calls the First AI "God," because human language has no other word for
 
 **나. 자유도시**
 
-자유도시는 남서쪽 7구다. 하나의 권력이 아니라 각자 선 독립 도시들이며, 지배를 거부하는 것을 자유로 여긴다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다. 계급은 역장, 본부장, 조합장, 이사이고, 이사는 이사회가 임명한다. 최상단은 이사회장 이일섭이다. 이일섭의 가문은 계급으로는 다른 이사와 같은 이사지만, 사람들이 그들이 이끌어 주기를 바라고 실제로 지도자 노릇을 하므로 대대로 이사회장을 맡는다. 지배를 거부하면서 한 가문에 기대는 것이 자유도시의 모순이다. 이 도시들을 묶어 부르는 이름은 없다.
+자유도시는 한강 이남 10구다. 하나의 권력이 아니라 각자 선 독립 도시들이며, 지배를 거부하는 것을 자유로 여긴다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다. 계급은 역장, 본부장, 조합장, 이사이고, 이사는 이사회가 임명한다. 최상단은 이사회장 이일섭이다. 이일섭의 가문은 계급으로는 다른 이사와 같은 이사지만, 사람들이 그들이 이끌어 주기를 바라고 실제로 지도자 노릇을 하므로 대대로 이사회장을 맡는다. 지배를 거부하면서 한 가문에 기대는 것이 자유도시의 모순이다. 이 도시들을 묶어 부르는 이름은 없다.
 
 **다. 아크**
 
-아크는 강남 4구다. 자유도시에서 갈라져 나왔고, 강남 대피소들이 2122년 무렵 아크라는 이름으로 묶였다. 엔지니어 출신인 고예진이 메시아이자 교주다. 계급은 역장, 본부장, 주교, 추기경이고, 추기경은 교주가 서품한다. 아크는 이전의 모든 종교를 대체했다. 신도는 몸의 부위를 기계로 바꾸는 세례를 받고, 아크에서는 신앙을 이식한 부위 수로 센다.
+아크는 강남구다. 자유도시에서 갈라져 나왔고, 강남 대피소들이 2122년 무렵 아크라는 이름으로 묶였다. 엔지니어 출신인 고예진이 메시아이자 교주다. 계급은 역장, 본부장, 주교, 추기경이고, 추기경은 교주가 서품한다. 아크는 이전의 모든 종교를 대체했다. 신도는 몸의 부위를 기계로 바꾸는 세례를 받고, 아크에서는 신앙을 이식한 부위 수로 센다.
 
 **라. 서울 밖**
 
@@ -28763,7 +28763,7 @@ Go Ye-jin calls the First AI "God," because human language has no other word for
 
 ## 신앙
 
-대정전 뒤 서울에서 조직된 신앙은 아크 하나다. 아크는 그 이전의 모든 종교를 대체했고, 옛 종교의 직제와 호칭은 남지 않았다. 아크는 강남 4구를 차지하는 세력이며 자유도시에서 갈라져 나왔다.
+대정전 뒤 서울에서 조직된 신앙은 아크 하나다. 아크는 그 이전의 모든 종교를 대체했고, 옛 종교의 직제와 호칭은 남지 않았다. 아크는 강남구를 차지하는 세력이며 자유도시에서 갈라져 나왔다.
 
 **가. 기원**
 
@@ -28796,7 +28796,7 @@ The map shows opening-day surface holdings alongside mapped rail locations. A ra
 
 | Map layer | Coverage |
 |---|---|
-| Surface holdings | The 307 station strongholds of the three factions at the opening (Government 153, Free City 77, Arc 77) |
+| Surface holdings | The 307 station strongholds of the three factions at the opening (Government 153, Free City 130, Arc 24) |
 | Rail locations | Mapped stations and tracks |
 
 ## Winter and Station Depth
@@ -28850,7 +28850,7 @@ For clothing differences between trades at the same depth, see [Characters, Fact
 
 | 표시 항목 | 범위 |
 |---|---|
-| 지상 점유 | 개막일 세 세력(정부·자유도시·아크)의 역 거점 307곳(정부 153, 자유도시 77, 아크 77) |
+| 지상 점유 | 개막일 세 세력(정부·자유도시·아크)의 역 거점 307곳(정부 153, 자유도시 130, 아크 24) |
 | 철도 위치 | 지도에 기록된 역과 선로 |
 
 ## 겨울과 역사의 깊이
