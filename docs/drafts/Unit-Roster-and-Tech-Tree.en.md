@@ -11,7 +11,7 @@ This page turns [The Cost Structure of the Three Factions](/wiki/Cost-Structure/
 
 - There are 48 units: 15 Government, 15 Free Cities, 11 Arc, and 7 shared units derived from roaming machines.
 - There are 51 weapons and pieces of equipment.
-- The leaders are President Kim Yeongyu (Government), Chair of the Board I Ilseop (Free Cities) and Hierophant Go Ye-jin (Arc).
+- The leaders are Kim Yeongyu of the Government (leading candidate for the vacant presidency), Chair of the Board I Ilseop (Free Cities) and Hierophant Go Ye-jin (Arc).
 - Combat values (damage/toughness/pursuit/screen) are starting values on a 0 to 120 scale.
 
 ## Design Principles

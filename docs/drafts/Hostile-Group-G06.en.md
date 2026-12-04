@@ -79,7 +79,7 @@ Below are the grey herons and cormorants that come down close to people in winte
 
 ### G06E10 · Unfrozen drainage pond
 
-- Size and place: The drainage ponds of the depots in Gangnam-gu and Seocho-gu. This is Arc land.
+- Size and place: The drainage ponds of the depots in Gangnam-gu (Arc land) and Seocho-gu (Free City land).
 - Winter behavior: Heat rises so they do not freeze and birds gather. They are close to the depot’s inner lines.
 - Danger: Birds and trains collide, and when migrants settle all at once the water is polluted.
 - Response: Keep birds from settling around the inner lines and slow trains.
@@ -108,7 +108,7 @@ Below are the grey herons and cormorants that come down close to people in winte
 
 ## Habitat and Winter Response
 
-A heron’s or cormorant’s territory is set by unfrozen water. North of the river, the wetlands along the Han River toward Seoul Station and the Han riverbank at Nanji (Government land) are large resting places. South of the river, the Han riverbank at Amsa and the drainage ponds at the depots in Gangnam and Seocho (Arc land) give unfrozen shelter, and the drainage ponds become unfrozen pools where migrants gather. As winter deepens, the unfrozen water draws together into one place, and both birds and people target the same spot.
+A heron’s or cormorant’s territory is set by unfrozen water. North of the river, the wetlands along the Han River toward Seoul Station and the Han riverbank at Nanji (Government land) are large resting places. South of the river, the Han riverbank at Amsa and the drainage ponds at the depots in Seocho (Free City land) and Gangnam (Arc land) give unfrozen shelter, and the drainage ponds become unfrozen pools where migrants gather. As winter deepens, the unfrozen water draws together into one place, and both birds and people target the same spot.
 
 When birds gather close to a depot’s inner lines, they collide with trains and cause accidents. Tidying the area around the inner lines so birds cannot settle, and slowing trains, is Arc’s job, but Arc has few people and cannot do it at once. On Government land, people working on pylons and wires carry the risk of collision and electrocution. Free City fish farms can make and fit covers themselves, so damage there is comparatively small.
 
@@ -139,7 +139,7 @@ Good response means blocking food and places to perch. Cover tanks and farms, an
 
 - Stage: 2
 - Trigger: Every time a train passes on the depot’s inner line, the birds take off and the train stops and inspection drags on.
-- Actors: Arc stationmaster in Seocho, train maintenance workers, ordinary citizens
+- Actors: Free City stationmaster in Seocho, train maintenance workers, ordinary citizens
 - Ecological mechanism: Birds learn the repeated train times and quiet inspection hours, and gather beside the tracks or leave according to the schedule.
 - Choices: Change train times / Remove perches around the tracks / Slow the trains
 - Outcomes: Changing times leaves the birds wandering for a few days before they learn again. Removing perches takes labor. Slowing trains slows operations.

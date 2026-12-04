@@ -22,7 +22,7 @@ The Government, the Arc, and the Free City use the same skeleton. Only the name 
 | 10 or more | Commissioner | Cardinal | Director |
 | Head | President | Hierophant | Chair of the Board |
 
-At the top in the winter of 2126 stand President Kim Yeongyu of the Government, Hierophant Go Ye-jin of the Arc, and Chair of the Board I Ilseop of the Free City.
+At the top in the winter of 2126 stand Kim Yeongyu of the Government (leading candidate for the vacant presidency; President Yun Seo-rin died on opening day), Hierophant Go Ye-jin of the Arc, and Chair of the Board I Ilseop of the Free City.
 
 ## How Stationmasters Are Counted
 
@@ -67,7 +67,7 @@ The master of a surface station is the lowest of all stationmasters. A surface s
 | Division Chief | 2 to 4 | Number of stationmasters commanded |
 | Bureau Chief | 5 to 9 | Number of stationmasters commanded |
 | Commissioner | 10 or more | Appointed by the President |
-| President | Head | Kim Yeongyu |
+| President | Head | Vacant at the opening (Yun Seo-rin died on opening day); leading candidate Kim Yeongyu |
 
 On paper, the Government keeps the ministries and elections of the Republic of Korea. The northern Government still holds elections. Every time, the same answer comes out. The President serves for life. The real order of rank follows the table above, by the number of stationmasters commanded.
 

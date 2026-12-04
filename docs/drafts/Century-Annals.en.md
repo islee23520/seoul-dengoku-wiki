@@ -69,4 +69,4 @@ The Gangnam shelters were united under a single name, Arc.
 
 ## Winter 2126: The present
 
-This is where the story begins. The Government's President is Kim Yeongyu, the Free City's Chair of the Board is I Ilseop, and Arc's Hierophant is Go Ye-jin. The winter hasn't ended.
+This is where the story begins. At the opening the Government's presidency is vacant (President Yun Seo-rin died on opening day, and Kim Yeongyu is the leading candidate), the Free City's Chair of the Board is I Ilseop, and Arc's Hierophant is Go Ye-jin. The winter hasn't ended.

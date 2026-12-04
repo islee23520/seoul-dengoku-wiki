@@ -32,7 +32,7 @@ The fourteen districts north of the Han. Government stationmasters sit in a sing
 
 ## Free City Stationmaster Houses
 
-The seven southwestern districts. The Free Cities are independent cities each standing on its own, and their stationmaster houses live by their hands too.
+The ten districts south of the Han River (the seven southwestern districts plus Seocho, Songpa, and Gangdong). The Free Cities are independent cities each standing on its own, and their stationmaster houses live by their hands too.
 
 - **Yeongdeungpo Waiting Hall, the Byeon Goun house.** Holds the waiting hall duty, receiving and sending off the people and loads that pass through.
 - **Guro Concourse, the Byeon Siram house.** Holds the same waiting hall duty and also does audit work.
@@ -43,7 +43,7 @@ In the Free Cities, workshop and investment work is organized by guilds rather t
 
 ## Arc Stationmaster Houses
 
-The four Gangnam districts. Arc stationmasters sit under the Hierophant in the ladder of bishops and cardinals.
+Gangnam-gu. Arc stationmasters sit under the Hierophant in the ladder of bishops and cardinals.
 
 - **Samseong Station, the O Gyeongjae house.** Holds the duty roster as stationmaster and keeps the original will.
 - **Gangnam Station, the Yongdubong house.** Checks maintenance and armament loading before the rail cavalry sorties.

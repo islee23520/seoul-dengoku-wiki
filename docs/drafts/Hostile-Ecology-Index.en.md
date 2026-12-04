@@ -326,7 +326,7 @@ Grey herons and cormorants are birds that catch fish at the waterside. The heron
 
 - Stage: 2
 - Trigger: Every time a train passes on the depot’s inner line, the birds take off and the train stops and inspection drags on.
-- Actors: Arc stationmaster in Seocho, train maintenance workers, ordinary citizens
+- Actors: Free City stationmaster in Seocho, train maintenance workers, ordinary citizens
 - Ecological mechanism: Birds learn the repeated train times and quiet inspection hours, and gather beside the tracks or leave according to the schedule.
 - Choices: Change train times / Remove perches around the tracks / Slow the trains
 - Outcomes: Changing times leaves the birds wandering for a few days before they learn again. Removing perches takes labor. Slowing trains slows operations.
@@ -654,7 +654,7 @@ It gathers around the heat of charging pads and a lit hour lamp. Low in danger, 
 
 ## G15 · Care Wheel
 
-Care equipment from before the Great Blackout that repeats a protection roster that was never updated. Patrol carts run between Myeongdong in Jung-gu and Ttukseom in Seongdong-gu on Government ground and Garak in Songpa-gu on Arc ground.
+Care equipment from before the Great Blackout that repeats a protection roster that was never updated. Patrol carts run between Myeongdong in Jung-gu and Ttukseom in Seongdong-gu on Government ground and Garak in Songpa-gu on Free City ground.
 
 It reads lit bed lamps and human body heat as people to protect. It does not become a unit; its remaining records are read with Arc software.
 
@@ -665,7 +665,7 @@ It reads lit bed lamps and human body heat as people to protect. It does not bec
 
 ## G16 · Girder Spider
 
-Construction equipment from before the Great Blackout that repeats unfinished drawings. It remains in the utility tunnels beneath the Suseo drawing vault in Gangnam-gu and on the equipment decks at Amsa and Godeok in Gangdong-gu, Arc ground.
+Construction equipment from before the Great Blackout that repeats unfinished drawings. It remains in the utility tunnels beneath the Suseo drawing vault in Gangnam-gu (Arc ground) and on the equipment decks at Amsa and Godeok in Gangdong-gu (Free City ground).
 
 It reads site lights and the heat of distribution boards as unbuilt members and lists them for demolition. Captured, it becomes a trained quadruped unit or a neural-direct quadruped troop.
 
@@ -709,7 +709,7 @@ They read lit lamps and human body heat as rescue targets and approach in files.
 
 ## G26 · Iron Dinosaur
 
-Construction and towing heavy equipment from before the Great Blackout that repeats its last work order. It slept complete at the Changdong depot siding on the Gangnam Line in Dobong-gu (Government) and the Godeok depot on the Gwangjin Line in Gangdong-gu (Arc).
+Construction and towing heavy equipment from before the Great Blackout that repeats its last work order. It slept complete at the Changdong depot siding on the Gangnam Line in Dobong-gu (Government) and the Godeok depot on the Gwangjin Line in Gangdong-gu (Free City).
 
 It reads lit lamps and the heat of a warmed maintenance hall as anomalies in the work zone and sounds its alarm. Captured, it becomes hydraulic siege heavy equipment.
 

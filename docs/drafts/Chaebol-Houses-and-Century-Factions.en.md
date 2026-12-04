@@ -33,7 +33,7 @@ A family that holds no station is a family of commoners. Among commoner families
 
 ## The Government That Rules the City Centre
 
-On paper, the Government keeps the ministries and elections of the Republic of Korea. The northern Government still holds elections. Every time, the same answer comes out. The President is Kim Yeongyu. The President appoints commissioners from among those who command ten or more stationmasters.
+On paper, the Government keeps the ministries and elections of the Republic of Korea. The northern Government still holds elections. Every time, the same answer comes out. At the opening, however, the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu is the leading candidate. The President appoints commissioners from among those who command ten or more stationmasters.
 
 Because stations and appointments are the very foundation of power, that foundation is contested even within the Government. The Government's families clash over commissioner appointments, the Records Office, the Government Complex Guard, stamp duty revenue, the officer corps rolls, the tank depots, and the original seed stores. A family that qualifies but never sees a commissioner appointed from its ranks becomes a source of trouble inside the Government.
 

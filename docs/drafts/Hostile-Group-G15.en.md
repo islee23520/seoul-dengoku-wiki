@@ -12,7 +12,7 @@ The Care Wheel is no faction's enemy. To a person caught in its routine it is a 
 - Machine type: M4 care robot
 - Use: it does not become a unit. The care lists and records left in its memory can be read with Arc software and become material for events over public feeling
 - Steps: all three factions can capture it. Hardware repair is done by the Government (depots) and the Free Cities (maintenance engineers); signal check and wake-up are done by the Arc. A care machine's medical functions cannot stand in for the doctors the Government lacks.
-- Territory: patrol carts run between the temporary bed cells of Myeongdong in Jung-gu and the assistive-device bench at Ttukseom in Seongdong-gu (both Government) and the Garak ration-welfare route in Songpa-gu (Arc ground). The route crosses the Government–Arc boundary, so neither faction can cut the rounds alone.
+- Territory: patrol carts run between the temporary bed cells of Myeongdong in Jung-gu and the assistive-device bench at Ttukseom in Seongdong-gu (both Government) and the Garak ration-welfare route in Songpa-gu (Free City ground). The route crosses the Government–Free City boundary, so neither faction can cut the rounds alone.
 - Draw: it reads lit bed lamps and human body heat as an "anomaly that needs protection" and moves toward them. The low pulse of a sleeper and heating warmth call the rounds. The Government does not field this type as a unit; the remaining records can only be read with Arc software.
 - Units and unlock conditions are in [Unit Roster and Tech Tree](/wiki/Unit-Roster-and-Tech-Tree/).
 

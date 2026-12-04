@@ -12,7 +12,7 @@ The Iron Dinosaur is no faction's enemy. To a person caught in its routine it is
 - Machine type: M13 Iron Dinosaur (dinosaur-form hydraulic heavy machine)
 - Use: the [R-U05 hydraulic siege machine](/wiki/Unit-Roster-and-Tech-Tree/) (L4, numbers proposed) that breaks shutters and blast doors
 - Steps: all three factions can capture it. Hardware repair is done by the Government (depots) and the Free Cities (maintenance engineers); signal check and wake-up are done by the Arc. Only the Government and the Free Cities can maintain the hydraulics, so even if the Arc wakes it, it cannot keep it running for long.
-- Territory: the Changdong depot siding on the Gangnam Line in Dobong-gu (Government) and the maintenance lanes and hangars of the Godeok depot on the Gwangjin Line in Gangdong-gu (Arc). These are machines that slept complete in depots inside Seoul, and they also react to heavy freight wagons coming in from beyond the cordon outside Seoul.
+- Territory: the Changdong depot siding on the Gangnam Line in Dobong-gu (Government) and the maintenance lanes and hangars of the Godeok depot on the Gwangjin Line in Gangdong-gu (Free City). These are machines that slept complete in depots inside Seoul, and they also react to heavy freight wagons coming in from beyond the cordon outside Seoul.
 - Draw: it reads lit lamps and the heat of a warmed maintenance hall as an "anomaly in the work zone" and approaches, sounding its alarm. It unfolds its knee in a long daylight or near human warmth. Captured units are repaired by Government depot and Free City maintenance engineers and used as hydraulic siege heavy equipment. This type is R-U05.
 - Units and unlock conditions are in [Unit Roster and Tech Tree](/wiki/Unit-Roster-and-Tech-Tree/).
 

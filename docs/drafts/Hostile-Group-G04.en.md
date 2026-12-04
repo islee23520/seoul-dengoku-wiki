@@ -108,7 +108,7 @@ Below are the raccoon dogs that come down close to people in winter, set out as 
 
 ## Habitat and Winter Response
 
-A raccoon dog’s territory is set by waterside and pipes. The great habitats are Ttukseom in Seongdong-gu and the Jungnangcheon embankment in Jungnang-gu on Government land, the underground drainage pipes of Yeouido in Yeongdeungpo-gu in the Free City, and the Tancheon embankment in Songpa-gu and Gangnam-gu on Arc land. When snow settles and the streams freeze, they leave their burrows and move to vents on the embankments and underground spaces of stations.
+A raccoon dog’s territory is set by waterside and pipes. The great habitats are Ttukseom in Seongdong-gu and the Jungnangcheon embankment in Jungnang-gu on Government land, the underground drainage pipes of Yeouido in Yeongdeungpo-gu in the Free City, and the Tancheon embankment spanning Songpa-gu (Free City land) and Gangnam-gu (Arc land). When snow settles and the streams freeze, they leave their burrows and move to vents on the embankments and underground spaces of stations.
 
 Raccoon dogs enter stations by three routes: vents, gaps where a shutter does not close, and drains. Deep levels are easily blocked by closing shutters and fitting wire mesh over vents. But people who live on the ground floor and above must block holes under walls and gaps in grain stores themselves. Arc has few people watching the station entrances, so fitting mesh over vents is slow there.
 

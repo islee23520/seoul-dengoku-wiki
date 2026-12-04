@@ -12,7 +12,7 @@ The Girder Spider is no faction's enemy. To a person caught in its routine it is
 - Machine type: M2 inspection robot (four-legged)
 - Use: the source of the four-legged mount [R-U02 stabilized quadruped](/wiki/Unit-Roster-and-Tech-Tree/) (L2) and of the [F-U15 neural-direct quadruped troop](/wiki/Unit-Roster-and-Tech-Tree/) (L5) driven by thought by a surgically linked pilot (numbers proposed)
 - Steps: all three factions can capture it. Hardware repair is done by the Government (depots) and the Free Cities (maintenance engineers); signal check and wake-up are done by the Arc. The thought-control step opens only after a Free City doctor performs neural-link surgery.
-- Territory: the utility tunnels beneath the Suseo drawing vault in Gangnam-gu and the equipment decks at Amsa and Godeok in Gangdong-gu, both Arc ground. These are machines left behind at old construction sites inside Seoul, joined by material signals coming in from beyond the cordon outside Seoul.
+- Territory: the utility tunnels beneath the Suseo drawing vault in Gangnam-gu (Arc ground) and the equipment decks at Amsa and Godeok in Gangdong-gu (Free City ground). These are machines left behind at old construction sites inside Seoul, joined by material signals coming in from beyond the cordon outside Seoul.
 - Draw: it reads site lights and the heat of a distribution board as an "unbuilt member" and lists them for demolition. A stove and human warmth inside a tent count the same. The Arc can switch some of these units on and off, but the engineers who can repair the hardware are in the Government and the Free Cities, so a unit the Arc wakes alone wears out with use.
 - Units and unlock conditions are in [Unit Roster and Tech Tree](/wiki/Unit-Roster-and-Tech-Tree/).
 

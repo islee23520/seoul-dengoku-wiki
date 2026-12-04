@@ -18,7 +18,7 @@ A station has six layers: the surface stronghold, the concourse, platforms and t
 
 **B. What a station covers and what it is worth**
 
-A "station" means the subway station together with the surface stronghold above it. One station is the smallest unit of territory, and a person who holds one station is a stationmaster. A station is worth more the more transfer lines meet in it and the deeper it goes. Surface and elevated stations are worth the least, and the stationmaster of a surface station ranks lowest among stationmasters. The Government holds 153 station strongholds in the 14 districts north of the Han, the Free City 77 in the 7 southwestern districts, and the Arc 77 in the 4 Gangnam districts.
+A "station" means the subway station together with the surface stronghold above it. One station is the smallest unit of territory, and a person who holds one station is a stationmaster. A station is worth more the more transfer lines meet in it and the deeper it goes. Surface and elevated stations are worth the least, and the stationmaster of a surface station ranks lowest among stationmasters. The Government holds 153 station strongholds in the 14 districts north of the Han, the Free City 131 in the 10 districts south of the Han (the 7 southwestern districts plus Seocho, Songpa, and Gangdong), and the Arc 23 in Gangnam-gu.
 
 Depth also divides standing. The deeper the level, the higher the people who live there. Deep levels keep intruders out behind shutters, make the exits easy to control and watch, and are warmed by the ground. Above ground, the higher the floor, the lower the people: high floors are cold and windy and lie open to watching and attack from the air, drones included.
 
