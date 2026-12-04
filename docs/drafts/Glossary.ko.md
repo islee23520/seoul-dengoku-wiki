@@ -16,8 +16,8 @@ section_checkpoint: W3-A final; v4 overhaul
 ## 세력
 
 - **정부**(Government): 한강 북쪽 14구를 다스리는 세력. 최상단은 대통령이다.
-- **자유도시**(Free City), **자유도시들**(Free Cities): 남서쪽 7구에 각자 선 독립 도시들. 지배를 거부하는 것을 자유로 여긴다. 묶어 부르는 이름은 없다.
-- **아크**(Arc): 강남 4구의 신앙 공동체. 자유도시에서 갈라져 나왔다.
+- **자유도시**(Free City), **자유도시들**(Free Cities): 한강 남쪽 10구(남서쪽 7구와 서초·송파·강동)에 각자 선 독립 도시들. 지배를 거부하는 것을 자유로 여긴다. 묶어 부르는 이름은 없다.
+- **아크**(Arc): 강남구의 신앙 공동체. 자유도시에서 갈라져 나왔다.
 - **역**(station): 지하철역과 그 위 지상 성채 영역을 함께 이르는 말. 가장 작은 영토 단위다.
 
 <a id="glossary-s3"></a>
@@ -38,7 +38,7 @@ section_checkpoint: W3-A final; v4 overhaul
 - **본부장**(Division Chief): 역장 둘에서 넷을 거느린 사람. 세 세력 공통이다. 본부장 사이의 급은 거느린 역장 수와 역의 가치로 갈린다.
 - **국장**(Bureau Chief): 정부에서 역장 다섯에서 아홉을 거느린 사람.
 - **청장**(Commissioner): 정부에서 산하 역장이 모두 열 명 이상인 사람. 대통령이 임명한다.
-- **대통령**(President): 정부의 최상단. 종신이다. 현재 대통령은 김연규다.
+- **대통령**(President): 정부의 최상단. 종신이다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 김연규가 유력 후보다.
 - **주교**(Bishop): 아크에서 역장 다섯에서 아홉을 거느린 사람.
 - **추기경**(Cardinal): 아크에서 산하 역장이 모두 열 명 이상인 사람. 교주가 서품한다.
 - **교주**(Hierophant): 아크의 최상단. 고예진의 직위다.
@@ -53,8 +53,8 @@ section_checkpoint: W3-A final; v4 overhaul
 
 ## 정당
 
-- **OMO당**(OMO Party): 정부의 두 당 가운데 하나.
-- **클로당**(Claw Party): 정부의 두 당 가운데 하나.
+- **OMO당**(OMO Party): 정부의 두 당 가운데 하나. 당수는 김연규이고, 당원은 김연규와 박성수다.
+- **클로당**(Claw Party): 정부의 두 당 가운데 하나. 당수와 당원은 미정이다.
 
 <a id="glossary-s5"></a>
 
@@ -67,7 +67,7 @@ section_checkpoint: W3-A final; v4 overhaul
 
 ## 인물
 
-- **김연규**(Kim Yeongyu): 정부 대통령.
+- **김연규**(Kim Yeongyu): 정부의 지도자이며, 개막 시점 공석 선거의 유력 후보다.
 - **이일섭**(I Ilseop): 신경 연결 의술 의료 가문의 후계자. 자유도시 이사회장.
 - **고예진**(Go Ye-jin): 엔지니어 출신 아크 교주. 신도들은 메시아라고 부른다. 자유도시 출신.
 - **민웅기**(Min Ung-gi): 이일섭의 측근.
@@ -109,10 +109,10 @@ section_checkpoint: W3-A final; v4 overhaul
 | 금천구 | Geumcheon-gu | 자유도시 |
 | 동작구 | Dongjak-gu | 자유도시 |
 | 관악구 | Gwanak-gu | 자유도시 |
-| 서초구 | Seocho-gu | 아크 |
+| 서초구 | Seocho-gu | 자유도시 |
 | 강남구 | Gangnam-gu | 아크 |
-| 송파구 | Songpa-gu | 아크 |
-| 강동구 | Gangdong-gu | 아크 |
+| 송파구 | Songpa-gu | 자유도시 |
+| 강동구 | Gangdong-gu | 자유도시 |
 
 <a id="glossary-s8"></a>
 

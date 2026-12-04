@@ -55,7 +55,7 @@ The principal markets where bulk goods moved — Garak Market, Gangseo Market, Y
 
 A. Basis of territory
 
-Faction territory does not replace the districts. Place names, stations, and facilities remain as they were. The smallest unit of territory is the station, and a "station" means the subway station together with the surface stronghold above it. Counted by the stations they hold, the Government has 153 station strongholds in the 14 districts north of the Han River, the Free City 77 in the 7 southwestern districts, and the Arc 77 in the 4 Gangnam districts.
+Faction territory does not replace the districts. Place names, stations, and facilities remain as they were. The smallest unit of territory is the station, and a "station" means the subway station together with the surface stronghold above it. Counted by the stations they hold, the Government has 153 station strongholds in the 14 districts north of the Han River, the Free City 131 in the 10 districts south of the Han River (the 7 southwestern districts plus Seocho, Songpa, and Gangdong), and the Arc 23 in Gangnam-gu.
 
 | District | Faction |
 |---|---|
@@ -80,10 +80,10 @@ Faction territory does not replace the districts. Place names, stations, and fac
 | Geumcheon-gu | Free City |
 | Dongjak-gu | Free City |
 | Gwanak-gu | Free City |
-| Seocho-gu | Arc |
+| Seocho-gu | Free City |
 | Gangnam-gu | Arc |
-| Songpa-gu | Arc |
-| Gangdong-gu | Arc |
+| Songpa-gu | Free City |
+| Gangdong-gu | Free City |
 
 B. Ownership and occupation
 
@@ -105,7 +105,7 @@ Rank in all three factions is set by the number of stationmasters a person comma
 | 2-4 | Division Chief | Division Chief | Division Chief |
 | 5-9 | Bureau Chief | Bishop | Guild Master |
 | 10 or more (all stationmasters below) | Commissioner | Cardinal | Director |
-| Top | President (Kim Yeongyu) | Hierophant (Go Yejin) | Chair of the Board (I Ilseop) |
+| Top | President (vacant at the opening; leading candidate Kim Yeongyu) | Hierophant (Go Yejin) | Chair of the Board (I Ilseop) |
 
 B. Appointment and precedence
 

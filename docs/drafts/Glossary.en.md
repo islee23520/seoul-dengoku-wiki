@@ -16,8 +16,8 @@ This page collects the terms the wiki shares. English spellings accompany each e
 ## Factions
 
 - **Government**: the faction ruling the fourteen districts north of the Han River. Its top office is the President.
-- **Free City**, **Free Cities**: the independent cities standing on their own across the seven southwestern districts. They hold that refusing to be ruled is freedom. There is no name for them taken together.
-- **Arc**: the faith community of the four Gangnam districts, split from the Free City.
+- **Free City**, **Free Cities**: the independent cities standing on their own across the ten districts south of the Han River (the seven southwestern districts plus Seocho, Songpa, and Gangdong). They hold that refusing to be ruled is freedom. There is no name for them taken together.
+- **Arc**: the faith community of Gangnam-gu, split from the Free City.
 - **Station**: a subway station together with the fortified ground above it. It is the smallest unit of territory.
 
 <a id="glossary-s3"></a>
@@ -38,7 +38,7 @@ The three factions share one frame. A person's step is set by the number of Stat
 - **Division Chief**: a person with two to four Stationmasters under them. Shared by all three factions. Among Division Chiefs, standing follows the number of Stationmasters and the worth of their stations.
 - **Bureau Chief**: in the Government, a person with five to nine Stationmasters under them.
 - **Commissioner**: in the Government, a person with ten or more Stationmasters under them in total. Appointed by the President.
-- **President**: the top of the Government. The term is for life. The current President is Kim Yeongyu.
+- **President**: the top of the Government. The office is for life. At the opening the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu is the leading candidate.
 - **Bishop**: in the Arc, a person with five to nine Stationmasters under them.
 - **Cardinal**: in the Arc, a person with ten or more Stationmasters under them in total. Ordained by the Hierophant.
 - **Hierophant**: the top of the Arc. Go Ye-jin's office.
@@ -53,8 +53,8 @@ The three factions share one frame. A person's step is set by the number of Stat
 
 ## Parties
 
-- **OMO Party**: one of the Government's two parties.
-- **Claw Party**: one of the Government's two parties.
+- **OMO Party**: one of the Government's two parties. Its leader is Kim Yeongyu, and its members are Kim Yeongyu and Bak Seong-su.
+- **Claw Party**: one of the Government's two parties. Its leader and members are not yet determined.
 
 <a id="glossary-s5"></a>
 
@@ -67,7 +67,7 @@ The three factions share one frame. A person's step is set by the number of Stat
 
 ## People
 
-- **Kim Yeongyu**: President of the Government.
+- **Kim Yeongyu**: leader of the Government, and the leading candidate for the vacant presidency at the opening.
 - **I Ilseop**: heir of a medical house of neural-link medicine. Chair of the Board of the Free Cities.
 - **Go Ye-jin**: Hierophant of Arc, a former engineer. The believers call her the Messiah. She comes from the Free City.
 - **Min Ung-gi**: aide to I Ilseop.
@@ -109,10 +109,10 @@ District names stay as names of the land, and the unit of rule is the station. T
 | Geumcheon-gu | Free City |
 | Dongjak-gu | Free City |
 | Gwanak-gu | Free City |
-| Seocho-gu | Arc |
+| Seocho-gu | Free City |
 | Gangnam-gu | Arc |
-| Songpa-gu | Arc |
-| Gangdong-gu | Arc |
+| Songpa-gu | Free City |
+| Gangdong-gu | Free City |
 
 <a id="glossary-s8"></a>
 

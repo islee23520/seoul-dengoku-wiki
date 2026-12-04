@@ -14,11 +14,11 @@ The unit of land for all three factions is the **station**. Here a station means
 
 | Faction | Land | Districts | Stations (provisional) | People (provisional) | Head | Has | Lacks |
 |---|---|---|---|---|---|---|---|
-| The Government | North of the Han River | 14 | 153 | about 300,000 | President Kim Yeongyu | Large university hospital buildings, the officer class, heavy weapons, tanks, original seed stock | Medical technicians, weapons software |
-| The Free City | Southwest of the Han River | 7 | 77 | about 180,000 | Chair of the Board I Ilseop | Doctors and neural-link medicine, people and food, the Capital Defense Command equipment left in its territory | The officer class, medical-robot software, original seed stock |
-| The Arc | Gangnam | 4 | 77 | about 120,000 | Hierophant Go Ye-jin | A monopoly on ancient data-center software, machine bodies | Factories, heavy weapons, hospitals, direct neural-link surgery |
+| The Government | North of the Han River | 14 | 153 | about 300,000 | Presidency vacant at the opening; leading candidate Kim Yeongyu | Large university hospital buildings, the officer class, heavy weapons, tanks, original seed stock | Medical technicians, weapons software |
+| The Free City | South of the Han River (except Gangnam-gu) | 10 | 131 | about 269,000 | Chair of the Board I Ilseop | Doctors and neural-link medicine, people and food, the Capital Defense Command equipment left in its territory | The officer class, medical-robot software, original seed stock |
+| The Arc | Gangnam-gu | 1 | 23 | about 31,000 | Hierophant Go Ye-jin | A monopoly on ancient data-center software, machine bodies | Factories, heavy weapons, hospitals, direct neural-link surgery |
 
-Station and population counts are provisional values from the [station strongholds](/wiki/strongholds/) data. The Government holds the 14 districts north of the Han River, the Free City holds the 7 districts of Gangseo, Yangcheon, Yeongdeungpo, Guro, Geumcheon, Dongjak, and Gwanak, and the Arc holds the 4 districts of Gangnam, Seocho, Songpa, and Gangdong.
+Station and population counts are provisional values from the [station strongholds](/wiki/strongholds/) data. The Government holds the 14 districts north of the Han River, the Free City holds the 10 districts south of the Han River (Gangseo, Yangcheon, Yeongdeungpo, Guro, Geumcheon, Dongjak, Gwanak, Seocho, Songpa, and Gangdong), and the Arc holds Gangnam-gu.
 
 ## The Shared Rank Skeleton
 
@@ -41,7 +41,7 @@ The rules for each title are covered in [Offices and Ranks](/wiki/Offices-and-Ra
 
 ## The Government
 
-The Government holds the 14 districts north of the Han River and 153 stations. Of the three factions it has the most land and the most people. The President is Kim Yeongyu (K1007). Below the President come commissioners, bureau chiefs, division chiefs, and stationmasters.
+The Government holds the 14 districts north of the Han River and 153 stations. Of the three factions it has the most land and the most people. At the opening the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu (K1007) is the leading candidate. Below the President come commissioners, bureau chiefs, division chiefs, and stationmasters.
 
 - **A country on paper.** On paper, the Government keeps the ministries and elections of the Republic of Korea. The northern Government still holds elections. Every time, the same answer comes out. The real order of rank is set not by the paperwork but by the number of stationmasters a person commands.
 - **The register.** The Government recognizes as citizens only the people written in its own register. Scarcity made children take up their parents' work, and that produced a hardened vertical hierarchy.
@@ -53,7 +53,7 @@ The Government Complex Seoul (209 Sejong-daero, Jongno-gu) and Cheong Wa Dae (1 
 
 ## The Free City
 
-The Free City is a set of cities spread over 7 districts and 77 stations southwest of the Han River. Most residents are technicians who live by their hands. Almost all of Seoul's doctors and neural-link surgeons are in the Free City. The Free City's weapons are people and food, and because it has doctors, it holds out a long time.
+The Free City is a set of cities spread over 10 districts south of the Han River (the 7 southwestern districts plus Seocho, Songpa, and Gangdong) and 131 stations. Most residents are technicians who live by their hands. Almost all of Seoul's doctors and neural-link surgeons are in the Free City. The Free City's weapons are people and food, and because it has doctors, it holds out a long time.
 
 - **The Board.** The one common body that joins the cities is the Board. A person who commands ten or more stationmasters is a director, and directors are appointed by the Board. There is no separate name for the Free City as a group.
 - **The Chair of the Board.** The Chair of the Board is I Ilseop. The I family is a medical family that has handed down neural-link medicine for generations, and I Ilseop is its heir. The family's home ground is Gwanak. I Ilseop's close aide is Min Ung-gi.
@@ -70,7 +70,7 @@ Yet the people of the Free City want the I family to lead them. The I family has
 
 ## The Arc
 
-The Arc holds the 4 districts of Gangnam and 77 stations. It originally split off from the Free City. Its Hierophant is Go Ye-jin, an engineer by training. The faithful call her the Messiah. Below the Hierophant come cardinals, bishops, division chiefs, and stationmasters. Cardinals are ordained by the Hierophant.
+The Arc holds Gangnam-gu and 23 stations. It originally split off from the Free City. Its Hierophant is Go Ye-jin, an engineer by training. The faithful call her the Messiah. Below the Hierophant come cardinals, bishops, division chiefs, and stationmasters. Cardinals are ordained by the Hierophant.
 
 - **Baptism.** The faithful replace parts of their bodies with machines. This is baptism. In the Arc, faith is counted by the number of implanted parts. The machine bodies the Arc fits take only simple commands. A direct neural link that moves by thought has to be performed by a Free City doctor.
 - **The power of software.** The Arc holds a monopoly on ancient data-center software. It has no material base such as factories, heavy weapons, or hospitals, and it is armed only at the rifle level. The Arc's weapon is the power to switch other people's hardware on and off. Every time it uses that power, the other side suspects a backdoor.
@@ -78,7 +78,7 @@ The Arc holds the 4 districts of Gangnam and 77 stations. It originally split of
 - **Close aide.** Go Ye-jin's close aide is Ji Yeon-hui (K1017).
 - **Priests.** Who the Arc's priests are is undecided.
 
-The Arc does not draw a fortified line above ground. It defends itself by sealing its deep levels. The Express Bus Terminal and Suseo (three lines each) are the Arc stations with the most lines.
+The Arc does not draw a fortified line above ground. It defends itself by sealing its deep levels. Suseo (three lines) is the Arc station with the most lines.
 
 ## A Structure of Mutual Dependence
 
@@ -125,10 +125,10 @@ Doctors, officers, and technicians are resources that cannot simply cross a fact
 | 19 | Geumcheon-gu | Free City | 3 |
 | 20 | Dongjak-gu | Free City | 14 |
 | 21 | Gwanak-gu | Free City | 8 |
-| 22 | Seocho-gu | Arc | 18 |
+| 22 | Seocho-gu | Free City | 18 |
 | 23 | Gangnam-gu | Arc | 23 |
-| 24 | Songpa-gu | Arc | 23 |
-| 25 | Gangdong-gu | Arc | 13 |
+| 24 | Songpa-gu | Free City | 23 |
+| 25 | Gangdong-gu | Free City | 13 |
 
 Districts remain as geographic units that divide the land. Rank is counted by stations, not by districts. Holding an entire district carries no separate title.
 
@@ -146,12 +146,12 @@ Stations remain the places people live even after the Great Blackout. Undergroun
 | Central | Anguk | Jongno-gu | Government |
 | Central | Yongsan | Yongsan-gu | Government |
 | East | Jegi-dong | Dongdaemun-gu | Government |
-| East | Amsa | Gangdong-gu | Arc |
+| East | Amsa | Gangdong-gu | Free City |
 | East | Guui | Gwangjin-gu | Government |
 | Northeast | Sinnae | Jungnang-gu | Government |
 | South | Samseong | Gangnam-gu | Arc |
-| South | Gangnam | Seocho-gu | Arc |
-| South | Yangjae | Seocho-gu | Arc |
+| South | Gangnam | Seocho-gu | Free City |
+| South | Yangjae | Seocho-gu | Free City |
 | South | Noksapyeong | Yongsan-gu | Government |
 
 <a id="비운-권역"></a>

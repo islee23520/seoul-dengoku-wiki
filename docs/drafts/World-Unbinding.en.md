@@ -88,25 +88,25 @@ Modern and future weapons, humanoids, and machines still exist, but they are sca
 
 ## The Three Factions of Seoul and the World Beyond
 
-In 2126, about a hundred years after the Great Blackout, three factions remain in Seoul: the Government, the Free City, and the Arc. Seoul's twenty-five districts are divided 14 for the Government, 7 for the Free City, and 4 for the Arc, and the smallest unit of rule is the station. People live in the subway stations, and only as many survived as the stations could hold. The map structure of stations and lines is described in [Seoul and Subway Layers](/wiki/World-and-Subway-Layers/).
+In 2126, about a hundred years after the Great Blackout, three factions remain in Seoul: the Government, the Free City, and the Arc. Seoul's twenty-five districts are divided 14 for the Government, 10 for the Free City, and 1 for the Arc, and the smallest unit of rule is the station. People live in the subway stations, and only as many survived as the stations could hold. The map structure of stations and lines is described in [Seoul and Subway Layers](/wiki/World-and-Subway-Layers/).
 
 | Faction | Territory | Districts | Top office |
 |---|---|---|---|
-| Government | North of the Han River | 14 | President Kim Yeongyu |
-| Free City | Southwest | 7 | Chair of the Board I Ilseop |
-| Arc | Gangnam | 4 | Hierophant Go Ye-jin |
+| Government | North of the Han River | 14 | Presidency vacant at the opening; leading candidate Kim Yeongyu |
+| Free City | South of the Han River (except Gangnam-gu) | 10 | Chair of the Board I Ilseop |
+| Arc | Gangnam-gu | 1 | Hierophant Go Ye-jin |
 
 **A. The Government**
 
-The Government rules the 14 districts north of the Han River. On paper it maintains ministries representing the three branches of the Republic of Korea and a multiparty system, but in reality only two parties remain. At the top is a President for Life, now Kim Yeongyu. Below the President are the Stationmasters, Division Chiefs, Bureau Chiefs and Commissioners, and the Commissioners are appointed by the President. The Government recognizes as citizens only those recorded in its ledgers, and these people are effectively serfs. Scarcity made children inherit their parents' work, and the hierarchy hardened as a result. The Government regards the land across the river as a place inhabited by barbarians.
+The Government rules the 14 districts north of the Han River. On paper it maintains ministries representing the three branches of the Republic of Korea and a multiparty system, but in reality only two parties remain. At the top is a President for Life, though the office is vacant at the opening: President Yun Seo-rin died on opening day, and Kim Yeongyu is the leading candidate. Below the President are the Stationmasters, Division Chiefs, Bureau Chiefs and Commissioners, and the Commissioners are appointed by the President. The Government recognizes as citizens only those recorded in its ledgers, and these people are effectively serfs. Scarcity made children inherit their parents' work, and the hierarchy hardened as a result. The Government regards the land across the river as a place inhabited by barbarians.
 
 **B. The Free City**
 
-The Free City consists of the 7 districts in the southwest. Rather than a single power, it is a collection of independent cities standing on their own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul's doctors and neural-link surgeons are in the Free City. The Free City's weapons are people and food, and its doctors let it hold out longest. Its ranks are Stationmaster, Division Chief, Guild Master and Director, and Directors are appointed by the Board. At the top is the Chair of the Board, I Ilseop. By rank his house is a Director like any other, but because people want them to lead and they do in fact act as leaders, the house has held the Chair of the Board for generations. Refusing to be ruled while leaning on one house is the contradiction of the Free City. There is no name for these cities taken together.
+The Free City consists of the 10 districts south of the Han River (the 7 southwestern districts plus Seocho, Songpa, and Gangdong). Rather than a single power, it is a collection of independent cities standing on their own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul's doctors and neural-link surgeons are in the Free City. The Free City's weapons are people and food, and its doctors let it hold out longest. Its ranks are Stationmaster, Division Chief, Guild Master and Director, and Directors are appointed by the Board. At the top is the Chair of the Board, I Ilseop. By rank his house is a Director like any other, but because people want them to lead and they do in fact act as leaders, the house has held the Chair of the Board for generations. Refusing to be ruled while leaning on one house is the contradiction of the Free City. There is no name for these cities taken together.
 
 **C. The Arc**
 
-The Arc consists of the 4 districts of Gangnam. It split off from the Free City, and the Gangnam shelters were united under the name Arc around 2122. Go Ye-jin, a former engineer, is the Messiah and Hierophant. Its ranks are Stationmaster, Division Chief, Bishop and Cardinal, and Cardinals are ordained by the Hierophant. The Arc has replaced all earlier religions. Believers receive baptism, in which parts of the body are replaced with machinery, and in the Arc faith is counted by the number of implanted body parts.
+The Arc consists of Gangnam-gu. It split off from the Free City, and the Gangnam shelters were united under the name Arc around 2122. Go Ye-jin, a former engineer, is the Messiah and Hierophant. Its ranks are Stationmaster, Division Chief, Bishop and Cardinal, and Cardinals are ordained by the Hierophant. The Arc has replaced all earlier religions. Believers receive baptism, in which parts of the body are replaced with machinery, and in the Arc faith is counted by the number of implanted body parts.
 
 **D. Beyond Seoul**
 
@@ -116,7 +116,7 @@ Beyond Seoul, the war machines used during the Great Blackout roam about carryin
 
 ## Faith
 
-After the Great Blackout, the only organized faith in Seoul is the Arc. The Arc replaced every religion that came before it, and none of the old religions' hierarchies or titles survive. The Arc is a faction occupying the 4 districts of Gangnam, and it split off from the Free City.
+After the Great Blackout, the only organized faith in Seoul is the Arc. The Arc replaced every religion that came before it, and none of the old religions' hierarchies or titles survive. The Arc is a faction occupying Gangnam-gu, and it split off from the Free City.
 
 **A. Origins**
 

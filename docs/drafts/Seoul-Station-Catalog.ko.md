@@ -23,7 +23,7 @@ model: cpa/claude-opus-5-5; 0 completion calls; replacements written by the agen
 
 다. 세력별 영토
 
-정부는 한강 북쪽 14구의 역 거점 153곳, 자유도시는 남서쪽 7구의 77곳, 아크는 강남 4구의 77곳을 쥔다. 아래 구별 표의 '역 거점' 수는 [역 거점](/wiki/strongholds/)에 실린 307곳을 구별로 센 것이며, 별칭 행과 거점으로 세지 않는 지도 항목 때문에 표의 행 수와 다르다.
+정부는 한강 북쪽 14구의 역 거점 153곳, 자유도시는 한강 남쪽 10구(남서쪽 7구와 서초·송파·강동)의 131곳, 아크는 강남구의 23곳을 쥔다. 아래 구별 표의 '역 거점' 수는 [역 거점](/wiki/strongholds/)에 실린 307곳을 구별로 센 것이며, 별칭 행과 거점으로 세지 않는 지도 항목 때문에 표의 행 수와 다르다.
 
 ## 강남구 (24)
 
@@ -58,7 +58,7 @@ model: cpa/claude-opus-5-5; 0 completion calls; replacements written by the agen
 
 ## 강동구 (14)
 
-세력: 아크 · 역 거점 13곳
+세력: 자유도시 · 역 거점 13곳
 
 | 이름 | 영문 | 위도 | 경도 | 네트워크 |
 |---|---|---|---|---|
@@ -296,7 +296,7 @@ model: cpa/claude-opus-5-5; 0 completion calls; replacements written by the agen
 
 ## 서초구 (21)
 
-세력: 아크 · 역 거점 18곳
+세력: 자유도시 · 역 거점 18곳
 
 | 이름 | 영문 | 위도 | 경도 | 네트워크 |
 |---|---|---|---|---|
@@ -364,7 +364,7 @@ model: cpa/claude-opus-5-5; 0 completion calls; replacements written by the agen
 
 ## 송파구 (24)
 
-세력: 아크 · 역 거점 23곳
+세력: 자유도시 · 역 거점 23곳
 
 | 이름 | 영문 | 위도 | 경도 | 네트워크 |
 |---|---|---|---|---|

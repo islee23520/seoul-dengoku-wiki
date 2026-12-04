@@ -14,7 +14,7 @@ In the Seoul of 2126, Arc is the one organised religion. Arc replaced every reli
 
 **A. Arc's Place**
 
-Arc is a faith community that split from the Free City and settled in the four Gangnam districts. Its Hierophant is Go Ye-jin, and the believers call her the Messiah. Go Ye-jin is a former engineer who grew up in the Free City, and she claims no occupation other than Hierophant.
+Arc is a faith community that split from the Free City and settled in Gangnam-gu. Its Hierophant is Go Ye-jin, and the believers call her the Messiah. Go Ye-jin is a former engineer who grew up in the Free City, and she claims no occupation other than Hierophant.
 
 **B. Baptism**
 
@@ -47,11 +47,11 @@ Winter is the problem Arc's teaching answered. People fled the cold into the sub
 
 The religions that stood before Arc do not remain. In today's Seoul there is no organised religion other than Arc.
 
-## Households and Humanoid Retainers
+## Households and Humanoid Attendants
 
-Higher-ranking houses retain humanoids for ledger checks, communication, escort assistance, and household work. Admission requires quarters, a responsible maintainer, spare parts, and sustained power. Rank makes these resources easier to secure but does not create retainers or maintenance supplies by itself. Each humanoid remains subject to its own memory and communication limits and does not know every affair of the house.
+Higher-ranking houses retain humanoids for ledger checks, communication, escort assistance, and household work. Admission requires quarters, a responsible maintainer, spare parts, and sustained power. Rank makes these resources easier to secure but does not create attendants or maintenance supplies by itself. Each humanoid remains subject to its own memory and communication limits and does not know every affair of the house.
 
-A heterosexual male head prefers female humanoid retainers, and a heterosexual female head prefers male retainers. Other orientations do not fix retainers to one gender. This preference concerns household admission, not a romantic or familial relationship. Duties, limits on obedience and refusal, custody, and maintenance responsibility are specified separately for each appointment.
+A heterosexual male head prefers female humanoid attendants, and a heterosexual female head prefers male attendants. Other orientations do not fix attendants to one gender. This preference concerns household admission, not a romantic or familial relationship. Duties, limits on obedience and refusal, custody, and maintenance responsibility are specified separately for each appointment.
 
 Go Ye-jin keeps no humanoid at her side. To command something better than oneself struck her as a contradiction. That is why her bodyguard is a person.
 

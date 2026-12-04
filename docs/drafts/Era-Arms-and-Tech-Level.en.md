@@ -56,7 +56,7 @@ Arms follow the places where facilities, and the people who know how to use them
 
 | Faction | Arms it holds | What it must get from others to use them fully | Starting units |
 |---|---|---|---|
-| Government (President Kim Yeongyu) | Service rifles (restored K2 pattern), squad machine guns, mortars, restored armored carriers and tanks, self-propelled guns, depots | Fire-control, drone and air-defense software (Arc); doctors who can send the badly wounded back (Free Cities) | Service rifle squad, patrol shield squad, officer command team, first-aid team |
+| Government (Kim Yeongyu, leading candidate for the vacant presidency) | Service rifles (restored K2 pattern), squad machine guns, mortars, restored armored carriers and tanks, self-propelled guns, depots | Fire-control, drone and air-defense software (Arc); doctors who can send the badly wounded back (Free Cities) | Service rifle squad, patrol shield squad, officer command team, first-aid team |
 | Free Cities (Chair of the Board I Ilseop) | Capital Defense Command stock rifles, machine guns, armored vehicles and tanks; maintenance tools; doctors and neural-link surgery | Officers to command tanks and heavy weapons together (Government); medical-robot software (Arc); original seed stock (Government) | Conscript rifle company, militia bayonet band, doctor-led aid team, maintenance engineers, rail handcar |
 | Arc (Hierophant Go Ye-jin) | Guard rifles, command-input mechanical bodies, remote-steered insects, net launchers, shutdown signal emitters | Factories and depots to repair chassis (Government); neural-direct surgery that makes a body move by thought (Free City doctors) | Guard riflemen (the Eastern Command), mechanical-body devotees, insect scouts, net capture team |
 

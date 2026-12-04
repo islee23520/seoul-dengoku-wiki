@@ -15,7 +15,7 @@ Where people live follows the same principle. The upper classes live inside stat
 
 | Faction | Holds | Lacks | Result |
 |---|---|---|---|
-| Government (President Kim Yeongyu) | Large university hospital buildings, the officer class, heavy weapons, tanks, depots, the original seed stock | Medical technicians (Free Cities), weapon software (Arc) | Strong in a straight fight, but it can give only first aid, so its wounded do not come back. Its advanced weapons run fully only with Arc software |
+| Government (Kim Yeongyu, leading candidate for the vacant presidency) | Large university hospital buildings, the officer class, heavy weapons, tanks, depots, the original seed stock | Medical technicians (Free Cities), weapon software (Arc) | Strong in a straight fight, but it can give only first aid, so its wounded do not come back. Its advanced weapons run fully only with Arc software |
 | Free Cities (Chair of the Board I Ilseop) | Doctors and neural-link medicine, people and food, Capital Defense Command equipment on its ground | The officer class (Government), medical-robot software (Arc), the original seed stock (Government) | Conscript basic training covers rifles and maintenance, but command of tanks and heavy weapons is limited. With doctors it lasts long |
 | Arc (Hierophant Go Ye-jin) | A monopoly on ancient data-center software, mechanical bodies | Factories, heavy weapons, hospitals, neural-direct surgery (Free City doctors) | Keeps only a minimal rifle-level defense. Its weapon is the power to switch other factions' hardware on and off, and using it breeds distrust of backdoors |
 
@@ -34,7 +34,7 @@ Where people live follows the same principle. The upper classes live inside stat
 
 ### Government
 
-President Kim Yeongyu's Government holds Gangbuk, the Blue House and the Ministry of National Defense. Its officer corps commands tanks and heavy weapons together, so it is the strongest in a straight fight. It also holds several large university hospital buildings, but has no medical technicians to use the operating rooms and imaging equipment, so it gives only first aid. The White Cross, too, is a first-aid and transport body without doctors. So every time the Government wins it loses wounded soldiers and its strength shrinks. Its precision weapons run fully only with Arc software, and because the Arc can switch them off, the Government hesitates before all-out war.
+Kim Yeongyu's Government holds Gangbuk, the Blue House and the Ministry of National Defense. Its officer corps commands tanks and heavy weapons together, so it is the strongest in a straight fight. It also holds several large university hospital buildings, but has no medical technicians to use the operating rooms and imaging equipment, so it gives only first aid. The White Cross, too, is a first-aid and transport body without doctors. So every time the Government wins it loses wounded soldiers and its strength shrinks. Its precision weapons run fully only with Arc software, and because the Arc can switch them off, the Government hesitates before all-out war.
 
 ### Free Cities
 
