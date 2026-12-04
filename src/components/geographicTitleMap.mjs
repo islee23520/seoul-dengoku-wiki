@@ -6,7 +6,7 @@ export function publicGeographicId(id, kind) {
   return `geography:${kind}:${hash.toString(16).padStart(16, '0')}`
 }
 
-export const publicCountyName = name => name.replace(/선거구$/u, ' 백작령')
+export const publicCountyName = name => name.replace(/선거구$/u, ' 지역구')
 
 export function publicGeographicScope(scope) {
   return { ...scope, countyTitleIds: scope.countyTitleIds.map(id => publicGeographicId(id, 'county')) }
