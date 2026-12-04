@@ -319,7 +319,7 @@ export function PersonDetailContent({ detail, personId, feedback = null, feedbac
               {holding.facilityRef && <p data-facility-layer={holding.facilityRef.layerId}>{holding.facilityRef.stationName} · {holding.facilityRef.layerName}</p>}
             </section>)}
           </section>}
-          {!!detail.subordinateHoldings?.length && <section data-subordinate-holdings><h2>공작령 내 봉신 보유 영지</h2>{detail.subordinateHoldings.map(holding => <section key={holding.id}><h3>{holding.name.ko}</h3><p>보유 영주: <Link to={holding.holderRoute}>{holding.holderName}</Link></p><ul>{holding.adminRefs.map(ref => <li key={ref.id}>{ref.name}</li>)}</ul></section>)}</section>}
+          {!!detail.subordinateHoldings?.length && <section data-subordinate-holdings><h2>자치구 안 휘하 인물 보유지</h2>{detail.subordinateHoldings.map(holding => <section key={holding.id}><h3>{holding.name.ko}</h3><p>보유 영주: <Link to={holding.holderRoute}>{holding.holderName}</Link></p><ul>{holding.adminRefs.map(ref => <li key={ref.id}>{ref.name}</li>)}</ul></section>)}</section>}
           <ValuesDesireSection detail={detail} />
 
           <p><Link to={detail.sourceRoute}>정본 원문 위치로 이동</Link></p>

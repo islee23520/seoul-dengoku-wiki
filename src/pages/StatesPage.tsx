@@ -11,7 +11,7 @@ export default function StatesPage() {
   return <article className="wiki-article" data-wiki-shell="react-official">
     <nav className="wiki-breadcrumbs" aria-label="현재 위치"><Link to="/">대문</Link><span aria-hidden="true">›</span><strong>국가와 영지</strong></nav>
     <header className="wiki-article-header"><div><p className="wiki-domain-label">2126년 정치 지도</p><h1>삼국과 중립 영지</h1></div></header>
-    <div className="wiki-prose"><p>규격맹·대한민국정부·종교 연합이 서울 안에서 성립한다. 중앙정보부는 중립이다. 중심 권역은 모든 소속 인물의 거주지나 전 구역의 독점 소유를 뜻하지 않는다.</p></div>
+    <div className="wiki-prose"><p>서울에는 정부(강북 14구)·자유도시들(강남 쪽 10구)·아크(강남구) 세 세력이 있다(정본 2.4). 중심 권역은 모든 소속 인물의 거주지나 전 구역의 독점 소유를 뜻하지 않는다.</p></div>
     {hegemons.map(hegemon => <section key={hegemon.name} className="wiki-prose" aria-label={hegemon.name}>
       <h2><span aria-hidden="true" style={{ color: hegemon.color }}>● </span>{hegemon.name}</h2>
       <p><strong>중심 권역</strong> · {hegemon.centerRegion}</p><p><strong>AI·휴머노이드</strong> · {hegemon.aiPosition}</p>

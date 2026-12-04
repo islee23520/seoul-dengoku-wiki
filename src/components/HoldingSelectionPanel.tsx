@@ -51,7 +51,7 @@ export default function HoldingSelectionPanel({ holding, openingYear, selectedRe
     const person = personById(edge.fromPersonId)
     return person ? [{ person, edge }] : []
   })
-  if (hasOutsideGeometry) return <section className="campaign-holding" aria-label="선택한 개인 영지" data-selected-holding={holding.id}><h3>{holding.name.ko}</h3><p role="alert">E_MAP_GRANULARITY: 서울 백작령보다 작은 구성 요소나 서울 밖 지리는 공개 지도에서 선택할 수 없습니다.</p></section>
+  if (hasOutsideGeometry) return <section className="campaign-holding" aria-label="선택한 개인 영지" data-selected-holding={holding.id}><h3>{holding.name.ko}</h3><p role="alert">E_MAP_GRANULARITY: 서울 지역구보다 작은 구성 요소나 서울 밖 지리는 공개 지도에서 선택할 수 없습니다.</p></section>
   if (!holder || (holding.directLiegePersonId !== null && !liege)) return <section className="campaign-holding" aria-label="선택한 개인 영지" data-selected-holding={holding.id}><h3>{holding.name.ko}</h3><p role="alert">영지의 보유자·직속 주군 인물 정보를 불러오지 못했습니다.</p></section>
   return <section className="campaign-holding" aria-label="선택한 개인 영지" data-selected-holding={holding.id}>
     <header><p className="wiki-domain-label">{openingYear}년 개인 영지 · {holding.id}</p><h3>{holding.name.ko}</h3></header>
@@ -64,7 +64,7 @@ export default function HoldingSelectionPanel({ holding, openingYear, selectedRe
       <div><dt>국가</dt><dd>{holder?.stateName ?? holding.stateId}</dd></div>
       <div><dt>{holding.liegeRelationshipKind === 'preserved-personal-service' ? '기존 인적 봉사 주군' : ownerLiege ? relationLabel(ownerLiege) : '직속 주군'}</dt><dd>{liege ? <Link to={liege.detailRoute}>{liege.name} · {holding.directLiegePersonId}</Link> : '없음'}</dd></div>
       {holding.liegeRelationshipKind === 'preserved-personal-service' && <p>기존 인적 봉사 관계는 보존합니다. 영토 작위의 상위 관할은 별도로 표시한 상위 작위를 따릅니다.</p>}
-      {holding.territorialScale && <div><dt>영토 규모</dt><dd>{holding.territorialScale === 'duchy' ? '공작령 규모' : holding.territorialScale === 'barony' ? '남작령 규모' : holding.territorialScale}</dd></div>}
+      {holding.territorialScale && <div><dt>영토 규모</dt><dd>{holding.territorialScale === 'duchy' ? '자치구 규모' : holding.territorialScale === 'barony' ? '행정동 규모' : holding.territorialScale}</dd></div>}
       <div><dt>보유 범위</dt><dd>{holding.stationRef ? `${holding.stationRef.stationName}역` : holding.landmarkRef ? holding.name.ko : holding.facilityRef ? `${holding.facilityRef.stationName} · ${holding.facilityRef.layerName ?? holding.facilityRef.layerId}` : seoulAdminRefs.length ? `${seoulAdminRefs.length}개 서울 행정구역 참조` : '확인된 지리 경계 없음'}</dd></div>
     </dl>
     {holder && <details><summary>공직 정보</summary><p>{holder.position} · {holder.rank} · {holder.commonTier}</p></details>}

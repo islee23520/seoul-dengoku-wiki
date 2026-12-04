@@ -63,20 +63,20 @@ export default function GeographyPage() {
     <header className="wiki-article-header"><div><p className="wiki-domain-label">서울:전국 공식 위키 · 관찰 자료</p><h1>서울 관찰 지리</h1></div></header>
     <div className="wiki-prose geography-introduction">
       <p>SGIS 2025년 6월 30일 통계 경계 판본 (sgis-20250630)을 표시합니다. 최신 행정 경계를 뜻하지 않습니다.</p>
-      <p>백작령은 서울 국회의원 지역구 단위로 선택합니다. 행정동 남작령 슬롯은 상세 목록으로만 표시합니다. 이 지도는 인물 위치·정치 관할·작위 보유·수여·소유권을 판정하지 않으며, 기존 승인·게시 보류는 유지됩니다.</p>
+      <p>서울 국회의원 지역구 단위로 선택합니다. 행정동 슬롯은 상세 목록으로만 표시합니다. 이 지도는 인물 위치·정치 관할·보유·수여·소유권을 판정하지 않으며, 기존 승인·게시 보류는 유지됩니다.</p>
     </div>
     {!data && !error && <p className="wiki-loading" role="status">서울 관찰 지리 자료를 불러오고 있습니다.</p>}
     {error && <div className="geography-error"><p role="alert">서울 관찰 지리 자료를 불러오지 못했습니다. {error}</p><button type="button" onClick={() => setRequest(value => value + 1)}>다시 불러오기</button></div>}
     {data && <>
-      <div className="geography-controls"><label htmlFor="geography-county">백작령 선택</label><select id="geography-county" value={selectedId} onChange={event => setSelectedId(event.target.value)}><option value="">백작령을 선택하세요</option>{data.counties.map(county => <option key={county.id} value={county.id}>{county.name}</option>)}</select></div>
+      <div className="geography-controls"><label htmlFor="geography-county">지역구 선택</label><select id="geography-county" value={selectedId} onChange={event => setSelectedId(event.target.value)}><option value="">지역구을 선택하세요</option>{data.counties.map(county => <option key={county.id} value={county.id}>{county.name}</option>)}</select></div>
       <div className="geography-grid">
         <figure className="geography-map"><svg viewBox={`0 0 ${data.width} ${data.height}`} aria-labelledby="geography-map-title geography-map-description">
-          <title id="geography-map-title">서울 백작령 관찰 지도</title><desc id="geography-map-description">백작령 경계를 클릭하거나 Tab으로 이동하여 Enter 또는 Space로 선택하세요. 행정동은 상세 목록에 표시됩니다.</desc>
+          <title id="geography-map-title">서울 지역구 관찰 지도</title><desc id="geography-map-description">지역구 경계를 클릭하거나 Tab으로 이동하여 Enter 또는 Space로 선택하세요. 행정동은 상세 목록에 표시됩니다.</desc>
           {data.counties.map(county => <path key={county.id} d={county.path} fillRule="evenodd" role="button" tabIndex={0} aria-label={county.name} aria-pressed={county.id === selectedId} aria-controls="geography-detail" data-county-id={county.id} onClick={() => setSelectedId(county.id)} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); setSelectedId(county.id) } }}><title>{county.name}</title></path>)}
-        </svg><figcaption>{data.counties.length}개 백작령 · SGIS 2025 통계 판본</figcaption></figure>
+        </svg><figcaption>{data.counties.length}개 지역구 · SGIS 2025 통계 판본</figcaption></figure>
         <section id="geography-detail" className="wiki-prose geography-detail" aria-labelledby="geography-detail-title" aria-live="polite">
-          <h2 id="geography-detail-title">{selected?.name ?? '백작령 상세'}</h2>
-          {selected ? <><p>관할 자치구: {selected.jurisdictionGuNames.join(' · ')}</p><h3>행정동 남작령 슬롯 ({selected.slots.length}개)</h3><ul>{selected.slots.map(slot => <li key={slot.id} data-slot-id={slot.id}><strong>{slot.name}</strong><details><summary>지리 식별자</summary><dl><dt>슬롯 ID</dt><dd>{slot.id}</dd><dt>행정동 ID</dt><dd>{slot.dongId}</dd><dt>분할 ID</dt><dd>{slot.fragmentId ?? '분할 없음'}</dd></dl></details>{slot.fragmentId !== null && <p>행정동 분할 슬롯: {slot.fragmentId}</p>}</li>)}</ul></> : <p>지도나 선택 목록에서 백작령을 선택하면 관할 자치구와 행정동 슬롯을 볼 수 있습니다.</p>}
+          <h2 id="geography-detail-title">{selected?.name ?? '지역구 상세'}</h2>
+          {selected ? <><p>관할 자치구: {selected.jurisdictionGuNames.join(' · ')}</p><h3>행정동 슬롯 ({selected.slots.length}개)</h3><ul>{selected.slots.map(slot => <li key={slot.id} data-slot-id={slot.id}><strong>{slot.name}</strong><details><summary>지리 식별자</summary><dl><dt>슬롯 ID</dt><dd>{slot.id}</dd><dt>행정동 ID</dt><dd>{slot.dongId}</dd><dt>분할 ID</dt><dd>{slot.fragmentId ?? '분할 없음'}</dd></dl></details>{slot.fragmentId !== null && <p>행정동 분할 슬롯: {slot.fragmentId}</p>}</li>)}</ul></> : <p>지도나 선택 목록에서 지역구을 선택하면 관할 자치구와 행정동 슬롯을 볼 수 있습니다.</p>}
         </section>
       </div>
       <section className="wiki-prose geography-sources" aria-labelledby="geography-sources-title"><h2 id="geography-sources-title">자료 출처</h2><p>고정 판본: {data.sourceEdition} · 기준일: 2025년 6월 30일. SHA-256은 이 판본의 출처 바이트를 식별합니다.</p><ul>{data.sources.map(source => <li key={source.id}><a href={source.url} rel="noreferrer">{source.id}</a><p>{source.url}</p><details><summary>출처 SHA-256</summary><code>{source.sha256}</code></details></li>)}</ul></section>
