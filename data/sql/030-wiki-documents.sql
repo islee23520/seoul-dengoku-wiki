@@ -432,7 +432,7 @@ The Gangnam shelters were united under a single name, Arc.
 
 ## Winter 2126: The present
 
-This is where the story begins. The Government''s President is Kim Yeongyu, the Free City''s Chair of the Board is I Ilseop, and Arc''s Hierophant is Go Ye-jin. The winter hasn''t ended.
+This is where the story begins. At the opening the Government''s presidency is vacant (President Yun Seo-rin died on opening day, and Kim Yeongyu is the leading candidate), the Free City''s Chair of the Board is I Ilseop, and Arc''s Hierophant is Go Ye-jin. The winter hasn''t ended.
 ', '
 <a id="서울전국-연표-20262126"></a>
 
@@ -498,7 +498,7 @@ This is where the story begins. The Government''s President is Kim Yeongyu, the 
 
 ## 2126년 겨울: 현재
 
-이야기가 시작되는 때다. 정부의 대통령은 김연규, 자유도시의 이사회장은 이일섭, 아크의 교주는 고예진이다. 겨울은 아직 끝나지 않았다.
+이야기가 시작되는 때다. 개막 시점에 정부 대통령직은 공석이다(개막 첫날 대통령 윤서린이 죽었다). 김연규가 유력 후보이고, 자유도시의 이사회장은 이일섭, 아크의 교주는 고예진이다. 겨울은 아직 끝나지 않았다.
 ');
 INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, body_ko_md) VALUES ('Chaebol-Houses-and-Century-Factions', 'Families and the Three Factions', '가문과 세 세력', 'factions', 0, '<a id="재벌-가문과-세기-파벌"></a>
 
@@ -529,7 +529,7 @@ A family that holds no station is a family of commoners. Among commoner families
 
 ## The Government That Rules the City Centre
 
-On paper, the Government keeps the ministries and elections of the Republic of Korea. The northern Government still holds elections. Every time, the same answer comes out. The President is Kim Yeongyu. The President appoints commissioners from among those who command ten or more stationmasters.
+On paper, the Government keeps the ministries and elections of the Republic of Korea. The northern Government still holds elections. Every time, the same answer comes out. At the opening, however, the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu is the leading candidate. The President appoints commissioners from among those who command ten or more stationmasters.
 
 Because stations and appointments are the very foundation of power, that foundation is contested even within the Government. The Government''s families clash over commissioner appointments, the Records Office, the Government Complex Guard, stamp duty revenue, the officer corps rolls, the tank depots, and the original seed stores. A family that qualifies but never sees a commissioner appointed from its ranks becomes a source of trouble inside the Government.
 
@@ -571,7 +571,7 @@ The land outside Seoul is not ruled by people. The AI did not kill humanity dire
 
 ## 도심을 다스리는 정부
 
-정부는 서류상 대한민국의 부처와 선거를 유지한다. 강북 정부는 지금도 선거를 한다. 매번 같은 답이 나온다. 대통령은 김연규다. 대통령은 역장 열 명 이상을 거느린 사람 가운데서 청장을 임명한다.
+정부는 서류상 대한민국의 부처와 선거를 유지한다. 강북 정부는 지금도 선거를 한다. 매번 같은 답이 나온다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 김연규가 유력 후보다. 대통령은 역장 열 명 이상을 거느린 사람 가운데서 청장을 임명한다.
 
 역과 임명이 곧 권력의 기반이므로, 그 기반은 정부 안에서도 다툼의 대상이다. 정부의 가문들은 청장 임명과 기록청, 청사 경비대, 인지세 수입, 장교단 명부, 전차 차고, 원종 씨앗 창고를 두고 맞선다. 자격을 갖추고도 청장에 임명받지 못한 가문은 정부 안의 불씨가 된다.
 
@@ -593,7 +593,7 @@ At the opening in 2126, Seoul is divided among three factions. The fourteen dist
 
 **A. The Government**
 
-On paper the Government keeps the ministries of the three branches of the Republic of Korea and a multiparty system. In practice there are only two parties, the OMO Party and the Claw Party. At the top is the President, who serves for life. The current President is Kim Yeongyu. The Government recognizes as citizens only the people entered in its own registers. It regards the land across the river as where barbarians live.
+On paper the Government keeps the ministries of the three branches of the Republic of Korea and a multiparty system. In practice there are only two parties, the OMO Party and the Claw Party. At the top is the President, who serves for life. At the opening the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu is the leading candidate. The Government recognizes as citizens only the people entered in its own registers. It regards the land across the river as where barbarians live.
 
 **B. The Free City**
 
@@ -689,7 +689,7 @@ The people known by name at the opening are listed below. English spellings foll
 
 | Name | What is known |
 |---|---|
-| Kim Yeongyu | President of the Government. |
+| Kim Yeongyu | Leader of the Government, and the leading candidate for the vacant presidency at the opening. |
 | Go Ye-jin | Hierophant of Arc, a former engineer. The believers call her the Messiah. She comes from the Free City. She has no cover occupation. |
 | I Ilseop | Heir of a medical house of neural-link medicine. Chair of the Board of the Free City. |
 | Min Ung-gi | Aide to I Ilseop. |
@@ -718,7 +718,7 @@ The people known by name at the opening are listed below. English spellings foll
 
 **가. 정부**
 
-정부는 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지한다. 실제로는 OMO당(OMO Party)과 클로당(Claw Party) 두 당뿐이다. 최상단은 대통령(President)이며 종신이다. 지금 대통령은 김연규(Kim Yeongyu)다. 정부는 자기 장부에 기록된 사람만 국민으로 인정한다. 강 건너는 야만인들 사는 데라고 생각한다.
+정부는 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지한다. 실제로는 OMO당(OMO Party)과 클로당(Claw Party) 두 당뿐이다. 최상단은 대통령(President)이며 종신이다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 김연규(Kim Yeongyu)가 유력 후보다. 정부는 자기 장부에 기록된 사람만 국민으로 인정한다. 강 건너는 야만인들 사는 데라고 생각한다.
 
 **나. 자유도시**
 
@@ -814,7 +814,7 @@ The people known by name at the opening are listed below. English spellings foll
 
 | 이름 | 영문 표기 | 알려진 바 |
 |---|---|---|
-| 김연규 | Kim Yeongyu | 정부 대통령. |
+| 김연규 | Kim Yeongyu | 정부의 지도자이며, 개막 시점 공석 선거의 유력 후보다. |
 | 고예진 | Go Ye-jin | 엔지니어 출신 아크 교주. 신도들은 메시아라고 부른다. 자유도시 출신이다. 위장 직업은 없다. |
 | 이일섭 | I Ilseop | 신경 연결 의술 의료 가문의 후계자. 자유도시 이사회장. |
 | 민웅기 | Min Ung-gi | 이일섭의 측근. |
@@ -1238,7 +1238,7 @@ Arms follow the places where facilities, and the people who know how to use them
 
 | Faction | Arms it holds | What it must get from others to use them fully | Starting units |
 |---|---|---|---|
-| Government (President Kim Yeongyu) | Service rifles (restored K2 pattern), squad machine guns, mortars, restored armored carriers and tanks, self-propelled guns, depots | Fire-control, drone and air-defense software (Arc); doctors who can send the badly wounded back (Free Cities) | Service rifle squad, patrol shield squad, officer command team, first-aid team |
+| Government (Kim Yeongyu, leading candidate for the vacant presidency) | Service rifles (restored K2 pattern), squad machine guns, mortars, restored armored carriers and tanks, self-propelled guns, depots | Fire-control, drone and air-defense software (Arc); doctors who can send the badly wounded back (Free Cities) | Service rifle squad, patrol shield squad, officer command team, first-aid team |
 | Free Cities (Chair of the Board I Ilseop) | Capital Defense Command stock rifles, machine guns, armored vehicles and tanks; maintenance tools; doctors and neural-link surgery | Officers to command tanks and heavy weapons together (Government); medical-robot software (Arc); original seed stock (Government) | Conscript rifle company, militia bayonet band, doctor-led aid team, maintenance engineers, rail handcar |
 | Arc (Hierophant Go Ye-jin) | Guard rifles, command-input mechanical bodies, remote-steered insects, net launchers, shutdown signal emitters | Factories and depots to repair chassis (Government); neural-direct surgery that makes a body move by thought (Free City doctors) | Guard riflemen (the Eastern Command), mechanical-body devotees, insect scouts, net capture team |
 
@@ -1741,7 +1741,7 @@ The three factions share one frame. A person''s step is set by the number of Sta
 - **Division Chief**: a person with two to four Stationmasters under them. Shared by all three factions. Among Division Chiefs, standing follows the number of Stationmasters and the worth of their stations.
 - **Bureau Chief**: in the Government, a person with five to nine Stationmasters under them.
 - **Commissioner**: in the Government, a person with ten or more Stationmasters under them in total. Appointed by the President.
-- **President**: the top of the Government. The term is for life. The current President is Kim Yeongyu.
+- **President**: the top of the Government. The office is for life. At the opening the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu is the leading candidate.
 - **Bishop**: in the Arc, a person with five to nine Stationmasters under them.
 - **Cardinal**: in the Arc, a person with ten or more Stationmasters under them in total. Ordained by the Hierophant.
 - **Hierophant**: the top of the Arc. Go Ye-jin''s office.
@@ -1756,8 +1756,8 @@ The three factions share one frame. A person''s step is set by the number of Sta
 
 ## Parties
 
-- **OMO Party**: one of the Government''s two parties.
-- **Claw Party**: one of the Government''s two parties.
+- **OMO Party**: one of the Government''s two parties. Its leader is Kim Yeongyu, and its members are Kim Yeongyu and Bak Seong-su.
+- **Claw Party**: one of the Government''s two parties. Its leader and members are not yet determined.
 
 <a id="glossary-s5"></a>
 
@@ -1770,7 +1770,7 @@ The three factions share one frame. A person''s step is set by the number of Sta
 
 ## People
 
-- **Kim Yeongyu**: President of the Government.
+- **Kim Yeongyu**: leader of the Government, and the leading candidate for the vacant presidency at the opening.
 - **I Ilseop**: heir of a medical house of neural-link medicine. Chair of the Board of the Free Cities.
 - **Go Ye-jin**: Hierophant of Arc, a former engineer. The believers call her the Messiah. She comes from the Free City.
 - **Min Ung-gi**: aide to I Ilseop.
@@ -1870,7 +1870,7 @@ District names stay as names of the land, and the unit of rule is the station. T
 - **본부장**(Division Chief): 역장 둘에서 넷을 거느린 사람. 세 세력 공통이다. 본부장 사이의 급은 거느린 역장 수와 역의 가치로 갈린다.
 - **국장**(Bureau Chief): 정부에서 역장 다섯에서 아홉을 거느린 사람.
 - **청장**(Commissioner): 정부에서 산하 역장이 모두 열 명 이상인 사람. 대통령이 임명한다.
-- **대통령**(President): 정부의 최상단. 종신이다. 현재 대통령은 김연규다.
+- **대통령**(President): 정부의 최상단. 종신이다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 김연규가 유력 후보다.
 - **주교**(Bishop): 아크에서 역장 다섯에서 아홉을 거느린 사람.
 - **추기경**(Cardinal): 아크에서 산하 역장이 모두 열 명 이상인 사람. 교주가 서품한다.
 - **교주**(Hierophant): 아크의 최상단. 고예진의 직위다.
@@ -1885,8 +1885,8 @@ District names stay as names of the land, and the unit of rule is the station. T
 
 ## 정당
 
-- **OMO당**(OMO Party): 정부의 두 당 가운데 하나.
-- **클로당**(Claw Party): 정부의 두 당 가운데 하나.
+- **OMO당**(OMO Party): 정부의 두 당 가운데 하나. 당수는 김연규이고, 당원은 김연규와 박성수다.
+- **클로당**(Claw Party): 정부의 두 당 가운데 하나. 당수와 당원은 미정이다.
 
 <a id="glossary-s5"></a>
 
@@ -1899,7 +1899,7 @@ District names stay as names of the land, and the unit of rule is the station. T
 
 ## 인물
 
-- **김연규**(Kim Yeongyu): 정부 대통령.
+- **김연규**(Kim Yeongyu): 정부의 지도자이며, 개막 시점 공석 선거의 유력 후보다.
 - **이일섭**(I Ilseop): 신경 연결 의술 의료 가문의 후계자. 자유도시 이사회장.
 - **고예진**(Go Ye-jin): 엔지니어 출신 아크 교주. 신도들은 메시아라고 부른다. 자유도시 출신.
 - **민웅기**(Min Ung-gi): 이일섭의 측근.
@@ -19952,7 +19952,7 @@ The Government, the Arc, and the Free City use the same skeleton. Only the name 
 | 10 or more | Commissioner | Cardinal | Director |
 | Head | President | Hierophant | Chair of the Board |
 
-At the top in the winter of 2126 stand President Kim Yeongyu of the Government, Hierophant Go Ye-jin of the Arc, and Chair of the Board I Ilseop of the Free City.
+At the top in the winter of 2126 stand Kim Yeongyu of the Government (leading candidate for the vacant presidency; President Yun Seo-rin died on opening day), Hierophant Go Ye-jin of the Arc, and Chair of the Board I Ilseop of the Free City.
 
 ## How Stationmasters Are Counted
 
@@ -19997,7 +19997,7 @@ The master of a surface station is the lowest of all stationmasters. A surface s
 | Division Chief | 2 to 4 | Number of stationmasters commanded |
 | Bureau Chief | 5 to 9 | Number of stationmasters commanded |
 | Commissioner | 10 or more | Appointed by the President |
-| President | Head | Kim Yeongyu |
+| President | Head | Vacant at the opening (Yun Seo-rin died on opening day); leading candidate Kim Yeongyu |
 
 On paper, the Government keeps the ministries and elections of the Republic of Korea. The northern Government still holds elections. Every time, the same answer comes out. The President serves for life. The real order of rank follows the table above, by the number of stationmasters commanded.
 
@@ -20075,7 +20075,7 @@ The common body of the Free City is called the Board.
 | 10 이상 | 청장 | 추기경 | 이사 |
 | 최상단 | 대통령 | 교주 | 이사회장 |
 
-2126년 겨울의 최상단은 정부 대통령 김연규, 아크 교주 고예진, 자유도시들 이사회장 이일섭이다.
+2126년 겨울의 최상단은 개막 시 공석인 정부 대통령직(개막 첫날 대통령 윤서린이 죽었다)과 유력 후보 김연규, 아크 교주 고예진, 자유도시들 이사회장 이일섭이다.
 
 ## 산하 역장을 세는 법
 
@@ -20512,7 +20512,7 @@ The Gangnam shelters lived behind shut doors for decades because they feared the
 
 ## The Three Factions
 
-- **Government**: the fourteen districts north of the Han. On paper it keeps ministries for the three branches and a multiparty system, but in practice there are only two parties, the OMO Party and the Claw Party. At the top is the President for life, Kim Yeongyu, with Stationmasters, Division Chiefs, Bureau Chiefs and Commissioners below. It counts as citizens only the people on its own ledger. It thinks of the far bank as the place where barbarians live.
+- **Government**: the fourteen districts north of the Han. On paper it keeps ministries for the three branches and a multiparty system, but in practice there are only two parties, the OMO Party and the Claw Party. The presidency is for life; at the opening it is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu is the leading candidate, with Stationmasters, Division Chiefs, Bureau Chiefs and Commissioners below. It counts as citizens only the people on its own ledger. It thinks of the far bank as the place where barbarians live.
 - **Free City**: seven districts in the southwest. It isn''t one power but a set of independent cities, each standing on its own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. Its weapons are people and food, and its doctors let it hold out longest. There''s no name for them as a whole. Its ranks are Stationmaster, Division Chief, Guild Master and Director, and at the top is the Chair of the Board, I Ilseop. He is heir of a medical house of neural-link medicine, and people want that house to lead them.
 - **Arc**: the four Gangnam districts. It split off from the Free City. Go Ye-jin, a former engineer, is its Hierophant, and the faithful call her the Messiah. Its ranks are Stationmaster, Division Chief, Bishop and Cardinal. The faithful replace parts of their bodies with machines, and this is called baptism. In the Arc, faith is counted by the number of implanted parts. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor.
 
@@ -20574,7 +20574,7 @@ AI가 직접 죽인 사람은 없다. 사람들은 추위를 피해 지하철역
 
 ## 세 세력
 
-- **정부**: 한강 북쪽 14구. 서류상으로는 삼권 부처와 다당제를 두지만 실제로는 OMO당과 클로당 두 당뿐이다. 최상단은 종신 대통령 김연규이고, 그 아래 역장, 본부장, 국장, 청장이 있다. 자기 장부에 오른 사람만 국민으로 친다. 강 건너는 야만인들이 사는 곳이라고 여긴다.
+- **정부**: 한강 북쪽 14구. 서류상으로는 삼권 부처와 다당제를 두지만 실제로는 OMO당과 클로당 두 당뿐이다. 최상단은 종신 대통령직이며 개막 시점에 공석이다(개막 첫날 대통령 윤서린이 죽었다). 김연규가 유력 후보이고, 그 아래 역장, 본부장, 국장, 청장이 있다. 자기 장부에 오른 사람만 국민으로 친다. 강 건너는 야만인들이 사는 곳이라고 여긴다.
 - **자유도시**: 남서쪽 7구. 하나의 권력이 아니라 도시마다 따로 선 독립 도시들이고, 지배를 거부하는 것을 자유로 여긴다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다. 묶어 부르는 이름은 없다. 계급은 역장, 본부장, 조합장, 이사이고, 최상단은 이사회장 이일섭이다. 이일섭은 신경 연결 의술 의료 가문의 후계자이고, 사람들은 그 가문이 이끌어 주기를 바란다.
 - **아크**: 강남 4구. 자유도시에서 갈라져 나왔다. 엔지니어 출신 고예진이 교주이고, 신도들은 그를 메시아라고 부른다. 계급은 역장, 본부장, 주교, 추기경이다. 신도는 몸의 부위를 기계로 바꾸며, 이것을 세례라고 한다. 아크에서는 신앙을 이식한 부위 수로 센다. 아크가 붙이는 기계 몸은 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다.
 
@@ -20621,7 +20621,7 @@ INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, bo
 | Around 2117 | The first baptism. Twelve people received it. |
 | 2120 | At a negotiation with the shelters near Tancheon, Ji Yeon-hui took her place at Go Ye-jin''s side. |
 | Around 2122 | The Gangnam shelters united under the name Arc. |
-| Winter 2126 | The present of the story. President Kim Yeongyu, Chair of the Board I Ilseop, Hierophant Go Ye-jin. |
+| Winter 2126 | The present of the story. The presidency is vacant (Yun Seo-rin died on opening day) and Kim Yeongyu is the leading candidate; Chair of the Board I Ilseop; Hierophant Go Ye-jin. |
 
 <a id="기록이-남지-않은-시대"></a>
 
@@ -20663,7 +20663,7 @@ In the Government, scarcity made people keep doing their parents'' work, and a v
 
 In 2126, Seoul has only three factions: the Government, the Free City, and the Arc. Seoul''s twenty-five districts are divided 14 for the Government, 7 for the Free City, and 4 for the Arc, and the smallest unit of rule is the station. The three factions share one frame of ranks. A person holding one station is a Stationmaster, and one leading two to four Stationmasters is a Division Chief. With five to nine, the Government calls them Bureau Chief, the Arc Bishop and the Free City Guild Master; with ten or more, Commissioner, Cardinal and Director. Place names and station names are carried over unchanged from old Seoul.
 
-The Government holds the 14 districts north of the Han River. On paper it maintains ministries representing the three branches of the Republic of Korea and a multiparty system, but in practice only two parties remain, and in reality it is a modern feudal system. At the top is a President for life, now Kim Yeongyu. Commissioners are appointed by the President. Since the collapse, the Government recognizes only those recorded in its own registers as citizens, and they are effectively serfs. The Government keeps holding elections, but the result is the same every time. It regards the land across the river as "where the barbarians live." When the Government took on this form is not recorded.
+The Government holds the 14 districts north of the Han River. On paper it maintains ministries representing the three branches of the Republic of Korea and a multiparty system, but in practice only two parties remain, and in reality it is a modern feudal system. The presidency is for life; at the opening it is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu is the leading candidate. Commissioners are appointed by the President. Since the collapse, the Government recognizes only those recorded in its own registers as citizens, and they are effectively serfs. The Government keeps holding elections, but the result is the same every time. It regards the land across the river as "where the barbarians live." When the Government took on this form is not recorded.
 
 The Free City lies in the 7 districts southwest of the Han River. It is not a single power but a set of independent city-states scattered between stations, each city standing on its own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work; because no single city holds doctors, tools, and food all at once, the cities have come through the winters by trading parts, expertise, and labor with one another. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. Its weapons are people and food, and its doctors let it hold out longest. There is no name for them taken together. At the top is the Chair of the Board, held by I Ilseop, heir of a medical house of neural-link medicine. By rank his house is a Director like any other, but because people want them to lead, it has held the Chair of the Board for generations. Directors are appointed by the Board.
 
@@ -20736,7 +20736,7 @@ In her third report, Ji Yeon-hui presented radio recordings, entry logs from the
 
 2126년 서울의 세력은 정부, 자유도시, 아크 셋뿐이다. 서울의 스물다섯 구는 정부 14구, 자유도시 7구, 아크 4구로 나뉘고, 다스림의 가장 작은 단위는 역이다. 세 세력은 같은 계층 골격을 쓴다. 역 하나를 가진 사람이 역장이고, 거느린 역장이 둘에서 넷이면 본부장이다. 다섯에서 아홉이면 정부는 국장, 아크는 주교, 자유도시는 조합장이고, 열 명 이상이면 정부는 청장, 아크는 추기경, 자유도시는 이사다. 지명과 역은 옛 서울의 것을 그대로 쓴다.
 
-정부는 한강 북쪽 14구를 차지한다. 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지하지만 실제로 남은 당은 둘뿐이고, 실상은 현대의 봉건제다. 최상단은 종신 대통령이며, 지금은 김연규다. 청장은 대통령이 임명한다. 붕괴 뒤로 정부는 자기 장부에 기록된 사람만 국민으로 인정하며, 이들은 사실상 농노다. 정부는 선거를 계속 치르지만 매번 같은 답이 나온다. 강 건너는 "야만인들 사는 데"로 여긴다. 정부가 이런 형태를 갖춘 시기는 기록되지 않았다.
+정부는 한강 북쪽 14구를 차지한다. 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지하지만 실제로 남은 당은 둘뿐이고, 실상은 현대의 봉건제다. 최상단은 종신 대통령직이며, 개막 시점에 공석이다. 개막 첫날 대통령 윤서린이 죽었고, 김연규가 유력 후보다. 청장은 대통령이 임명한다. 붕괴 뒤로 정부는 자기 장부에 기록된 사람만 국민으로 인정하며, 이들은 사실상 농노다. 정부는 선거를 계속 치르지만 매번 같은 답이 나온다. 강 건너는 "야만인들 사는 데"로 여긴다. 정부가 이런 형태를 갖춘 시기는 기록되지 않았다.
 
 자유도시는 한강 남서쪽 7구에 있다. 하나의 권력이 아니라 역과 역 사이에 흩어진 독립 도시국가들이며, 도시마다 각자 서 있고, 지배를 거부하는 것을 자유로 여긴다. 주민 대부분은 손으로 먹고사는 기술자로, 한 도시가 의사와 공구와 식량을 모두 갖추지 못해 도시끼리 부품과 기술과 일손을 맞바꾸며 겨울을 났다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다. 이들을 묶어 부르는 이름은 없다. 최상단은 이사회장이며, 신경 연결 의술 의료 가문의 후계자 이일섭이 맡는다. 이일섭의 가문은 계급으로는 다른 이사와 같은 이사지만, 사람들이 그들이 이끌어 주기를 바라므로 대대로 이사회장이다. 이사는 이사회가 임명한다.
 
@@ -23394,7 +23394,7 @@ The unit of land for all three factions is the **station**. Here a station means
 
 | Faction | Land | Districts | Stations (provisional) | People (provisional) | Head | Has | Lacks |
 |---|---|---|---|---|---|---|---|
-| The Government | North of the Han River | 14 | 153 | about 300,000 | President Kim Yeongyu | Large university hospital buildings, the officer class, heavy weapons, tanks, original seed stock | Medical technicians, weapons software |
+| The Government | North of the Han River | 14 | 153 | about 300,000 | Presidency vacant at the opening; leading candidate Kim Yeongyu | Large university hospital buildings, the officer class, heavy weapons, tanks, original seed stock | Medical technicians, weapons software |
 | The Free City | Southwest of the Han River | 7 | 77 | about 180,000 | Chair of the Board I Ilseop | Doctors and neural-link medicine, people and food, the Capital Defense Command equipment left in its territory | The officer class, medical-robot software, original seed stock |
 | The Arc | Gangnam | 4 | 77 | about 120,000 | Hierophant Go Ye-jin | A monopoly on ancient data-center software, machine bodies | Factories, heavy weapons, hospitals, direct neural-link surgery |
 
@@ -23421,7 +23421,7 @@ The rules for each title are covered in [Offices and Ranks](/wiki/Offices-and-Ra
 
 ## The Government
 
-The Government holds the 14 districts north of the Han River and 153 stations. Of the three factions it has the most land and the most people. The President is Kim Yeongyu (K1007). Below the President come commissioners, bureau chiefs, division chiefs, and stationmasters.
+The Government holds the 14 districts north of the Han River and 153 stations. Of the three factions it has the most land and the most people. At the opening the presidency is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu (K1007) is the leading candidate. Below the President come commissioners, bureau chiefs, division chiefs, and stationmasters.
 
 - **A country on paper.** On paper, the Government keeps the ministries and elections of the Republic of Korea. The northern Government still holds elections. Every time, the same answer comes out. The real order of rank is set not by the paperwork but by the number of stationmasters a person commands.
 - **The register.** The Government recognizes as citizens only the people written in its own register. Scarcity made children take up their parents'' work, and that produced a hardened vertical hierarchy.
@@ -23607,7 +23607,7 @@ The strength of the three factions is not settled. How many stations each holds,
 
 ## 정부
 
-정부는 한강 북쪽 14구와 153개 역을 쥔다. 세 세력 가운데 땅과 사람이 가장 많다. 대통령은 김연규(K1007)다. 대통령 아래로 청장, 국장, 본부장, 역장이 이어진다.
+정부는 한강 북쪽 14구와 153개 역을 쥔다. 세 세력 가운데 땅과 사람이 가장 많다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 김연규(K1007)가 유력 후보다. 대통령 아래로 청장, 국장, 본부장, 역장이 이어진다.
 
 - **서류 위의 나라.** 정부는 서류상 대한민국의 부처와 선거를 그대로 유지한다. 강북 정부는 지금도 선거를 한다. 매번 같은 답이 나온다. 실제 서열은 장부가 아니라 거느린 역장의 수로 정해진다.
 - **명부.** 정부는 자기 명부에 오른 사람만 국민으로 인정한다. 결핍 때문에 자식이 부모의 일을 이어 하게 됐고, 그래서 굳은 수직 계층이 생겼다.
@@ -28094,7 +28094,7 @@ Rank in all three factions is set by the number of stationmasters a person comma
 | 2-4 | Division Chief | Division Chief | Division Chief |
 | 5-9 | Bureau Chief | Bishop | Guild Master |
 | 10 or more (all stationmasters below) | Commissioner | Cardinal | Director |
-| Top | President (Kim Yeongyu) | Hierophant (Go Yejin) | Chair of the Board (I Ilseop) |
+| Top | President (vacant at the opening; leading candidate Kim Yeongyu) | Hierophant (Go Yejin) | Chair of the Board (I Ilseop) |
 
 B. Appointment and precedence
 
@@ -28265,7 +28265,7 @@ The setting is Seoul in the winter of 2126. About a hundred years ago, around 20
 
 Seoul has only three political powers. The details are in [The Three Factions of Seoul](/wiki/Sixteen-States/) and [Characters, Factions, and Trades](/wiki/Characters-Factions-and-Professions/).
 
-- **Government**: the 14 districts north of the Han River. On paper it keeps the ministries of the three branches and a multi-party system, but in practice there are only two parties, the OMO Party and the Claw Party. The Government recognizes as citizens only the people recorded in its own ledgers. Its President is Kim Yeongyu.
+- **Government**: the 14 districts north of the Han River. On paper it keeps the ministries of the three branches and a multi-party system, but in practice there are only two parties, the OMO Party and the Claw Party. The Government recognizes as citizens only the people recorded in its own ledgers. At the opening its presidency is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu is the leading candidate.
 - **Free City**: the 7 southwestern districts. Independent cities standing on their own, holding that refusing to be ruled is freedom. There is no name for them taken together. The Chair of the Board is I Ilseop. Most residents are skilled hands who live by their work. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. The Free City''s weapons are people and food, and its doctors let it hold out longest.
 - **Arc**: the 4 Gangnam districts. It split off from the Free City and is led by the Hierophant, Go Ye-jin, a former engineer.
 
@@ -28273,7 +28273,7 @@ How families hold their places inside the three factions is covered in [Families
 
 ## Protagonists and Points of View
 
-<a id="world-narrative-atlas-protagonists"></a>The main story is told from the points of view (POV) of three protagonists. The current protagonists are the President of the Government, [Kim Yeongyu](/wiki/people/person-1007/); the Chair of the Board of the Free Cities, [I Ilseop](/wiki/people/person-0998/); and the Hierophant of the Arc, [Go Ye-jin](/wiki/people/person-1018/). Each of them sees the same winter from inside their own faction and lives through the same events with different stakes. This atlas and the chronology, faction and people articles are records kept outside any one point of view; the three protagonists'' stories go on from these records.
+<a id="world-narrative-atlas-protagonists"></a>The main story is told from the points of view (POV) of three protagonists. The current protagonists are [Kim Yeongyu](/wiki/people/person-1007/), leader of the Government and leading candidate for the vacant presidency; the Chair of the Board of the Free Cities, [I Ilseop](/wiki/people/person-0998/); and the Hierophant of the Arc, [Go Ye-jin](/wiki/people/person-1018/). Each of them sees the same winter from inside their own faction and lives through the same events with different stakes. This atlas and the chronology, faction and people articles are records kept outside any one point of view; the three protagonists'' stories go on from these records.
 
 ## Stations and Territory
 
@@ -28291,7 +28291,7 @@ How deep a person lives shows their class. Underground, deeper means higher, bec
 | 2 to 4 | Division Chief | Division Chief | Division Chief |
 | 5 to 9 | Bureau Chief | Bishop | Guild Master |
 | 10 or more | Commissioner | Cardinal | Director |
-| Top | President (Kim Yeongyu) | Hierophant (Go Ye-jin) | Chair of the Board (I Ilseop) |
+| Top | President (vacant at the opening; leading candidate Kim Yeongyu) | Hierophant (Go Ye-jin) | Chair of the Board (I Ilseop) |
 
 - Government: Commissioners are appointed by the President. The President serves for life.
 - Arc: Cardinals are ordained by the Hierophant. Believers call Go Ye-jin the Messiah.
@@ -28362,7 +28362,7 @@ Look up characters on the [People](/wiki/people/) page. The additional people ta
 
 서울의 정치 세력은 셋뿐이다. 자세한 내용은 [서울의 세 세력](/wiki/Sixteen-States/)과 [인물·세력·생업](/wiki/Characters-Factions-and-Professions/)에 있다.
 
-- **정부**(Government): 한강 북쪽 14구. 서류상 삼권 부처와 다당제를 유지하지만 실제로는 OMO당과 클로당 두 당뿐이다. 정부는 자기 장부에 기록된 사람만 국민으로 인정한다. 대통령은 김연규다.
+- **정부**(Government): 한강 북쪽 14구. 서류상 삼권 부처와 다당제를 유지하지만 실제로는 OMO당과 클로당 두 당뿐이다. 정부는 자기 장부에 기록된 사람만 국민으로 인정한다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 김연규가 유력 후보다.
 - **자유도시**(Free City): 남서쪽 7구. 각자 선 독립 도시들이며, 지배를 거부하는 것을 자유로 여긴다. 묶어 부르는 이름은 없다. 이사회장은 이일섭이다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다.
 - **아크**(Arc): 강남 4구. 자유도시에서 갈라져 나왔고, 엔지니어 출신 교주 고예진이 이끈다.
 
@@ -28600,13 +28600,13 @@ In 2126, about a hundred years after the Great Blackout, three factions remain i
 
 | Faction | Territory | Districts | Top office |
 |---|---|---|---|
-| Government | North of the Han River | 14 | President Kim Yeongyu |
+| Government | North of the Han River | 14 | Presidency vacant at the opening; leading candidate Kim Yeongyu |
 | Free City | Southwest | 7 | Chair of the Board I Ilseop |
 | Arc | Gangnam | 4 | Hierophant Go Ye-jin |
 
 **A. The Government**
 
-The Government rules the 14 districts north of the Han River. On paper it maintains ministries representing the three branches of the Republic of Korea and a multiparty system, but in reality only two parties remain. At the top is a President for Life, now Kim Yeongyu. Below the President are the Stationmasters, Division Chiefs, Bureau Chiefs and Commissioners, and the Commissioners are appointed by the President. The Government recognizes as citizens only those recorded in its ledgers, and these people are effectively serfs. Scarcity made children inherit their parents'' work, and the hierarchy hardened as a result. The Government regards the land across the river as a place inhabited by barbarians.
+The Government rules the 14 districts north of the Han River. On paper it maintains ministries representing the three branches of the Republic of Korea and a multiparty system, but in reality only two parties remain. The presidency is for life; at the opening it is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu is the leading candidate. Below the President are the Stationmasters, Division Chiefs, Bureau Chiefs and Commissioners, and the Commissioners are appointed by the President. The Government recognizes as citizens only those recorded in its ledgers, and these people are effectively serfs. Scarcity made children inherit their parents'' work, and the hierarchy hardened as a result. The Government regards the land across the river as a place inhabited by barbarians.
 
 **B. The Free City**
 
@@ -28745,7 +28745,7 @@ Go Ye-jin calls the First AI "God," because human language has no other word for
 
 **가. 정부**
 
-정부는 한강 북쪽 14구를 다스린다. 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지하지만, 실제로 남은 당은 둘뿐이다. 최상단은 종신 대통령이며, 지금은 김연규다. 그 아래로 역장, 본부장, 국장, 청장이 있고, 청장은 대통령이 임명한다. 정부는 장부에 기록된 사람만 국민으로 인정하며, 이들은 사실상 농노다. 결핍 때문에 자식이 부모의 일을 물려받게 되면서 계층이 굳었다. 정부는 강 건너를 야만인들이 사는 땅으로 여긴다.
+정부는 한강 북쪽 14구를 다스린다. 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지하지만, 실제로 남은 당은 둘뿐이다. 최상단은 종신 대통령직이며, 개막 시점에 공석이다. 개막 첫날 대통령 윤서린이 죽었고, 김연규가 유력 후보다. 그 아래로 역장, 본부장, 국장, 청장이 있고, 청장은 대통령이 임명한다. 정부는 장부에 기록된 사람만 국민으로 인정하며, 이들은 사실상 농노다. 결핍 때문에 자식이 부모의 일을 물려받게 되면서 계층이 굳었다. 정부는 강 건너를 야만인들이 사는 땅으로 여긴다.
 
 **나. 자유도시**
 
@@ -29126,7 +29126,7 @@ Where people live follows the same principle. The upper classes live inside stat
 
 | Faction | Holds | Lacks | Result |
 |---|---|---|---|
-| Government (President Kim Yeongyu) | Large university hospital buildings, the officer class, heavy weapons, tanks, depots, the original seed stock | Medical technicians (Free Cities), weapon software (Arc) | Strong in a straight fight, but it can give only first aid, so its wounded do not come back. Its advanced weapons run fully only with Arc software |
+| Government (Kim Yeongyu, leading candidate for the vacant presidency) | Large university hospital buildings, the officer class, heavy weapons, tanks, depots, the original seed stock | Medical technicians (Free Cities), weapon software (Arc) | Strong in a straight fight, but it can give only first aid, so its wounded do not come back. Its advanced weapons run fully only with Arc software |
 | Free Cities (Chair of the Board I Ilseop) | Doctors and neural-link medicine, people and food, Capital Defense Command equipment on its ground | The officer class (Government), medical-robot software (Arc), the original seed stock (Government) | Conscript basic training covers rifles and maintenance, but command of tanks and heavy weapons is limited. With doctors it lasts long |
 | Arc (Hierophant Go Ye-jin) | A monopoly on ancient data-center software, mechanical bodies | Factories, heavy weapons, hospitals, neural-direct surgery (Free City doctors) | Keeps only a minimal rifle-level defense. Its weapon is the power to switch other factions'' hardware on and off, and using it breeds distrust of backdoors |
 
@@ -29145,7 +29145,7 @@ Where people live follows the same principle. The upper classes live inside stat
 
 ### Government
 
-President Kim Yeongyu''s Government holds Gangbuk, the Blue House and the Ministry of National Defense. Its officer corps commands tanks and heavy weapons together, so it is the strongest in a straight fight. It also holds several large university hospital buildings, but has no medical technicians to use the operating rooms and imaging equipment, so it gives only first aid. The White Cross, too, is a first-aid and transport body without doctors. So every time the Government wins it loses wounded soldiers and its strength shrinks. Its precision weapons run fully only with Arc software, and because the Arc can switch them off, the Government hesitates before all-out war.
+Kim Yeongyu''s Government holds Gangbuk, the Blue House and the Ministry of National Defense. Its officer corps commands tanks and heavy weapons together, so it is the strongest in a straight fight. It also holds several large university hospital buildings, but has no medical technicians to use the operating rooms and imaging equipment, so it gives only first aid. The White Cross, too, is a first-aid and transport body without doctors. So every time the Government wins it loses wounded soldiers and its strength shrinks. Its precision weapons run fully only with Arc software, and because the Arc can switch them off, the Government hesitates before all-out war.
 
 ### Free Cities
 
@@ -29263,7 +29263,7 @@ This page turns [The Cost Structure of the Three Factions](/wiki/Cost-Structure/
 
 - There are 48 units: 15 Government, 15 Free Cities, 11 Arc, and 7 shared units derived from roaming machines.
 - There are 51 weapons and pieces of equipment.
-- The leaders are President Kim Yeongyu (Government), Chair of the Board I Ilseop (Free Cities) and Hierophant Go Ye-jin (Arc).
+- The leaders are Kim Yeongyu of the Government (leading candidate for the vacant presidency), Chair of the Board I Ilseop (Free Cities) and Hierophant Go Ye-jin (Arc).
 - Combat values (damage/toughness/pursuit/screen) are starting values on a 0 to 120 scale.
 
 ## Design Principles
@@ -29614,7 +29614,7 @@ Check: in the existing example where the Government wins 154 to 141 over the Fre
 
 - 병종은 모두 48종이다. 정부 15종, 자유도시 15종, 아크 11종, 떠도는 기계에서 온 공용 병종 7종이다.
 - 무기와 장비는 51종이다.
-- 지도자는 정부 대통령 김연규, 자유도시 이사회장 이일섭, 아크 교주 고예진이다.
+- 지도자는 정부의 김연규(개막 시 대통령직 공석의 유력 후보), 자유도시 이사회장 이일섭, 아크 교주 고예진이다.
 - 전투값(피해/내구/추격/차단)은 0~120 척도의 출발값이다.
 
 ## 설계 원칙
