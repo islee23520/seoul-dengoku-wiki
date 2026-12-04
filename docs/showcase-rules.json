@@ -1,4 +1,10 @@
 {
+ "status": "deprecated",
+ "deprecated": true,
+ "doNotApply": true,
+ "deprecatedAt": "2026-12-04",
+ "supersededBy": "docs/CANON-BIBLE.md (v4 정본)",
+ "deprecatedReason": "W5-27/fix7(v4 이전) 치환 이력. 다수 규칙의 치환 결과(to)에 v4 §1 규칙 7·§2.10에서 폐기된 옛 조직명(규격맹·수문국·아관사·태욱그룹·성하그룹·신내운수·안국총림·정동노총·중앙정보부·정통회)과 'Free Cities union member'가 남아 있으므로 적용 대상에서 제외하고 감사 기록으로만 보존한다.",
  "$schema": "w5-27 showcase text patch rules v1",
  "task": "W5 row 27 — showcase alignment (text only; audio untouched)",
  "base": "origin/feat/w2-applied (26ec455cc)",

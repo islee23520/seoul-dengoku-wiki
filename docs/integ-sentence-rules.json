@@ -1,4 +1,10 @@
 {
+ "status": "deprecated",
+ "deprecated": true,
+ "doNotApply": true,
+ "deprecatedAt": "2026-12-04",
+ "supersededBy": "docs/CANON-BIBLE.md (v4 정본)",
+ "deprecatedReason": "W5-28(v4 이전) 치환 이력. 규칙 [46]의 치환 결과(new)에 v4 §1 규칙 8에서 폐기된 공작령 표기('Gangnam-gu Arc Duchy')가 남아 있으므로 적용 대상에서 제외하고 감사 기록으로만 보존한다.",
  "purpose": "W5-28 결함 수정(H3·M1·EXTRA-a·EXTRA-b) — 문장·구절 단위 정확 교정 규칙표. scripts/pages/integ-sentence-edits.mjs가 소비한다(전수 확정 보존본; 재생성 대상 아님).",
  "policy": {
   "perRule": "규칙 1건 = 정확한 문장 또는 구절 1개. (file,id,column,path) 셀에서 old가 정확 1회 나올 때만 1회 치환한다.",

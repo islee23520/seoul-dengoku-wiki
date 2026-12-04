@@ -14,8 +14,11 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(HERE, '../..');
 const EXIT = { USAGE: 1, RULE: 21, WRITE: 23 };
 
-export function run({ rulesPath = 'docs/fix5-origin-rules.json', logPath = 'docs/drafts/reports/w5-28-fix5-origin-apply-log.json', dryRun = false } = {}) {
+export function run({ rulesPath = 'docs/fix5-origin-rules.json', logPath = 'docs/drafts/reports/w5-28-fix5-origin-apply-log.json', dryRun = false, allowDeprecated = false } = {}) {
   const table = JSON.parse(fs.readFileSync(path.join(REPO, rulesPath), 'utf8'));
+  if ((table.deprecated || table.doNotApply) && !allowDeprecated) {
+    throw Object.assign(new Error(`E_DEPRECATED_RULES: ${rulesPath} — ${table.deprecatedReason ?? '폐기된 규칙표다'}`), { code: EXIT.RULE });
+  }
   const draftsDir = path.join(REPO, 'docs/drafts');
   const failures = [];
   const texts = new Map();
@@ -48,6 +51,7 @@ export function run({ rulesPath = 'docs/fix5-origin-rules.json', logPath = 'docs
 
 function main() {
   const dryRun = process.argv.includes('--dry-run');
+  const allowDeprecated = process.argv.includes('--allow-deprecated-replay');
   const rulesIdx = process.argv.indexOf('--rules');
   const logIdx = process.argv.indexOf('--log');
   try {
@@ -55,6 +59,7 @@ function main() {
       rulesPath: rulesIdx > -1 ? process.argv[rulesIdx + 1] : undefined,
       logPath: logIdx > -1 ? process.argv[logIdx + 1] : undefined,
       dryRun,
+      allowDeprecated,
     });
     console.log(JSON.stringify(r, null, 1));
   } catch (e) {

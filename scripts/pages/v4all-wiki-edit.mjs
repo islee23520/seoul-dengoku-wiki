@@ -53,6 +53,7 @@ function parseArgs(argv) {
     const t = argv[i], v = argv[i + 1];
     if (['--rules', '--report'].includes(t)) { if (!v || v.startsWith('--')) fail(EXIT.USAGE, 'E_ARG: ' + t + ' 값이 없다'); a[t.slice(2)] = v; i++; }
     else if (t === '--dry-run') a.dryRun = true;
+    else if (t === '--allow-deprecated-replay') a.allowDeprecated = true;
     else fail(EXIT.USAGE, 'E_ARG: 알 수 없는 인자: ' + t);
   }
   if (!(a.rules && a.report)) fail(EXIT.USAGE, '사용법: --rules <rules.json> --report <out.json> [--dry-run]');
@@ -90,6 +91,9 @@ const countOf = (s, re) => (s.match(new RegExp(re.source, re.flags)) ?? []).leng
 
 const args = parseArgs(process.argv.slice(2));
 const R = JSON.parse(fs.readFileSync(path.resolve(REPO, args.rules), 'utf8'));
+if ((R.deprecated || R.doNotApply) && !args.allowDeprecated) {
+  fail(EXIT.RULE, `E_DEPRECATED_RULES: ${args.rules} — ${R.deprecatedReason ?? '폐기된 규칙표다'}`);
+}
 const hold = new Set(R.hold ?? []);
 const rules = R.rules.map((r) => ({ ...r, cols: r.col ? [].concat(r.col) : null, pathRx: r.pathRe ? new RegExp(r.pathRe) : null, rawRx: r.rawPathRe ? new RegExp(r.rawPathRe) : null, rx: r.re ? new RegExp(r.from, 'g') : null }));
 if (new Set(rules.map((r) => r.id)).size !== rules.length) fail(EXIT.RULE, 'E_RULE: id 중복');

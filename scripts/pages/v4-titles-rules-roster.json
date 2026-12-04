@@ -1,4 +1,10 @@
 {
+ "status": "deprecated",
+ "deprecated": true,
+ "doNotApply": true,
+ "deprecatedAt": "2026-12-04",
+ "supersededBy": "docs/CANON-BIBLE.md (v4 정본)",
+ "deprecatedReason": "2026-11-16 v4 직함 명부 치환 이력(§2.10 이전). 치환 결과에 폐기된 '수문국 이사'·'Director of the Floodgate State'가 포함되므로 적용 대상에서 제외하고 감사 기록으로만 보존한다.",
  "purpose": "v4 직함 변환 (1/2): 050 로스터 title·position·rank (task-6 title-mapping.csv + untitled-three.md, 윤서린=전 대통령). 남윤경 보류.",
  "hold": [
   "person-0374"

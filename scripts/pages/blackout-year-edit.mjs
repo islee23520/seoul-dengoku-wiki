@@ -73,8 +73,11 @@ function loadFile(spec, filePath) {
   return { raw, headerLines, lines, cols, rows };
 }
 
-export function run({ rulesPath, logPath, dryRun }) {
+export function run({ rulesPath, logPath, dryRun, allowDeprecated = false }) {
   const table = JSON.parse(fs.readFileSync(path.join(REPO, rulesPath), 'utf8'));
+  if ((table.deprecated || table.doNotApply) && !allowDeprecated) {
+    throw Object.assign(new Error(`E_DEPRECATED_RULES: ${rulesPath} — ${table.deprecatedReason ?? '폐기된 규칙표다'}`), { code: EXIT.RULE });
+  }
   const rules = table.rules;
   const loaded = {
     '090': loadFile(FILES['090'], path.join(REPO, 'data/sql', FILES['090'].name)),
@@ -159,6 +162,7 @@ function main() {
       rulesPath: opt('--rules', 'docs/blackout-year-rules.json'),
       logPath: opt('--log', 'docs/drafts/reports/w5-28-blackout-apply-log.json'),
       dryRun: flag('--dry-run'),
+      allowDeprecated: flag('--allow-deprecated-replay'),
     });
   } catch (e) { console.error(e.message); process.exit(e.code && Number.isInteger(e.code) ? e.code : 70); }
   console.log(JSON.stringify({ ...r, dryRun: flag('--dry-run') }, null, 1));

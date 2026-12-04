@@ -1,4 +1,10 @@
 {
+  "status": "deprecated",
+  "deprecated": true,
+  "doNotApply": true,
+  "deprecatedAt": "2026-12-04",
+  "supersededBy": "docs/CANON-BIBLE.md (v4 정본)",
+  "deprecatedReason": "2026-11-16 v4 GDD 치환 이력(§2.10 이전). 치환 결과에 폐기된 '물 계약' 서술이 포함되므로 적용 대상에서 제외하고 감사 기록으로만 보존한다.",
   "batch": "gdd-files",
   "basis": "080 규칙과 같은 용어 정책을 gdd/** 비SQL 파일에 적용한다. 범위 밖: d11-flow.html의 공작위 한도 노드(D11 잔여 계약), ADR-003·지도 구성·역 점령 30 스냅샷(소유자 결정 Slack 1794815698). design-store/**는 생성물(손 편집 금지, design-store/AGENTS.md)이라 제외한다.",
   "rules": [

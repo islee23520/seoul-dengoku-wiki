@@ -9,11 +9,13 @@ import { run } from './blackout-year-edit.mjs';
 
 function main() {
   const dryRun = process.argv.includes('--dry-run');
+  const allowDeprecated = process.argv.includes('--allow-deprecated-replay');
   try {
     const r = run({
       rulesPath: 'docs/integ-sentence-rules.json',
       logPath: 'docs/drafts/reports/w5-28-integ-edits-log.json',
       dryRun,
+      allowDeprecated,
     });
     console.log(JSON.stringify({ ...r, dryRun }, null, 1));
   } catch (e) {

@@ -25,7 +25,12 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(HERE, '..', '..');
 const rulesIdx = process.argv.indexOf('--rules');
 const rulesArg = rulesIdx > -1 ? process.argv[rulesIdx + 1] : 'docs/showcase-rules.json';
-const RULES_ALL = JSON.parse(fs.readFileSync(path.isAbsolute(rulesArg) ? rulesArg : path.join(REPO, rulesArg), 'utf8')).rules;
+const rulesDoc = JSON.parse(fs.readFileSync(path.isAbsolute(rulesArg) ? rulesArg : path.join(REPO, rulesArg), 'utf8'));
+if ((rulesDoc.deprecated || rulesDoc.doNotApply) && !process.argv.includes('--allow-deprecated-replay')) {
+  console.error(`E_DEPRECATED_RULES: ${rulesArg} — ${rulesDoc.deprecatedReason ?? '폐기된 규칙표다'}`);
+  process.exit(1);
+}
+const RULES_ALL = rulesDoc.rules;
 const FROM = Number(process.env.SHOWCASE_FROM ?? 0);
 if (!Number.isInteger(FROM) || FROM < 0 || FROM > RULES_ALL.length) {
   console.error(`E_RANGE: SHOWCASE_FROM=${FROM} outside [0, ${RULES_ALL.length}]`);
