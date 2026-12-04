@@ -1,7 +1,13 @@
 {
+ "status": "deprecated",
+ "deprecated": true,
+ "doNotApply": true,
+ "deprecatedAt": "2026-12-04",
+ "supersededBy": "docs/CANON-BIBLE.md (v4 정본)",
+ "deprecatedReason": "W5-28 fix9(v4 이전) 치환 이력. 목적·정책에 옛 '강남 4구'·'규격맹 평의회' 서술이 있고 삭제된 G20 문서 및 'Ttukseom Union' 문자열을 다루므로 적용 대상에서 제외하고 감사 기록으로만 보존한다.",
  "generatedBy": "scripts/pages/fix5-origin-edit.mjs (reused, --rules docs/fix9-rules.json)",
- "purpose": "W5-28 fix9 ITEM3 — 뚝섬(성동구, 정부 영토)의 'Ttukseom Union Arc'/'뚝섬 연합 Arc'와 그 생략형(Arc 선반/shelves of the Arc)에서 'Arc'를 제거한다. 소유자 정본(바이블 §2.1·§2.3, 세 번째 게이트 리뷰 확정): Arc는 서초·강남·송파·강동 4구만 보유하므로 뚝섬 시설에 붙은 'Arc'는 낡은 진영 표지로 읽힌다. Ttukseom Union/뚝섬 연합 자체는 지리·운영 명칭으로 보존한다.",
- "policy": "정확 문장 치환: 각 초안 파일에서 old가 정확히 expect회 나올 때만 전부 치환한다. 위반 시 exit 21, 아무 파일도 쓰지 않는다. 앵커 id·마크다운 제목 수·행동 사실은 보존하고 'Arc' 낱말만 지운다. 규격맹 평의회 등 다른 서술은 건드리지 않는다. 기저 트리 bb3949e416150a611586f873b59f12067aa51aed.",
+ "purpose": "[폐기/v4 이전 이력 — 적용 금지] W5-28 fix9 ITEM3 — 뚝섬(성동구, 정부 영토)의 'Ttukseom Union Arc'/'뚝섬 연합 Arc'와 그 생략형(Arc 선반/shelves of the Arc)에서 'Arc'를 제거한다. 소유자 정본(바이블 §2.1·§2.3, 세 번째 게이트 리뷰 확정): Arc는 서초·강남·송파·강동 4구만 보유하므로 뚝섬 시설에 붙은 'Arc'는 낡은 진영 표지로 읽힌다. Ttukseom Union/뚝섬 연합 자체는 지리·운영 명칭으로 보존한다. (주: CANON-BIBLE §2.4 2026-11-29 결정으로 아크 영역은 강남구로 축소됐고, §2.9에서 G20 문서는 삭제됐으며, §2.10에서 규격맹은 해체됐다.)",
+ "policy": "[폐기/v4 이전 이력 — 적용 금지] 정확 문장 치환: 각 초안 파일에서 old가 정확히 expect회 나올 때만 전부 치환한다. 위반 시 exit 21, 아무 파일도 쓰지 않는다. 앵커 id·마크다운 제목 수·행동 사실은 보존하고 'Arc' 낱말만 지운다. 규격맹 평의회 등 다른 서술은 건드리지 않는다. 기저 트리 bb3949e416150a611586f873b59f12067aa51aed. (주: '규격맹 평의회' 유지 언급은 v4 §2.10 이전 기록이며 현재 기준이 아니다.)",
  "rules": [
   {
    "id": "F9-G04K-01",

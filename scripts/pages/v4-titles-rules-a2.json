@@ -1,5 +1,11 @@
 {
- "purpose": "v4 직함 변환 a2: 한재목 관계 목록·현재 지휘의 군주 반복을 수문국 이사로, 다른 인물 서술의 현직 '선출 군주' 지칭을 수문국 이사로, 윤서린 상세 position·헌법기관·관직 표시를 전 대통령으로 바꾼다. 선출 사건과 '대통령이 된' 과거 서술은 유지.",
+ "status": "deprecated",
+ "deprecated": true,
+ "doNotApply": true,
+ "deprecatedAt": "2026-12-04",
+ "supersededBy": "docs/CANON-BIBLE.md (v4 정본)",
+ "deprecatedReason": "2026-11-16 v4 직함 1차 치환 이력(§2.10 이전). 치환 결과에 폐기된 '수문국 이사'·'Director of the Floodgate State'가 포함되므로 적용 대상에서 제외하고 감사 기록으로만 보존한다.",
+ "purpose": "[폐기/v4 §2.10 이전 이력 — 적용 금지] v4 직함 변환 a2: 한재목 관계 목록·현재 지휘의 군주 반복을 수문국 이사로, 다른 인물 서술의 현직 '선출 군주' 지칭을 수문국 이사로, 윤서린 상세 position·헌법기관·관직 표시를 전 대통령으로 바꾼다. 선출 사건과 '대통령이 된' 과거 서술은 유지. (주: 수문국·물 계약 설정은 CANON-BIBLE §2.10에서 전면 폐기됐다.)",
  "hold": [
   "person-0374"
  ],

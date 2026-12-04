@@ -35,6 +35,7 @@ function parseArgs(argv) {
     else if (t === '--rules') { a.rules = val(i, '--rules'); i++; }
     else if (t === '--report') { a.report = val(i, '--report'); i++; }
     else if (t === '--dry-run') a.dryRun = true;
+    else if (t === '--allow-deprecated-replay') a.allowDeprecated = true;
     else { console.error(`E_ARG: 알 수 없는 인자: ${t}`); usage(); process.exit(EXIT.USAGE); }
   }
   if (!a.sqlDir || !a.rules || !a.report) { usage(); process.exit(EXIT.USAGE); }
@@ -120,6 +121,10 @@ const args = parseArgs(process.argv.slice(2));
 const sqlPath = path.join(args.sqlDir, 'data/sql/080-gdd-documents.sql');
 const original = fs.readFileSync(sqlPath, 'utf8');
 const rulesDoc = JSON.parse(fs.readFileSync(path.resolve(REPO, args.rules), 'utf8'));
+if ((rulesDoc.deprecated || rulesDoc.doNotApply) && !args.allowDeprecated) {
+  console.error(`E_DEPRECATED_RULES: ${args.rules} — ${rulesDoc.deprecatedReason ?? '폐기된 규칙표다'}`);
+  process.exit(EXIT.RULE);
+}
 const rules = rulesDoc.rules;
 const pats = loadPatterns(args.sqlDir);
 

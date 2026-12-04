@@ -1,4 +1,10 @@
 {
+ "status": "deprecated",
+ "deprecated": true,
+ "doNotApply": true,
+ "deprecatedAt": "2026-12-04",
+ "supersededBy": "docs/CANON-BIBLE.md (v4 정본)",
+ "deprecatedReason": "W4(v4 이전) 치환 이력. statePolicy가 옛 14/7/4 구 배정을 따르고, 규칙 치환 결과(replacement)에 v4 §2.10에서 폐기된 HC 코드·여의도출자연합회·Ttukseom Union 표기가 남아 있으므로 적용 대상에서 제외하고 감사 기록으로만 보존한다.",
  "wave": "W4",
  "title": "생태 도감 27문서 최소 편집 규칙표 (Hostile-Ecology-Index, Hostile-Group-G01..G26)",
  "base": {
@@ -17,7 +23,7 @@
   "classC": "C류(정상 생태·퇴치·방역·비살상) 문장에는 규칙을 만들지 않는다."
  },
  "statePolicy": {
-  "description": "옛 국가 id(S01~S16)는 각 국가의 수도 역(data/sql/040-wiki-states.sql capital)을 data/sql/120-map-core.sql map_station에서 찾아 그 구(district_ko)를 바이블 2.4의 14/7/4 배정에 따라 세력 id(government, free-city, arc)로 바꾼다.",
+  "description": "[폐기/v4 이전 이력 — 적용 금지] 옛 국가 id(S01~S16)는 각 국가의 수도 역(data/sql/040-wiki-states.sql capital)을 data/sql/120-map-core.sql map_station에서 찾아 그 구(district_ko)를 바이블 2.4의 14/7/4 배정에 따라 세력 id(government, free-city, arc)로 바꾼다. (주: CANON-BIBLE §2.4 2026-11-29 결정으로 14/7/4 배정은 정부 14 / 자유도시 10 / 아크 1로 대체됐다.)",
   "applyTo": {
    "jsonLinkStatesArrays": true,
    "idListLines": [

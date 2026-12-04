@@ -19,12 +19,18 @@ const args = {};
 for (let i = 2; i < process.argv.length; i++) {
   const t = process.argv[i];
   if (t === '--dry-run') args.dryRun = true;
+  else if (t === '--allow-deprecated-replay') args.allowDeprecated = true;
   else if (t === '--rules' || t === '--report') args[t.slice(2)] = process.argv[++i];
   else { console.error(`E_ARG: ${t}`); process.exit(2); }
 }
 if (!args.rules || !args.report) { console.error('usage: --rules <file> --report <out.json> [--dry-run]'); process.exit(2); }
 
-const rules = JSON.parse(fs.readFileSync(path.resolve(REPO, args.rules), 'utf8')).rules;
+const rulesDoc = JSON.parse(fs.readFileSync(path.resolve(REPO, args.rules), 'utf8'));
+if ((rulesDoc.deprecated || rulesDoc.doNotApply) && !args.allowDeprecated) {
+  console.error(`E_DEPRECATED_RULES: ${args.rules} — ${rulesDoc.deprecatedReason ?? '폐기된 규칙표다'}`);
+  process.exit(4);
+}
+const rules = rulesDoc.rules;
 const texts = new Map(); const applied = []; let failed = 0;
 for (const r of rules) {
   const file = path.join(REPO, r.file);

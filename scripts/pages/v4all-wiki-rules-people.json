@@ -1,5 +1,11 @@
 {
- "purpose": "v4 전면 전환 레인 B: 인물 상세(090)와 가계도(110)의 옛 칭호 서술을 v4 어휘로 바꾼다. 한재목 선출은 수문국 이사 선출, 민웅기는 전직 대전선 수장·최상단 등급, 면책 문구의 작위/noble title/fief는 직위/rank/holding.",
+ "status": "deprecated",
+ "deprecated": true,
+ "doNotApply": true,
+ "deprecatedAt": "2026-12-04",
+ "supersededBy": "docs/CANON-BIBLE.md (v4 정본)",
+ "deprecatedReason": "2026-11-16 v4 위키 인물 치환 이력(§2.10 이전). 치환 결과에 폐기된 '물 계약'·'수문국 이사'·'water contract' 서술이 포함되므로 적용 대상에서 제외하고 감사 기록으로만 보존한다.",
+ "purpose": "[폐기/v4 §2.10 이전 이력 — 적용 금지] v4 전면 전환 레인 B: 인물 상세(090)와 가계도(110)의 옛 칭호 서술을 v4 어휘로 바꾼다. 한재목 선출은 수문국 이사 선출, 민웅기는 전직 대전선 수장·최상단 등급, 면책 문구의 작위/noble title/fief는 직위/rank/holding. (주: 수문국·물 계약 설정은 CANON-BIBLE §2.10에서 전면 폐기됐다.)",
  "hold": [],
  "rules": [
   {

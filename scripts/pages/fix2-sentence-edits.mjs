@@ -178,9 +178,12 @@ function docColumnValue(spec, stmtText, column) {
   return val;
 }
 
-export function run({ rulesPath, logPath, dryRun }) {
+export function run({ rulesPath, logPath, dryRun, allowDeprecated = false }) {
   const from = Number(process.env.FIX2_FROM ?? 0);
   const table = JSON.parse(fs.readFileSync(path.join(REPO, rulesPath), 'utf8'));
+  if ((table.deprecated || table.doNotApply) && !allowDeprecated) {
+    throw Object.assign(new Error(`E_DEPRECATED_RULES: ${rulesPath} — ${table.deprecatedReason ?? '폐기된 규칙표다'}`), { code: EXIT.RULE });
+  }
   const rules = table.rules.slice(from);
   const loaded = {};
   for (const rule of rules) {
@@ -314,10 +317,11 @@ export function run({ rulesPath, logPath, dryRun }) {
 
 function main() {
   const dryRun = process.argv.includes('--dry-run');
+  const allowDeprecated = process.argv.includes('--allow-deprecated-replay');
   let r;
   try {
     const logOverride = process.env.FIX2_LOG;
-    r = run({ rulesPath: 'docs/fix2-sentence-rules.json', logPath: logOverride ?? 'docs/drafts/reports/w5-28-fix2-edits-log.json', dryRun });
+    r = run({ rulesPath: 'docs/fix2-sentence-rules.json', logPath: logOverride ?? 'docs/drafts/reports/w5-28-fix2-edits-log.json', dryRun, allowDeprecated });
   } catch (e) { console.error(e.message); process.exit(e.code && Number.isInteger(e.code) ? e.code : 70); }
   console.log(JSON.stringify({ ...r, dryRun }, null, 1));
 }
