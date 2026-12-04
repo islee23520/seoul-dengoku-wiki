@@ -7,6 +7,7 @@
 //    Eunpyeong, Gangbuk, Dobong, Nowon (14 districts, '마포구 용산구 중구 성동구
 //    광진구 동대문구 중랑구 성북구 종로구 서대문구 은평구 강북구 도봉구 노원구');
 //    Arc holds Seocho, Gangnam, Songpa, Gangdong (서초구 강남구 송파구 강동구);
+//  [v4 확정 2026-11-29, 정본 2.4] 서초·송파·강동을 자유도시들로 옮겼다. 아크는 강남구 하나다(아래 OWNER_RULE은 이 개정을 따른다).
 //    the Free Cities hold Gangseo, Yangcheon, Yeongdeungpo, Guro, Geumcheon,
 //    Dongjak, Gwanak (강서구 양천구 영등포구 구로구 금천구 동작구 관악구),
 //    one duchy per district."
@@ -66,8 +67,8 @@ const fail = (code, detail) => { console.error(`E_${code}: ${detail}`); process.
 // ---------------------------------------------------------------------------
 const OWNER_RULE = {
   government: ['마포구', '용산구', '중구', '성동구', '광진구', '동대문구', '중랑구', '성북구', '종로구', '서대문구', '은평구', '강북구', '도봉구', '노원구'],
-  arc: ['서초구', '강남구', '송파구', '강동구'],
-  'free-city': ['강서구', '양천구', '영등포구', '구로구', '금천구', '동작구', '관악구'],
+  arc: ['강남구'],
+  'free-city': ['강서구', '양천구', '영등포구', '구로구', '금천구', '동작구', '관악구', '서초구', '송파구', '강동구'],
 };
 const FACTIONS = ['government', 'free-city', 'arc'];
 const DISPLAY = {
@@ -77,7 +78,7 @@ const DISPLAY = {
 const DISTRICT_TO_FACTION = new Map(Object.entries(OWNER_RULE).flatMap(([f, ds]) => ds.map((d) => [d, f])));
 {
   const counts = Object.fromEntries(Object.entries(OWNER_RULE).map(([f, ds]) => [f, ds.length]));
-  if (Object.keys(counts).length !== 3 || counts.government !== 14 || counts['free-city'] !== 7 || counts.arc !== 4) fail('RULE_TABLE', JSON.stringify(counts));
+  if (Object.keys(counts).length !== 3 || counts.government !== 14 || counts['free-city'] !== 10 || counts.arc !== 1) fail('RULE_TABLE', JSON.stringify(counts));
   if (new Set(Object.values(OWNER_RULE).flat()).size !== 25) fail('RULE_TABLE', 'districts not unique');
 }
 const FACTION_IDS = new Set(FACTIONS);

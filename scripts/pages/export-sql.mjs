@@ -329,7 +329,7 @@ CREATE TABLE map_edge (id TEXT PRIMARY KEY, sort INTEGER NOT NULL, a TEXT NOT NU
 CREATE TABLE map_line (id TEXT PRIMARY KEY, sort INTEGER NOT NULL, name TEXT NOT NULL, name_ko TEXT NOT NULL, color TEXT NOT NULL);
 CREATE TABLE map_landmark (id TEXT PRIMARY KEY, sort INTEGER NOT NULL, name TEXT NOT NULL, name_ko TEXT NOT NULL, region_id TEXT, holder_id TEXT, role TEXT NOT NULL, role_ko TEXT NOT NULL, detail TEXT NOT NULL, detail_ko TEXT NOT NULL, x REAL NOT NULL, y REAL NOT NULL, fortification TEXT NOT NULL);
 CREATE TABLE map_rail (id TEXT PRIMARY KEY, sort INTEGER NOT NULL, mode TEXT NOT NULL, line_id TEXT NOT NULL, points TEXT NOT NULL);
-CREATE TABLE map_holding (id TEXT PRIMARY KEY, sort INTEGER NOT NULL, name TEXT NOT NULL, name_ko TEXT NOT NULL, holder_person_id TEXT NOT NULL, state_id TEXT, data TEXT NOT NULL, data_ko TEXT NOT NULL);
+CREATE TABLE map_holding (id TEXT PRIMARY KEY, sort INTEGER NOT NULL, name TEXT NOT NULL, name_ko TEXT NOT NULL, holder_person_id TEXT, state_id TEXT, data TEXT NOT NULL, data_ko TEXT NOT NULL);
 CREATE TABLE map_underground (station_id TEXT PRIMARY KEY, sort INTEGER NOT NULL, data TEXT NOT NULL, data_ko TEXT NOT NULL);
 CREATE TABLE retainer_graph (id TEXT PRIMARY KEY, json TEXT NOT NULL, json_ko TEXT NOT NULL);
 CREATE TABLE map_state (state_id TEXT PRIMARY KEY, label_x REAL NOT NULL, label_y REAL NOT NULL, capital_x REAL NOT NULL, capital_y REAL NOT NULL, capital_station_id TEXT, capital_region_id TEXT, color TEXT NOT NULL, exclusive_districts INTEGER NOT NULL);
