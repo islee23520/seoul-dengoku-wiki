@@ -49,6 +49,7 @@ function parseArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     const t = argv[i];
     if (t === '--dry-run') a.dryRun = true;
+    else if (t === '--allow-deprecated-replay') a.allowDeprecated = true;
     else if (t === '--rules') { a.rules = val(i, '--rules'); i++; }
     else if (t === '--out') { a.out = val(i, '--out'); i++; }
     else if (t === '--log') { a.log = val(i, '--log'); i++; }
@@ -188,6 +189,10 @@ function main() {
   const sqlDir = args.sqlDir ? path.resolve(args.sqlDir) : path.join(REPO, 'data/sql');
   let rulesDoc;
   try { rulesDoc = JSON.parse(fs.readFileSync(args.rules, 'utf8')); } catch (e) { console.error(`E_RULES: 규칙 표를 읽을 수 없다: ${e.message}`); process.exit(EXIT.RULES); }
+  if ((rulesDoc.deprecated || rulesDoc.doNotApply) && !args.allowDeprecated) {
+    console.error(`E_DEPRECATED_RULES: ${args.rules} — ${rulesDoc.deprecatedReason ?? '폐기된 규칙표다'}`);
+    process.exit(EXIT.RULES);
+  }
   const rules = rulesDoc.rules ?? [];
   if (!rules.length) { console.error('E_RULES: 규칙이 0개다'); process.exit(EXIT.RULES); }
   const db = loadDatabase(sqlDir);
