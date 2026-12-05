@@ -4,7 +4,7 @@ This repository holds the world canon of **Seoul Metro Dynasties** (SMD, 서울 
 
 The public site is a static VitePress site built from [`data/sql`](data/sql/) by [`site/build.mjs`](site/build.mjs) and deployed to GitHub Pages. The current public address is <https://sss.linalab.io/> (`/wiki/`, `/gdd/`). Pages are English and Korean. Do not edit generated output by hand.
 
-**2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다. 저작 정본은 `data/sql`이다. 옛 React 앱, `/wiki/api/`, PostgreSQL typed CLI와 `generate-release` 경로는 은퇴했으며 현재 저작·배포 수단이 아니다.
+**2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다. 저작 정본은 `data/sql`이다. 옛 React 앱, `/wiki/api/`, PostgreSQL typed CLI·시드·마이그레이션·생성 경로 코드는 제거됐으며 현재 저작·배포 수단이 아니다.
 
 Historical notes: on 2026-10-31 the migrated `data/canonical/wiki-cast.sqlite` was removed. The 2026-10-30 PostgreSQL promotion (`24f3c676f7df0b9903e02f4278ac65bf8fac688f`, run `20261030T150126Z-11560`) is a past operational record, not the current authoring path ([운영 관측](deploy/README.md#운영-전환-관측-2026-10-30)). Do not rewrite sealed historical evidence to match current heads.
 
@@ -37,19 +37,11 @@ Do not rebuild `public/` without an explicit order. Do not run `scripts/pages/ex
 
 ### Retired PostgreSQL path (2026-12-05)
 
-The following commands belong to the retired authoring/API stack. They are not the current public-site pipeline and need a live PostgreSQL that no longer exists.
-
-```sh
-npm ci --ignore-scripts
-npm run dev
-node scripts/cast-sqlite/document-cli.mjs list --corpus current
-node server/wiki-document-api.mjs
-node scripts/generate-release.mjs --verify-pg
-```
+The PostgreSQL authoring CLI, release generator, migration/seed scripts, and `/wiki/api/` server code have been removed from the repository. `data/sql/` + `site/build.mjs` is the only active authoring/publishing path.
 
 ## Checks
 
-The current publication check is `site/build.mjs` followed by `site/check-site.mjs`, as above. `lore-json-validate.mjs`, `check-contract.mjs`, and `scripts/postgres-migration/reconcile.mjs` are retained migration/legacy tools, not the current site gate. The `--pg` argument of the reconciler can expose credentials in process arguments; do not use it as a routine check.
+The current publication check is `site/build.mjs` followed by `site/check-site.mjs`, as above. `lore-json-validate.mjs` and `check-contract.mjs` are retained migration/legacy tools, not the current site gate.
 
 The former `test:*` npm scripts/workflows were removed by owner decision (2026-10-26). Retained InkOS adapter tests are not the publication gate and currently fail on a deleted hardcoded SQLite dependency.
 
@@ -84,7 +76,7 @@ Character creation sheets and portrait generation tools are maintained in [seoul
 
 1. Read [docs/WORK-POLICY.md](docs/WORK-POLICY.md), [docs/CANON-BIBLE.md](docs/CANON-BIBLE.md), and [WORLD_BUILDING_GUIDE.md](WORLD_BUILDING_GUIDE.md), then the `AGENTS.md` of the area you are editing.
 2. The public site is English and Korean. Preserve historical evidence rather than rewriting it. New settings need the owner's confirmation; already-decided content is applied inside the approved scope.
-3. Edit public canon in `data/sql` on a dedicated branch. Do not hand-edit generated pages, `public/`, or restored JSON source files. The retired `document-cli.mjs` is not the current authoring path.
+3. Edit public canon in `data/sql` on a dedicated branch. Do not hand-edit generated pages, `public/`, or restored JSON source files.
 4. Run `site/build.mjs` and `site/check-site.mjs`, then open a pull request. Merge only when the approved scope includes merge, and only as a rebase merge.
 5. A card or story that uses a real person needs that person's recorded permission and a legal note before it is merged. Real companies, products, logos and current executives never appear in the fiction.
 

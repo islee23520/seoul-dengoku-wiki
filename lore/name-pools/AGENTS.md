@@ -36,4 +36,4 @@
 - 후보 발급·원문 등록·검토 승인·공개 게시를 한 단계로 처리하지 않는다.
 
 ## COMMANDS
-PG 현재 head·disposition과 실제 조회 결과를 대조한다. `cast:verify`의 SQLite 경로는 외부 파일을 명시한 이관·대사 진단에만 사용하며 PG 정본 검증으로 간주하지 않는다.
+현재 정본 검사는 `site/build.mjs`와 `site/check-site.mjs`다. 은퇴한 PG/SQLite `cast:verify` 스크립트는 2026-12-05 제거됐다.

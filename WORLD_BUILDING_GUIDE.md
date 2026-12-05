@@ -16,7 +16,7 @@
 
 **정본 바이블 우선(2026-11-10).** `docs/CANON-BIBLE.md`가 다루는 주제(세계 규칙, 세 세력, 연표, 금지 어휘, 인물 예외)에서는 그 문서가 이 파일의 옛 서술보다 우선한다.
 
-**2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다. 저작 정본은 `data/sql`이다. 공개 사이트는 `site/build.mjs`(VitePress)로 빌드되어 GitHub Pages(`https://sss.linalab.io/`)로 배포된다. 은퇴한 typed CLI·`generate-release`·문서 API는 현재 저작 수단이 아니다. 이관 완료된 `data/canonical/wiki-cast.sqlite`는 저장소에서 제거됐으며 외부 SQLite는 경로를 명시한 이관·대사 입력으로만 사용한다. 이관한 JSON 원천의 `.json` 이름은 과거 문서 식별자와 출처 기록이며 파일 직접 편집 지시가 아니다. 생성된 공개 JSON도 저작 원천이 아니다. 공개 정본은 `data/sql`을 전용 브랜치에서 고치고 PR로 제안한다. 로컬 검사는 `site/build.mjs`와 `site/check-site.mjs`다. main 병합은 [작업 정책](docs/WORK-POLICY.md)에 따라 리베이스 머지만 한다. 로컬 수정·게시·원격 배포·게임 구현은 서로 다른 상태다. 은퇴한 호스트 배포 기록은 [deploy/README.md](deploy/README.md)에 있으며 과거 성공을 현재 배포 상태로 간주하지 않는다.
+**2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다. 저작 정본은 `data/sql`이다. 공개 사이트는 `site/build.mjs`(VitePress)로 빌드되어 GitHub Pages(`https://sss.linalab.io/`)로 배포된다. 은퇴한 PostgreSQL typed CLI·생성·시드·문서 API 코드는 저장소에서 제거됐다. 이관 완료된 `data/canonical/wiki-cast.sqlite`는 저장소에서 제거됐으며 외부 SQLite는 경로를 명시한 이관·대사 입력으로만 사용한다. 이관한 JSON 원천의 `.json` 이름은 과거 문서 식별자와 출처 기록이며 파일 직접 편집 지시가 아니다. 생성된 공개 JSON도 저작 원천이 아니다. 공개 정본은 `data/sql`을 전용 브랜치에서 고치고 PR로 제안한다. 로컬 검사는 `site/build.mjs`와 `site/check-site.mjs`다. main 병합은 [작업 정책](docs/WORK-POLICY.md)에 따라 리베이스 머지만 한다. 로컬 수정·게시·원격 배포·게임 구현은 서로 다른 상태다. 은퇴한 호스트 배포 기록은 [deploy/README.md](deploy/README.md)에 있으며 과거 성공을 현재 배포 상태로 간주하지 않는다.
 
 ## 1. 현재 인물 체계
 

@@ -7,11 +7,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 import ts from 'typescript'
 import { fromWikiBlocks } from '@seoul-dengoku/document-renderer'
 import { openReadOnly } from './cast-sqlite/db.mjs'
-import { readCatalogMetadataDocument, readCatalogMetadataDocumentAsync, CATEGORY_REGISTRY_PATH, UPDATE_HISTORY_PATH } from './cast-sqlite/catalog-metadata.mjs'
+import { readCatalogMetadataDocument, CATEGORY_REGISTRY_PATH, UPDATE_HISTORY_PATH } from './cast-sqlite/catalog-metadata.mjs'
 import { readCanonicalDocument } from './cast-sqlite/canonical-document.mjs'
-import { readNamingLedgerDocument } from './cast-sqlite/naming-ledger-document.mjs'
-import { readIssuedSheetInputsAsync } from './cast-sqlite/issued-sheet-inputs.mjs'
-import { createReader, hasPgConnection } from './cast-sqlite/db-pg.mjs'
 
 const scriptDir = dirname(fileURLToPath(import.meta.url))
 const wikiRoot = join(scriptDir, '..')
@@ -24,37 +21,8 @@ const referenceDir = [process.env.SEOUL_KENSHI_ROOT && join(process.env.SEOUL_KE
 
 const BANNED_TERMS = ['Kenshi', 'Underrail', 'Gunner', 'clone', '복제']
 const COINED_PHRASES = ['창세 구술', '창세 이야기', '구술로만', '창세의 첫 줄', '창세의 첫 급수협약', '창세는 햇수 없는 구술']
-async function pgSource(read) {
-  const reader = createReader({ role: 'wiki_reader' })
-  const importSnapshot = process.env.WIKI_GENERATION_SNAPSHOT
-  try {
-    return await reader.transaction(read, { readOnly: true, ...(importSnapshot ? { importSnapshot } : {}) })
-  } finally { await reader.close() }
-}
 
-const namingLedger = hasPgConnection()
-  ? await pgSource(async (tx) => {
-    const queries = [
-      'SELECT * FROM naming_ledger_document',
-      'SELECT * FROM naming_ledger_document_state ORDER BY ordinal',
-      'SELECT * FROM naming_ledger_document_state_source ORDER BY state_ordinal, ordinal',
-      'SELECT * FROM naming_ledger_document_school ORDER BY ordinal',
-      'SELECT * FROM naming_ledger_document_office ORDER BY ordinal',
-      'SELECT * FROM naming_ledger_document_office_tier ORDER BY office_ordinal, ordinal',
-      'SELECT * FROM naming_ledger_document_series ORDER BY ordinal',
-      'SELECT * FROM naming_ledger_document_retired_form ORDER BY ordinal',
-      'SELECT * FROM naming_ledger_document_retired_except ORDER BY form_ordinal, ordinal',
-    ]
-    const rows = new Map()
-    for (const query of queries) rows.set(query, await tx.all(query.replace('FROM ', 'FROM wiki.')))
-    return readNamingLedgerDocument({
-      prepare(query) {
-        if (!rows.has(query)) throw new Error(`E_NAMING_LEDGER_QUERY:${query}`)
-        return { all: () => rows.get(query) }
-      }
-    })
-  })
-  : readCanonicalDocument('lore/editorial/Naming-Ledger.json')
+const namingLedger = readCanonicalDocument('lore/editorial/Naming-Ledger.json')
 // Korean attaches particles (라벨렌의, 라벨렌을), so the Hangul form matches without a trailing boundary.
 const RAVELEN_REFERENCE = /(?<![\p{L}\p{N}_])ravelen(?![\p{L}\p{N}_])|라벨렌/iu
 export const EXPECTED_REFERENCE_EXCLUSIONS = 20
@@ -495,12 +463,7 @@ async function main() {
     for (const field of ['name', 'title', 'position', 'rank', 'occupation', 'gender', 'stateName', 'stage']) failures.push(...visibleFieldFailures(person[field], `src/generated/peopleCatalog.ts#/people/${index}/${field}`))
   }
   let categoryRegistry, history
-  if (hasPgConnection()) {
-    ; ({ categoryRegistry, history } = await pgSource(async (tx) => ({
-      categoryRegistry: await readCatalogMetadataDocumentAsync(tx, CATEGORY_REGISTRY_PATH),
-      history: await readCatalogMetadataDocumentAsync(tx, UPDATE_HISTORY_PATH),
-    })))
-  } else {
+  {
     const metadataDb = openReadOnly(process.env.WIKI_DOCUMENT_DB ?? join(wikiRoot, 'data/canonical/wiki-cast.sqlite'))
     try {
       categoryRegistry = readCatalogMetadataDocument(metadataDb, CATEGORY_REGISTRY_PATH)
@@ -568,9 +531,7 @@ async function main() {
     })
     year.relatedDocuments.forEach((document, documentIndex) => failures.push(...visibleFieldFailures(document.title, `public/timeline-overview.json#/years/${index}/relatedDocuments/${documentIndex}/title`)))
   })
-  const gurps = hasPgConnection()
-    ? await pgSource(tx => readIssuedSheetInputsAsync(tx))
-    : readCanonicalDocument('lore/name-pools/gurps-cast.json')
+  const gurps = readCanonicalDocument('lore/name-pools/gurps-cast.json')
   for (const person of gurps.people) {
     // API source coverage is kept separately from article reviewText receipts.
     for (const [field, value] of apiDeclaredFields(person, `api/characters/${person.url?.split('/').at(-1) ?? person.id}`)) failures.push(...visibleFieldFailures(value, field))
