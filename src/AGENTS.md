@@ -30,8 +30,8 @@ src/
 - 같은 origin의 `/gdd/`, `/play/` 등 hub 경로는 위키 basename을 붙이지 않는다.
 - 기사 렌더링은 `@seoul-dengoku/document-renderer`, 공통 UI는 `@seoul-dengoku/shared-web-ui`를 사용한다.
 - 기사 본문은 `documentApi.ts`가 문서 API에서 한국어 blocks를 받아 페이지에 제공한다. 생성된 `wikiCatalog` metadata는 문서 선택용이며 본문과 별개다. 영문 카탈로그·`/en` 공개 경로·언어 전환 UI는 제공하지 않는다.
-- 생성 변경은 루트의 `npm run generate`; 빌드는 `npm run build`로 생성 절차까지 수행한다.
-- 소유자 결정으로 테스트 스위트를 제거했다. 삭제된 `scripts/test-*.mjs` 명령을 복원하지 않고 실제 화면·API 응답과 기존 데이터 검증 도구를 변경 범위에 맞게 확인한다.
+- 생성 변경이나 테스트 스위트 복원은 사용하지 않는다. 현재 공개 사이트 빌드는 루트의 `site/build.mjs`와 `site/check-site.mjs`다.
+- 소유자 결정으로 테스트 스위트를 제거했다. 삭제된 `scripts/test-*.mjs` 명령을 복원하지 않고 실제 화면과 기존 데이터 검증 도구를 변경 범위에 맞게 확인한다.
 
 ## ANTI-PATTERNS
 - 생성 카탈로그와 기사 JSON을 원천처럼 직접 집필하지 않는다. 생성기·저작 원천을 수정한다.

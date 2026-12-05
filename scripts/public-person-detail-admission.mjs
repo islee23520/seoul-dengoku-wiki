@@ -2,8 +2,8 @@ const fail = (code, path, id = '') => { throw Object.assign(new Error(code), { c
 const check = (condition, code, path, id) => { if (!condition) fail(code, path, id) }
 const record = value => value !== null && typeof value === 'object' && !Array.isArray(value)
 
-// Derived from PersonDetailPage.PersonDetail and generate-catalog's peopleCatalog,
-// detail constructor, birthday projection and projectPersonHoldings, not input IDs.
+// Derived from PersonDetailPage.PersonDetail and the retired catalog/detail/birthday
+// /holdings projections, not input IDs.
 const requiredFields = ['id', 'characterId', 'name', 'title', 'position', 'rank', 'commonTier',
   'occupation', 'gender', 'stage', 'state', 'stateName', 'sourceRoute', 'detailRoute',
   'gurps', 'personSheet', 'clan', 'generation', 'minors', 'sourceKind',

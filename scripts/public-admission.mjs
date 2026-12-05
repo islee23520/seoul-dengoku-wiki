@@ -40,7 +40,7 @@ export function publicAdmission({ identities, pages, registry, computed = [] }) 
   return { documents, sourceIds: new Set(documents.flatMap(row => row.sourceId === undefined ? [] : [row.sourceId])) }
 }
 
-// Same internal discovery and tolerated schema failures as wiki-document-api.
+// Internal discovery and tolerated schema failures for the retired document API oracle.
 // No EXISTS-only document_publication_admission shortcut and no new draft rule.
 export async function readPublicAdmission(tx) {
   const { listDocumentsAsync, readDocumentAsync } = await import('./cast-sqlite/document-read.mjs')

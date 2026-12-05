@@ -28,7 +28,7 @@ flowchart LR
 ```
 
 - **공개 정본.** 위키 문서·세력·인물·지도·GDD 공개분은 `data/sql`을 pull request로 고친다. `scripts/pages/export-sql.mjs`는 일회성 이관 기록이며 실행하지 않는다. PostgreSQL은 2026-12-05 은퇴했고, 재실행하면 은퇴한 DB 상태가 SQL 쪽 수정을 덮어쓸 수 있다.
-- **은퇴한 경로(2026-12-05).** PostgreSQL typed CLI, `generate-release.mjs` → `public/`·`src/generated/`, React SPA(`src/`), `server/wiki-*.mjs` API는 은퇴했다. 아래 명령과 파일 표의 해당 항목은 잔존 코드일 뿐 현재 저작·배포 수단이 아니다.
+- **은퇴한 경로 제거(2026-12-05).** PostgreSQL typed CLI·이관·시드·Drizzle 스키마/마이그레이션, `generate-release`·`generate-catalog`·`render-export` 경로, `server/wiki-*.mjs` API, 호스트 PG/API compose·Dockerfile은 2026-12-05 정리로 저장소에서 제거됐다. React SPA(`src/`)와 `public/`은 잔존 코드이며 현재 저작·배포 수단이 아니다.
 - **이관과 증거 구분.** 이관 완료된 추적 `data/canonical/wiki-cast.sqlite`는 제거됐다. 외부 SQLite는 경로를 명시한 이관·대사에만 사용하며 런타임 입력이나 편집 정본이 아니다. 다른 archive와 이전 배포 롤백, 은퇴한 PostgreSQL의 역사 증거(당시 `wiki.source_file` 바이트·해시, `source_record` provenance, 봉인 revision)는 보존 기록으로만 남기며 재작성하지 않는다. 잔존 이관·회귀 코드를 운영 저작 도구로 혼동하지 않는다.
 
 ## Key Directories
@@ -41,9 +41,9 @@ flowchart LR
 |`lore/`|도메인 지침(하위 AGENTS.md 다수)·논리 ID 네임스페이스|저작 절차는 `lore/AUTHORING-JSON.md` 준수|
 |`src/`|잔존 React SPA. `pages/`, `components/`, `hooks/`|2026-11-10 이후 공개 사이트가 아님. `src/generated*`은 생성물(gitignore)이라 직접 편집 금지|
 |`public/`|잔존 공개 생성 JSON·이미지(gitignore)|2026-11-10 이후 공개 사이트 산출물이 아님. 명시적 지시 없이 재빌드하지 않음|
-|`scripts/`|이관·잔존 PG 생성·검증 도구와 Pages 일회성 이관 기록|공개 사이트 정식 경계는 `site/build.mjs`. `generate-release.mjs`는 잔존 경로|
-|`server/`|잔존 읽기 전용 API 2종|공개 사이트는 이 API를 쓰지 않는다(`/wiki/api/` 404, 2026-12-05)|
-|`deploy/`|은퇴한 WSL owner 배포 계약 기록|Pages 배포는 `.github/workflows/pages.yml`. 저장소는 호스트 자격증명 미보유|
+|`scripts/`|이관 SQLite 진단·검증 도구와 Pages 일회성 이관 기록|공개 사이트 정식 경계는 `site/build.mjs` (은퇴한 PG/release/seed/snapshot 스크립트는 제거됨)|
+|`server/`|초상 프롬프트 조합 유틸(`portrait-text-to-image.mjs`)|은퇴한 `/wiki/api/` 서버 파일은 제거됨(`/wiki/api/` 404)|
+|`deploy/`|은퇴한 WSL owner 배포 기록 및 보조 점검 스크립트|Pages 배포는 `.github/workflows/pages.yml`. PG/API compose·Dockerfile은 제거됨|
 |`snapshots/build-inputs/`|고정 외부 입력(atlas-data.js 등)|generate 소비 대상, 재수집 아님|
 |`.omo/`|비공개 작업·증거·editorial/Soul DB|git·공개 산출물에서 제외|
 |`docs/`, `assets/`, `vendor/`|운영 계약·문장 모티프 원본·tgz 의존성 + InkOS 서브모듈|`vendor/seoul-dengoku-inkos`는 격리 사용|
@@ -61,34 +61,25 @@ SITE_BASE=/ node site/build.mjs                           # data/sql → dist-pa
 SITE_BASE=/ node site/check-site.mjs                      # 링크·언어·산출 검사
 ```
 
-아래는 은퇴한 PostgreSQL·React 경로의 잔존 명령이며, 현재 공개 정본 편집이나 사이트 빌드가 아니다(2026-12-05).
+아래는 잔존 React·SQLite 이관·InkOS 관련 명령이며, 현재 공개 정본 편집이나 사이트 빌드가 아니다(2026-12-05 은퇴한 PG·release·seed·API 경로는 제거됨).
 
 ```bash
 npm ci --ignore-scripts                                  # 루트 설치(postinstall 미실행)
 npm run dev                                              # 잔존 React Vite dev — http://localhost:5174/wiki
-npm run generate                                         # release 진입점; PG 메타데이터·스냅샷 검증 필요
-npm run build                                            # release --build; 동일 PG 검증 경계 적용
-node scripts/generate-release.mjs --verify-pg             # PG 공개·비공개 연결 필요; stage 검증만
-# cast:pg-verify는 이관 입력 필요; --pg 인자 자격증명 노출에 주의
 npm run check:artifacts                                  # dist/ ↔ artifact-allowlist.json 대조
 node scripts/check-contract.mjs                          # 산출 계약 검사(npm 스크립트 없음 — 직접 실행)
-WIKI_SEEDS_PG=<url> npm run seed:export                   # PG→db/seeds 공개 seed 반출(또는 WIKI_SEEDS_PSQL 트랜스포트)
-WIKI_SEEDS_PG=<url> npm run seed:apply                    # db/seeds→PG 신규 환경 적재(--verify 행수 확인)
 WIKI_DOCUMENT_DB=/absolute/path/to/migration.sqlite node scripts/lore-json-validate.mjs --strict # 외부 SQLite 이관 진단
-node scripts/cast-sqlite/document-cli.mjs list --corpus current # WIKI_AUTHORING_PG 또는 WIKI_DOCUMENT_PG
 # 어댑터 7파일은 아래 Testing & QA의 삭제 DB 고정경로 의존으로 현재 실행 제한
 node --test scripts/test-inkos.mjs                        # 격리 InkOS pin·CLI 스모크
-node server/wiki-api.mjs                                 # PORT=8787 HOST=0.0.0.0 DATA_DIR=public/
-node server/wiki-document-api.mjs                        # WIKI_DOCUMENT_PG 또는 WIKI_DOCUMENT_PG_FILE
 ```
 
 테스트 npm 스크립트(`npm test`, `test:parent`, `test:cast-sqlite` 등)는 PR #625에서 제거됐다. 검사·시험은 위처럼 직접 node 실행한다.
 
-공개 문서·데이터 편집은 `data/sql`을 고친다. `document-cli.mjs edit`는 은퇴한 PostgreSQL typed CLI의 잔존 코드이며 현재 저작 수단이 아니다.
+공개 문서·데이터 편집은 `data/sql`을 고친다. 은퇴한 PostgreSQL typed CLI는 제거됐다.
 
 ## Code Conventions & Common Patterns
 
-- **공개 정본은 `data/sql`.** 공개 위키·GDD·인물·지도 데이터는 SQL 파일을 pull request로 고친다. `public/`·`src/generated*`·`dist-pages/`·`renders/`를 직접 수정하지 않고, 명시적 지시 없이 사이트(`public/`)를 다시 빌드하지 않는다. PostgreSQL typed CLI와 `docs/repo-pg-orm.md`의 drizzle 범위 표는 은퇴한 계약의 잔존 기록이다(2026-12-05).
+- **공개 정본은 `data/sql`.** 공개 위키·GDD·인물·지도 데이터는 SQL 파일을 pull request로 고친다. `public/`·`src/generated*`·`dist-pages/`·`renders/`를 직접 수정하지 않고, 명시적 지시 없이 사이트(`public/`)를 다시 빌드하지 않는다. 은퇴한 PostgreSQL typed CLI와 drizzle·seed 경로는 제거됐다(2026-12-05).
 - **승인 경계.** 편집은 draft이며 기존 승인을 승계하지 않는다. 원천 승인·게시 편입·생성·배포는 별도 판단으로 보존하고, 실행된 검증 이상의 승인이나 배포를 주장하지 않는다.
 - **ESM + TypeScript strict.** `"type": "module"`, tsconfig 단일 파일(noEmit, bundler resolution, `@/*` → `src`). 네이밍: 컴포넌트 PascalCase(`ArticlePage.tsx`), 유틸 camelCase, 도메인 유틸은 `wiki*` 접두사(`wikiRouting.ts`, `wikiDocument.ts`).
 - **비동기·에러 패턴.** async/await + AbortController + request counter 가드, fire-and-forget은 `void controller.load(...)`. 로딩/오류/미발견 상태를 합치지 않고 명시적 union(`'ready'|'loading'|'not-found'|'error'`)으로 모델링. API 클라이언트는 typed error envelope 파싱(예: `FeedbackApiError`).
@@ -117,19 +108,12 @@ node server/wiki-document-api.mjs                        # WIKI_DOCUMENT_PG 또�
 |`src/documentApi.ts`|문서 fetch controller(요청 검증·경합 가드)|
 |`src/pages/ArticlePage.tsx`, `src/pages/PersonDetailPage.tsx`|기사 본문·공개 인물 상세 대표 화면|
 |`src/components/mapBridge.ts`|Unity 지도 브리지 계약|
-|`scripts/generate-release.mjs`|은퇴한 generate/build 경계(flock lock, journal, 원자적 쓰기). 현재 사이트 빌드가 아님|
-|`scripts/generate-catalog.mjs`|generate worker. 직접 실행으로 live 출력 갱신·stage 우회 금지|
-|`scripts/cast-sqlite/document-cli.mjs`|은퇴한 PostgreSQL 문서 list/read/edit; `--db` 및 SQLite 폴백 불가|
-|`scripts/cast-sqlite/db-pg.mjs`|PostgreSQL 비동기 reader; `db.mjs`는 SQLite 이관 도구|
-|`scripts/cast-sqlite/verify.mjs`, `scripts/postgres-migration/reconcile.mjs`|SQLite 이관 입력 검사·PG 대사; 운영 승인·배포 증명이 아님|
+|`scripts/cast-sqlite/db.mjs`|SQLite 이관·어댑터 읽기 도구(PG 전용 reader/CLI는 제거됨)|
 |`scripts/document-store/`|비공개 문서·receipt·pinned reader|
 |`scripts/inkos-adapter/README.md`|InkOS 후보 전용·읽기 전용 경계|
-|`server/wiki-api.mjs`, `server/wiki-document-api.mjs`|잔존 API. 공개 사이트는 사용하지 않음|
-|`db/migrations/` + `scripts/db-migrate.mjs`|은퇴한 drizzle 마이그레이션과 적용기(계약: `docs/repo-pg-orm.md`, 소유자 G1 승인 2026-11-07). 당시에는 main에 merge된 마이그레이션만 호스트 wiki-migrate 서비스가 적용했다. 은퇴한 `/wiki/api/tables` 허용 범위는 `server/wiki-table-allowlist.mjs`|
-|`db/seeds/` + `scripts/seed-{export,apply}.mjs` + `scripts/seed-scope.mjs`|은퇴한 경로의 공개 위키 **컨텐츠** repo 가시 스냅샷(`seed:export` PG→repo 읽기 전용 반출, `seed:apply` 신규 환경 부트스트랩 적재). 이중 검사: 공개 허용목록(`server/wiki-table-allowlist.mjs`) AND 컨텐츠 범위(소유자 결정 2026-11-03 — 운영/시스템/메타/카탈로그 제외). `wiki_private` 반출 금지. 데이터 델타는 이 디렉터리의 git diff가 가시적 이력이다. `docs/repo-pg-orm.md` 범위 표는 repo 편집 원본으로 승격됐고(생성된 데이터 migration로 반영), 그 외 표는 여전히 읽기 전용 투영이다|
-|`renders/` (도입 예정, P2)|DB에서 렌더링된 **공개 출력 전체**의 추적 스냅샷(소유자 G2 승인 2026-11-07). 호스트 checked 생성 → snapshot PR로만 갱신, 직접 편집 금지. admission 판정은 공개 소비자와 동일 oracle|
-|`deploy/call-owner.mjs`, `deploy/check-live-contract.mjs`, `deploy/README.md`|외부 owner 배포 계약(신규 승인 경로 전환은 `docs/repo-pg-orm.md` — 구현 P5 대기)|
-|`docs/repo-pg-orm.md`|repo↔PG 계약: 범위 표 데이터 migration, 공개 렌더 투영, 계보·신선도 게이트(소유자 G1/G2 승인 2026-11-07)|
+|`renders/`|과거 렌더 provenance 기록(`PROVENANCE.md`)|
+|`deploy/call-owner.mjs`, `deploy/check-live-contract.mjs`, `deploy/README.md`|은퇴한 외부 owner 배포 기록(PG/API 배포 설정 파일은 제거됨)|
+|`docs/repo-pg-orm.md`|은퇴한 repo↔PG 계약 역사 기록(관련 코드·마이그레이션·시드는 제거됨)|
 |`artifact-allowlist.json`|dist/ 산출물·라우트 허용 목록(루트에 위치)|
 |`vite.config.ts`, `tsconfig.json`|빌드·타입 설정(vitest 설정은 #625에서 삭제)|
 |`.github/workflows/pages.yml`|GitHub Pages 배포(2026-11-10 WSL 호스팅 대체). `.woodpecker/deploy.yaml`(WSL deploy-request 레인)은 은퇴·삭제됨. `.woodpecker/ci.yaml`(이 호스트의 Woodpecker, buildci.linalab.io)은 PR·브랜치 검사 전용으로, Pages와 같은 빌드(`site/build.mjs` → `site/check-site.mjs`)를 돌리고 배포하지 않는다(2026-11-15, 옛 공개 snapshot 게이트 대체). 공개 사이트는 PostgreSQL을 읽지 않는다|
@@ -146,6 +130,6 @@ node server/wiki-document-api.mjs                        # WIKI_DOCUMENT_PG 또�
 
 - **테스트 인프라 제거(#625):** vitest·jsdom, npm 테스트 스크립트 전부, GitHub Actions 2종, `deploy/test-*.mjs`가 삭제됐다. 테스트 npm 스크립트·vitest 의존 재추가 금지(postgres 이관 Wave 0 계약). `.woodpecker/ci.yaml`은 2026-11-15에 Pages와 같은 빌드 검사 레인으로 다시 두었다.
 - **잔존 회귀와 실행 한계:** 승인 경계 어댑터 7파일은 남아 있지만 fixture가 `authoring-schema-documents.mjs`에서 제거된 `data/canonical/wiki-cast.sqlite`를 고정경로로 연다. `WIKI_DOCUMENT_DB`만 지정해도 이 의존성은 바뀌지 않는다. 2026-10-31 `node --test --test-concurrency=1 scripts/cast-sqlite/test-inkos-adapter-*.mjs scripts/test-inkos.mjs` 실행은 110개 중 11개 성공·99개 실패했으며 어댑터 fixture에서 `E_DB_OPEN`이 관측됐다. 테스트를 통과시키려고 삭제 DB를 복원하지 않는다. 별도 코드 이관 전에는 checkout 단독 실행 가능한 회귀로 안내하지 않는다. 같은 실행에서 격리 InkOS pin·owner remote·master 설정 검사와 CLI 전달·한국어 프로젝트 초기화 스모크 두 개는 통과했다. 어댑터를 다시 이관·검증할 때는 `io.mjs` 조상 ctime 검사의 병렬 오탐을 피하도록 직렬 실행한다.
-- **품질 장치:** lint·포맷터 없음 — tsc strict + 검사 스크립트(`check-contract.mjs`, `check-links.mjs`, `check-artifact-allowlist.mjs`, `lore-json-validate.mjs`, `cast:verify` 등). 커버리지 설정 없음.
+- **품질 장치:** lint·포맷터 없음 — tsc strict + 검사 스크립트(`check-contract.mjs`, `check-links.mjs`, `check-artifact-allowlist.mjs`, `lore-json-validate.mjs` 등). 커버리지 설정 없음.
 - **CI(은퇴·삭제됨, 2026-11-10):** 이전 `.woodpecker/deploy.yaml` 흐름 — `deploy/check-lfs-inputs.mjs` → `npm ci --ignore-scripts` → `deploy/call-owner.mjs`(외부 owner) → `deploy/check-live-contract.mjs --public-edge`.
-- **사전 조건:** 공개 사이트 검사는 `site/build.mjs`와 `site/check-site.mjs`다. `check-links.mjs`·`lore-json-validate`·`cast:verify`는 일반 Markdown 검사기가 아니라 은퇴한 생성 카탈로그·SQLite 이관 진단이다. PostgreSQL 연결이 필요한 이관 대사는 은퇴한 경로다. Git LFS 입력은 실제 필요한 작업의 계약을 확인한다.
+- **사전 조건:** 공개 사이트 검사는 `site/build.mjs`와 `site/check-site.mjs`다. `check-links.mjs`·`lore-json-validate`는 일반 Markdown 검사기가 아니라 은퇴한 생성 카탈로그·SQLite 이관 진단이다. Git LFS 입력은 실제 필요한 작업의 계약을 확인한다.

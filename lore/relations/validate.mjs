@@ -2,7 +2,6 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { readCanonicalDocument } from "../../scripts/cast-sqlite/canonical-document.mjs";
-import { loadRelationDatasetAsync } from "../../scripts/cast-sqlite/relation-inputs.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const source = (file, options) => readCanonicalDocument(`lore/${file}`, options);
@@ -292,33 +291,11 @@ export function validate(dataset) {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const run = async (options) => {
-    const { createReader, hasPgConnection } = await import('../../scripts/cast-sqlite/db-pg.mjs');
-    const dataset = hasPgConnection()
-      ? await (async () => {
-        const reader = createReader({ role: 'wiki_reader' });
-        const importSnapshot = process.env.WIKI_GENERATION_SNAPSHOT;
-        try {
-          return await reader.transaction(tx => loadDatasetAsync(tx, options), { readOnly: true, ...(importSnapshot ? { importSnapshot } : {}) });
-        } finally { await reader.close(); }
-      })()
-      : loadDataset(options);
-    const errors = validate(dataset);
-    return { dataset, errors };
-  };
-  let result;
-  const args = process.argv.slice(2);
-  if (args.length && (args.length !== 2 || args[0] !== "--private-pg" || !args[1].trim() || args[1].startsWith("--"))) {
-    throw new Error("Usage: node lore/relations/validate.mjs [--private-pg <connection-string>]");
+  if (process.argv.slice(2).length) {
+    throw new Error("Usage: node lore/relations/validate.mjs");
   }
-  if (args.length) {
-    // 331c86165 shipped this mode importing a capability export that does not
-    // exist, and readPrivateCurrentDocument opens its own SQLite stores rather
-    // than the passed transaction. Reject explicitly until a real private
-    // PostgreSQL reader contract exists; never fall back silently.
-    throw new Error("E_PRIVATE_PG_UNSUPPORTED: --private-pg is not implemented; private PostgreSQL reads need a dedicated reader contract");
-  } else result = await run({});
-  const { dataset, errors } = result;
+  const dataset = loadDataset({});
+  const errors = validate(dataset);
   if (errors.length) { console.error(errors.join("\n")); process.exitCode = 1; }
   else console.log(`PASS states=${dataset.states.length} tiers=6/4/6 vassals=${dataset.vassals.length} approvedPeople=${dataset.sources.registry.persons.length} provisionalPeople=${dataset.config.provisionalPeople.length} organizations=${dataset.organizations.length} relations=${dataset.relations.length} courts=${dataset.config.courts.length} directRetainers=${dataset.config.directRetainers.length} ownerLieges=${dataset.config.ownerLieges?.edges?.length ?? 0} datedEvents=${dataset.events.length} eventLinks=${dataset.eventLinks.length}`);
 }

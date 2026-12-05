@@ -335,8 +335,8 @@ export function readClanCatalogDocument(db) {
 }
 
 
-/** Async PostgreSQL twin of readClanCatalogDocument: identical validation and
- * reconstruction, reading wiki.* tables through a db-pg transaction handle.
+/** Async twin of readClanCatalogDocument: identical validation and
+ * reconstruction, reading wiki.* tables through a transaction handle.
  * The synchronous SQLite export above stays unchanged for SQLite callers. */
 export async function readClanCatalogDocumentAsync(db) {
   const rowsAsync = (table, order) => db.all(`SELECT * FROM wiki.${table} ORDER BY ${order}`);

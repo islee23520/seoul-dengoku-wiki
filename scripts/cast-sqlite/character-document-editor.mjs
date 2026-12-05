@@ -1,6 +1,5 @@
 import { DatabaseSync } from 'node:sqlite';
 import { resolve } from 'node:path';
-import { pathToFileURL } from 'node:url';
 import { loadTrustedRenderer } from './sources.mjs';
 import { editDocument } from './document-edit.mjs';
 import { readDocument } from './document-read.mjs';
@@ -80,27 +79,4 @@ export async function editCharacterDocument({ dbPath, documentId, expectedRevisi
   dbPath, documentId, corpusKind: 'current', domain: 'characters', expectedRevision, actor, reason, changes,
   dependentEditors: { handledTables: ['profile', 'profile_node', 'profile_field', 'evidence'], sync }
  });
-}
-
-if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url) {
- try {
-  const args = process.argv.slice(2);
-  const flags = { '--pg': 'connectionString', '--id': 'documentId', '--revision': 'expectedRevision', '--actor': 'actor', '--reason': 'reason', '--root': 'sourceRoot' };
-  const options = {};
-  for (let index = 0; index + 1 < args.length; index += 2) {
-   if (!flags[args[index]]) fail('E_ARGUMENTS', args[index]);
-   options[flags[args[index]]] = args[index + 1];
-  }
-  let body = '';
-  for await (const chunk of process.stdin) body += chunk;
-  const changes = JSON.parse(body);
-  const { createReader } = await import('./db-pg.mjs');
-  const { editCharacterDocumentPgOnConnection } = await import('./character-document-editor-pg.mjs');
-  const reader = createReader({ connectionString: options.connectionString ?? process.env.WIKI_AUTHORING_PG ?? process.env.WIKI_DOCUMENT_PG, role: 'wiki_author' });
-  try { process.stdout.write(JSON.stringify(await editCharacterDocumentPgOnConnection(reader, { ...options, changes })) + '\n'); }
-  finally { await reader.close(); }
- } catch (error) {
-  process.stderr.write(JSON.stringify({ error: { code: error.code ?? 'E_CHARACTER_EDITOR', message: error.message } }) + '\n');
-  process.exitCode = 1;
- }
 }
