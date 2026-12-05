@@ -1,5 +1,9 @@
 # Repository Guidelines
 
+## 작업 정책 (필수)
+
+어떤 작업이든 시작하기 전에 `docs/WORK-POLICY.md`를 읽고 따른다. 그 문서는 이 파일의 다른 지시와 에이전트 메모리보다 우선한다.
+
 **갱신:** 2026-10-31 · PostgreSQL 운영 정본, 한국어 공개 문서, 무협 제거 이후 계약 기준. 현재 명령과 구현은 아래 파일들에서 확인하고 과거 PR·이관·배포 기록을 현재 완료 상태와 구분한다.
 
 ## Project Overview
@@ -100,11 +104,10 @@ node server/wiki-document-api.mjs                        # WIKI_DOCUMENT_PG 또�
 ### 소유자 정책
 
 - 세계관·인물·세력·훈련·아이템·대사·위키를 작성·수정·검토하기 전에 [WORLD_BUILDING_GUIDE.md](WORLD_BUILDING_GUIDE.md)를 끝까지 읽는다. 최신 사용자·디렉터 지시와 승인 상태를 함께 대조한다. 무공 체계와 무협 설정은 폐기됐으므로 옛 유파·초식·명명 원장의 보존 기록을 현재 집필 기준으로 재사용하지 않는다. 서울 유일 세계·현재 역량 및 숙련 체계·한국어 공개 본문 기준을 따른다.
-- Work on a dedicated branch and deliver changes through a pull request to `main`; the owner alone merges it.
+- 작업은 전용 브랜치에서 하고 `main`으로의 pull request로 전달한다. 머지는 승인 범위에 머지가 있을 때만, 리베이스 머지로 한다. `main`에 직접 push하거나 force push하지 않는다.
 - Use Korean conventional-commit messages for independently verified changes.
-- Do not push directly to `main` or rewrite shared history.
 - 재사용성이 불가능한 테스트 스크립트는 작성하지 않는다. 데이터 이관은 먼저 완료한 뒤 이관 결과를 검토하며, 기존 검증 도구를 우선 사용한다.
-- 미정 항목은 AI가 원천·기존 설정·외부 자료를 적극 조사해 근거와 구체적인 후보를 마련하고, 사용자 판단이 필요한 부분은 질문해 끝까지 확정한다. 미정으로 표시하거나 최종 보고에 나열하는 것만으로 완료하지 않으며, 답변 전에는 후보를 승인된 설정으로 기록하지 않는다.
+- 정해지지 않은 값은 `미정`으로 두고, 레코드를 삭제하거나 값을 지어 넣지 않는다. 후보를 승인된 설정으로 기록하지 않는다. 이미 결정된 것은 다시 묻지 않고, 새로운 설정은 리나의 확인 전에 확정하지 않는다.
 
 ## Important Files
 
@@ -143,7 +146,7 @@ node server/wiki-document-api.mjs                        # WIKI_DOCUMENT_PG 또�
 
 ## Testing & QA
 
-- **테스트 인프라 제거(#625):** vitest·jsdom, npm 테스트 스크립트 전부, `.woodpecker/ci.yaml`, GitHub Actions 2종, `deploy/test-*.mjs`가 삭제됐다. 테스트 npm 스크립트·vitest 의존 재추가 금지(postgres 이관 Wave 0 계약).
+- **테스트 인프라 제거(#625):** vitest·jsdom, npm 테스트 스크립트 전부, GitHub Actions 2종, `deploy/test-*.mjs`가 삭제됐다. 테스트 npm 스크립트·vitest 의존 재추가 금지(postgres 이관 Wave 0 계약). `.woodpecker/ci.yaml`은 2026-11-15에 Pages와 같은 빌드 검사 레인으로 다시 두었다.
 - **잔존 회귀와 실행 한계:** 승인 경계 어댑터 7파일은 남아 있지만 fixture가 `authoring-schema-documents.mjs`에서 제거된 `data/canonical/wiki-cast.sqlite`를 고정경로로 연다. `WIKI_DOCUMENT_DB`만 지정해도 이 의존성은 바뀌지 않는다. 2026-10-31 `node --test --test-concurrency=1 scripts/cast-sqlite/test-inkos-adapter-*.mjs scripts/test-inkos.mjs` 실행은 110개 중 11개 성공·99개 실패했으며 어댑터 fixture에서 `E_DB_OPEN`이 관측됐다. 테스트를 통과시키려고 삭제 DB를 복원하지 않는다. 별도 코드 이관 전에는 checkout 단독 실행 가능한 회귀로 안내하지 않는다. 같은 실행에서 격리 InkOS pin·owner remote·master 설정 검사와 CLI 전달·한국어 프로젝트 초기화 스모크 두 개는 통과했다. 어댑터를 다시 이관·검증할 때는 `io.mjs` 조상 ctime 검사의 병렬 오탐을 피하도록 직렬 실행한다.
 - **품질 장치:** lint·포맷터 없음 — tsc strict + 검사 스크립트(`check-contract.mjs`, `check-links.mjs`, `check-artifact-allowlist.mjs`, `lore-json-validate.mjs`, `cast:verify` 등). 커버리지 설정 없음.
 - **CI(은퇴·삭제됨, 2026-11-10):** 이전 `.woodpecker/deploy.yaml` 흐름 — `deploy/check-lfs-inputs.mjs` → `npm ci --ignore-scripts` → `deploy/call-owner.mjs`(외부 owner) → `deploy/check-live-contract.mjs --public-edge`.
