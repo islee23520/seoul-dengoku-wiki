@@ -1,6 +1,6 @@
 > **RETIRED 2026-11-10:** the WSL serving stack and `.woodpecker/deploy.yaml` were retired when the site moved to GitHub Pages (`docs/GITHUB-PAGES-MIGRATION.md`). This document is kept as history; do not follow it to deploy.
 >
-> **2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작과 옛 문서/테이블 API도 완전히 은퇴했다. 현재 공개 사이트는 `data/sql` → `site/build.mjs`(VitePress) → GitHub Pages(`https://sss.linalab.io/`)다. 아래 PostgreSQL·`wiki-postgres`·문서 API·호스트 마이그레이션 절차는 은퇴한 경로의 기록이며 현재 운영이 아니다.
+> **2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작과 옛 문서/테이블 API도 완전히 은퇴했다. 현재 공개 사이트는 `data/sql` → `site/build.mjs`(VitePress) → GitHub Pages(`https://sss.linalab.io/`)다. 2026-12-05 정리로 은퇴한 PG/API 코드(`wiki-migrate-loop.sh`, `docker-compose.wiki-*.yml`, `wiki-document.Dockerfile`, `compile-check.mjs`, `server/wiki-*.mjs`, `scripts/postgres-migration/`, `scripts/db-migrate.mjs`, `scripts/generate-release.mjs`)는 저장소에서 제거됐다. 아래 본문은 은퇴 당시의 역사 기록으로만 보존한다.
 
 # Wiki deployment caller
 

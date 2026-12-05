@@ -1,6 +1,6 @@
 import type { FamilyTreeData } from './components/FamilyTree'
 
-// Same affiliation rules as generate-catalog.mjs; person-detail JSON intentionally carries no
+// Same affiliation rules as the retired catalog projection; person-detail JSON intentionally carries no
 // affiliation bytes, so this resolver enriches issued people on the render path.
 export type FamilyAffiliation =
   | { readonly kind: 'state'; readonly stateId: string; readonly name: string }

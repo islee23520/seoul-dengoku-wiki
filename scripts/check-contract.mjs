@@ -5,32 +5,23 @@ import { fileURLToPath } from 'node:url'
 import { fromMarkdown } from 'mdast-util-from-markdown'
 import { gfmFromMarkdown } from 'mdast-util-gfm'
 import { gfm } from 'micromark-extension-gfm'
-import { approvedDocuments, approvedDocumentsAsync, publishedDocuments, catalogFields, readerFields, unknownFields } from './catalog-admission.mjs'
+import { approvedDocuments, publishedDocuments, catalogFields, readerFields, unknownFields } from './catalog-admission.mjs'
 import { personRouteFailures } from './person-publication-contract.mjs'
-import { buildAdminTerritorialScale, validateAdminTerritorialScale, buildAdminTerritorialScaleFromDb, buildAdminTerritorialScaleFromDbAsync, readOfficesTerritorialSourceAsync } from './admin-territorial-scale.mjs'
+import { buildAdminTerritorialScale, validateAdminTerritorialScale, buildAdminTerritorialScaleFromDb } from './admin-territorial-scale.mjs'
 import { openReadOnly } from './cast-sqlite/db.mjs'
-import { readGeographyStore, readGeographyStoreAsync } from './cast-sqlite/geography-store.mjs'
+import { readGeographyStore } from './cast-sqlite/geography-store.mjs'
 import { readScopeCurrentSource } from './document-store/scope-current-source.mjs'
 import { validatePublishedGeographyMap } from './published-geography-map.mjs'
 import { publicTerritorialScale } from '../src/components/geographicTitleMap.mjs'
-import { readPersonDisposition, readPersonDispositionAsync } from './cast-sqlite/person-disposition.mjs'
-import { readAtlasIdentity, readAtlasValuesDocument, readAtlasIdentityAsync, readAtlasValuesDocumentAsync } from './cast-sqlite/atlas-identity.mjs'
-import { createReader, hasPgConnection } from './cast-sqlite/db-pg.mjs'
+import { readPersonDisposition } from './cast-sqlite/person-disposition.mjs'
+import { readAtlasIdentity, readAtlasValuesDocument } from './cast-sqlite/atlas-identity.mjs'
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-if (!hasPgConnection()) process.env.WIKI_DOCUMENT_DB ??= resolve(projectRoot, 'data/canonical/wiki-cast.sqlite')
+process.env.WIKI_DOCUMENT_DB ??= resolve(projectRoot, 'data/canonical/wiki-cast.sqlite')
 const loreRoot = resolve(process.env.WIKI_LORE_ROOT ?? resolve(projectRoot, 'lore'))
 const domains = ['world']
 const outputArg = process.argv.indexOf('--json')
 const outputPath = outputArg >= 0 ? process.argv[outputArg + 1] : null
-
-async function pgSource(read) {
-  const reader = createReader({ role: 'wiki_reader' })
-  const importSnapshot = process.env.WIKI_GENERATION_SNAPSHOT
-  try {
-    return await reader.transaction(read, { readOnly: true, ...(importSnapshot ? { importSnapshot } : {}) })
-  } finally { await reader.close() }
-}
 
 const documents = []
 for (const domain of domains) {
@@ -66,13 +57,7 @@ try {
 const failures = []
 try {
   let descriptor, geographicScale, geography
-  if (hasPgConnection()) {
-    ({ descriptor, geographicScale, geography } = await pgSource(async (tx) => ({
-      descriptor: (await readOfficesTerritorialSourceAsync(tx)).data.territorialScale,
-      geographicScale: await buildAdminTerritorialScaleFromDbAsync(tx),
-      geography: await readGeographyStoreAsync(tx),
-    })))
-  } else if (process.env.WIKI_DOCUMENT_DB) {
+  if (process.env.WIKI_DOCUMENT_DB) {
     const db = openReadOnly(process.env.WIKI_DOCUMENT_DB)
     try {
       db.exec('BEGIN')
@@ -97,27 +82,21 @@ try {
 } catch (error) {
   failures.push('territorial-scale-contract:' + error.message)
 }
-const approved = publishedDocuments(hasPgConnection()
-  ? await pgSource(tx => approvedDocumentsAsync(loreRoot, { tx }))
-  : await approvedDocuments(loreRoot))
+const approved = publishedDocuments(await approvedDocuments(loreRoot))
 const peopleSource = await readFile(resolve(projectRoot, 'src/generated/peopleCatalog.ts'), 'utf8')
 const people = JSON.parse(peopleSource.split('export const peopleCatalog = ')[1].split(' as const')[0])
-const { sourcePeople, issued } = hasPgConnection()
-  ? await pgSource(async (tx) => ({ sourcePeople: (await readAtlasValuesDocumentAsync(tx)).people, issued: (await readAtlasIdentityAsync(tx)).registry.persons }))
-  : (() => {
-    const db = openReadOnly(process.env.WIKI_DOCUMENT_DB)
-    try { return { sourcePeople: readAtlasValuesDocument(db).people, issued: readAtlasIdentity(db).registry.persons } }
-    finally { db.close() }
-  })()
+const { sourcePeople, issued } = (() => {
+  const db = openReadOnly(process.env.WIKI_DOCUMENT_DB)
+  try { return { sourcePeople: readAtlasValuesDocument(db).people, issued: readAtlasIdentity(db).registry.persons } }
+  finally { db.close() }
+})()
 const detailRoot = resolve(projectRoot, 'public/person-details')
 const details = new Map()
 for (const name of (await readdir(detailRoot)).filter((name) => extname(name) === '.json')) {
   details.set(basename(name, '.json'), JSON.parse(await readFile(resolve(detailRoot, name), 'utf8')))
 }
 let dispositions
-if (hasPgConnection()) {
-  dispositions = await pgSource(async (tx) => (await tx.get("SELECT 1 FROM information_schema.tables WHERE table_schema='wiki' AND table_name='person_disposition'")) ? await readPersonDispositionAsync(tx) : undefined)
-} else {
+{
   const db = openReadOnly(process.env.WIKI_DOCUMENT_DB ?? resolve(projectRoot, 'data/canonical/wiki-cast.sqlite'))
   try {
     if (db.prepare("SELECT 1 FROM sqlite_schema WHERE name='person_disposition'").get()) dispositions = readPersonDisposition(db)

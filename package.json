@@ -7,33 +7,17 @@
     "inkos:install": "node scripts/inkos-install.mjs",
     "inkos": "node scripts/inkos.mjs",
     "dev": "vite",
-    "generate": "node scripts/generate-release.mjs",
-    "generate:portrait-tokens": "node scripts/generate-portrait-tokens.mjs",
-    "build": "node scripts/generate-release.mjs --build",
     "build:showcase": "node scripts/build-showcase.mjs",
     "preview": "vite preview",
     "check:artifacts": "node scripts/check-artifact-allowlist.mjs",
-    "cast:build": "node scripts/cast-sqlite/build.mjs",
-    "cast:query": "node scripts/cast-sqlite/query.mjs",
-    "cast:verify": "node scripts/cast-sqlite/verify.mjs",
-    "cast:pg-verify": "node scripts/postgres-migration/reconcile.mjs",
-    "db:load": "node scripts/mongo-load.mjs",
-    "db:migration:new": "drizzle-kit generate --custom --name",
-    "db:migrate": "node scripts/db-migrate.mjs",
-    "seed:export": "node scripts/seed-export.mjs",
-    "seed:apply": "node scripts/seed-apply.mjs",
-    "seed:sync": "node scripts/seed-sync.mjs",
-    "report:feedback-catalog": "node scripts/feedback-source-catalog-report.mjs"
+    "db:load": "node scripts/mongo-load.mjs"
   },
   "dependencies": {
     "@seoul-dengoku/document-renderer": "file:./vendor/seoul-dengoku-document-renderer-0.1.2.tgz",
     "@seoul-dengoku/publication-manifest": "file:./vendor/seoul-dengoku-publication-manifest-0.1.0.tgz",
     "@seoul-dengoku/shared-web-ui": "file:./vendor/seoul-dengoku-shared-web-ui-0.1.2.tgz",
-    "drizzle-orm": "0.45.4",
     "entities": "8.0.0",
     "mermaid": "^11.17.2",
-    "pg": "8.16.3",
-    "pg-copy-streams": "7.0.0",
     "proj4": "2.22.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -53,7 +37,6 @@
     "postcss": "^8.4.39",
     "tailwindcss": "^3.4.6",
     "typescript": "^5.5.3",
-    "drizzle-kit": "0.31.11",
     "vite": "^8.3.0"
   }
 }

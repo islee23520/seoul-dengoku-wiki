@@ -65,8 +65,7 @@ export function readPersonBirthdayInputs(db) {
  return { birthdayRoster, birthdaysById };
 }
 
-/** PostgreSQL twin; the sheet contains only this reader's exact bound SELECTs.
- * db-pg supplies safe JS numbers for bigint columns, including flags/ordinals. */
+/** Async twin; the sheet contains only this reader's exact bound SELECTs. */
 export async function readPersonBirthdayInputsAsync(tx) {
  try {
   const sheet = new Map();
