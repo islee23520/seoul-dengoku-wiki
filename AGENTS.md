@@ -4,62 +4,46 @@
 
 어떤 작업이든 시작하기 전에 `docs/WORK-POLICY.md`를 읽고 따른다. 그 문서는 이 파일의 다른 지시와 에이전트 메모리보다 우선한다.
 
-**갱신:** 2026-10-31 · PostgreSQL 운영 정본, 한국어 공개 문서, 무협 제거 이후 계약 기준. 현재 명령과 구현은 아래 파일들에서 확인하고 과거 PR·이관·배포 기록을 현재 완료 상태와 구분한다.
+**갱신:** 2026-12-05 · 공개 사이트의 정본은 `data/sql`, 배포는 GitHub Pages(VitePress). 현재 명령과 구현은 아래를 따르고, 2026-11-10 이전의 PostgreSQL·React 경로와 구분한다.
 
 ## Project Overview
 
 **정본 바이블 우선(2026-11-10).** `docs/CANON-BIBLE.md`가 다루는 주제(세계 규칙, 세 세력, 연표, 금지 어휘, 인물 예외)에서는 그 문서가 이 파일의 옛 서술보다 우선한다. Pages는 영어(기본)와 한국어 두 언어로 게시하므로 "공개 본문은 한국어 전용이며 영어 카탈로그·영어 생성 문서는 폐기됐다."를 대체한다. 저작 정본은 `data/sql`이므로 "PostgreSQL `wiki`가 현재 운영 저작 정본이며 typed 문서 head·revision을 보유한다."도 대체한다.
 
 
-서울 내부 세계를 다루는 대전략·TRPG 기반 CRPG 위키. PostgreSQL `wiki`가 현재 운영 저작 정본이며 typed 문서 head·revision을 보유한다. 공개 생성물은 `public/`·`src/generated/`에 투영되어 React SPA와 읽기 전용 API가 소비한다. PG 문서 저작과 API는 SQLite 폴백이 없다. 운영 승격은 wiki 커밋 `24f3c676f7df0b9903e02f4278ac65bf8fac688f`, run `20261030T150126Z-11560`에서 `deployed`로 확인됐다(`deploy/README.md` 운영 관측). 앞선 격리 환경의 SQLite·PG reader 및 전체 worker 출력 1,433개 대사와 일반 PG 빌드·검사 통과는 별도 이관 검증 기록이다. 집필·승인 기준은 `WORLD_BUILDING_GUIDE.md`, 편집 절차는 `lore/AUTHORING-JSON.md`을 따른다.
+서울 메트로 다이노시티(SMD)의 대전략·TRPG 기반 CRPG 위키. 공개 사이트의 저작 정본은 `data/sql`이다(2026-11-10, `docs/GITHUB-PAGES-MIGRATION.md` §0, 커밋 `3d80b020`). `site/build.mjs`가 `data/sql`을 메모리 SQLite에 올려 VitePress로 렌더하고, `.github/workflows/pages.yml`이 `dist-pages`를 GitHub Pages로 배포한다. 이 빌드에는 PostgreSQL·`src/generated/`·`public/`이 필요 없고, 공개 사이트는 PostgreSQL을 읽지 않는다(2026-11-15). 현재 공개 주소는 <https://sss.linalab.io/> (`/wiki/`, `/gdd/`; 2026-12-05 확인, VitePress)이며, 옛 `/wiki/api/`는 404다. 세계 규칙의 집필 기준은 `docs/CANON-BIBLE.md`와 `WORLD_BUILDING_GUIDE.md`를 따른다.
 
 ## Architecture & Data Flow
 
 ```mermaid
 flowchart LR
-  DB[("PostgreSQL wiki<br/>운영 저작 정본")]
-  EDIT["document-cli.mjs<br/>list / read / edit"]
-  ARCH[("SQLite migration archive")]
-  VAL["lore-json-validate --strict<br/>레거시 SQLite 이관 진단"]
-  GEN["generate-release.mjs<br/>flock lock · journal"]
-  PUB["public/ · src/generated/"]
-  PRIV["src/generated-private/<br/>+ .omo/evidence"]
-  API7["server/wiki-api.mjs :8787"]
-  API8["server/wiki-document-api.mjs :8788<br/>(PostgreSQL 필수)"]
-  SPA["React SPA /wiki<br/>src/main.tsx → src/App.tsx"]
-  DIST["vite build → dist/"]
-  ALLOW["check:artifacts<br/>(artifact-allowlist.json)"]
-  OWNER["외부 owner 배포<br/>call-owner · live-contract"]
+  SQL["data/sql/*.sql<br/>공개 정본"]
+  BUILD["site/build.mjs<br/>메모리 SQLite → VitePress"]
+  OUT["dist-pages/"]
+  PAGES["GitHub Pages"]
+  CI["site/check-site.mjs"]
 
-  DB --> EDIT --> DB
-  ARCH --> VAL
-  DB --> GEN
-  GEN --> PUB
-  GEN --> PRIV
-  PUB --> API7 --> SPA
-  DB --> API8 --> SPA
-  PUB --> DIST --> ALLOW --> OWNER
+  SQL --> BUILD --> OUT --> PAGES
+  BUILD --> CI
 ```
 
-- **정본 → 생성물 단방향.** 물리적 lore JSON은 제거됐다. `.json` 이름은 DB 논리 ID/provenance일 뿐 실물 파일이 아닐 수 있다(예: `lore/World-Narrative-Atlas.json` = 논리 루트 문서 `WNA-001`, `lore/editorial/Character-System-Contract.json` = DB 내 typed 보존).
-- **이관과 증거 구분.** 이관 완료된 추적 `data/canonical/wiki-cast.sqlite`는 제거됐다. 외부 SQLite는 경로를 명시한 이관·대사에만 사용하며 운영 런타임 입력이나 편집 정본이 아니다. 다른 archive와 이전 배포 롤백은 보존한다. PG 내부 `wiki.source_file` 원천 바이트·해시, `source_record` provenance, 봉인 revision도 불변으로 보존하며 삭제·재작성하지 않는다. 잔존 이관·회귀 코드를 운영 저작 도구로 혼동하지 않는다.
-- **전환 게이트.** `--verify-pg`는 공개 `WIKI_DOCUMENT_PG[_FILE]`와 별도 비공개 `WIKI_GENERATION_PRIVATE_PG[_FILE]` 연결을 사용해 stage만 검증하고 승격하지 않는다. 일반 PG 생성·빌드는 메타데이터, PostgreSQL 스냅샷과 비공개 입력 스냅샷·출처 검증을 유지한다. 격리 환경의 통과와 정확한 SHA/run의 운영 승격은 별도 증거다. 잔존 SQLite 생성 경로는 `WIKI_MIGRATION_SQLITE=1`과 외부 `WIKI_DOCUMENT_DB`를 명시한 이관 진단 전용이며 런타임 폴백이 아니다.
-- **화면 데이터 흐름:** `src/main.tsx`(BrowserRouter basename `/wiki`) → `src/App.tsx` 라우팅. 문서 본문은 `src/documentApi.ts` → `GET /wiki/api/documents/world/<slug>?locale=ko` → blocks → `DocumentContent` 렌더. 공개 본문은 한국어 전용이며 영어 카탈로그·영어 생성 문서는 폐기됐다.
-- **API:** dev에서 Vite proxy가 `/wiki/api/documents` → `127.0.0.1:8788`(문서 API), 나머지 `/wiki/api` → `127.0.0.1:8787`(데이터 API)로 보낸다. 문서 API와 generate worker(`scripts/generate-catalog.mjs`)는 동일한 `publicHouseContent`/`publicOfficeContent`/`renderLoreMarkdown` 렌더 체인을 공유한다.
-- **지도:** `src/components/mapBridge.ts`가 Unity/지도 플레이어와 `MapTransport {send, subscribe}` 메시지 브리지(schema `janseon-wiki-map.v1`, EPSG:5179, manifest·source SHA-256 검증). React 측은 `useMapBridge.ts`.
-- **상태 관리:** 전역 상태 라이브러리 없음. "controller factory + hook" 패턴 — `createDocumentController`(documentApi) → 페이지 ref 보관 + `useEffect` load/dispose, `createFeedbackViewController` → `hooks/useFeedbackDocument`. fetcher 주입(`fetcher: typeof fetch = fetch`), AbortController + request-id로 stale 응답 폐기.
+- **공개 정본.** 위키 문서·세력·인물·지도·GDD 공개분은 `data/sql`을 pull request로 고친다. `scripts/pages/export-sql.mjs`는 일회성 이관 기록이며, 소유자가 PostgreSQL에서 재동기화를 결정하기 전에는 실행하지 않는다(옛 DB 상태가 SQL 쪽 수정을 덮어쓴다).
+- **2026-11-10 이전 경로.** PostgreSQL typed CLI, `generate-release.mjs` → `public/`·`src/generated/`, React SPA(`src/`), `server/wiki-*.mjs` API는 공개 사이트 정본이 아니다. 비공개 호스트의 PostgreSQL을 은퇴했는지는 이 저장소만으로 단정하지 않는다. 아래 명령과 파일 표의 해당 항목은 그 잔존 경로다.
+- **이관과 증거 구분.** 이관 완료된 추적 `data/canonical/wiki-cast.sqlite`는 제거됐다. 외부 SQLite는 경로를 명시한 이관·대사에만 사용하며 운영 런타임 입력이나 편집 정본이 아니다. 다른 archive와 이전 배포 롤백은 보존한다. 잔존 PostgreSQL이 있다면 `wiki.source_file` 원천 바이트·해시, `source_record` provenance, 봉인 revision은 불변으로 보존하며 삭제·재작성하지 않는다. 잔존 이관·회귀 코드를 운영 저작 도구로 혼동하지 않는다.
 
 ## Key Directories
 
 |경로|용도|경계|
 |---|---|---|
-|`data/`|지리 원본 번들과 이전 SQLite 이관 입력|SQLite는 운영 저작 정본 아님; PG 역사 증거와 구별|
+|`data/sql/`|공개 위키·GDD·인물·지도 정본(2026-11-10)|공개 사이트 빌드 입력. PR로만 수정|
+|`site/`|VitePress 공개 사이트 빌드·검사|`site/build.mjs` → `dist-pages/`, `site/check-site.mjs`. `public/`을 건드리지 않음|
+|`data/`|지리 원본 번들과 이전 SQLite 이관 입력|이관용 SQLite는 공개 정본이 아님. 공개 정본은 `data/sql/`|
 |`lore/`|도메인 지침(하위 AGENTS.md 다수)·논리 ID 네임스페이스|저작 절차는 `lore/AUTHORING-JSON.md` 준수|
-|`src/`|React SPA. `pages/`, `components/`, `hooks/`|`src/generated*`은 생성물(gitignore)이라 직접 편집 금지|
-|`public/`|공개 생성 JSON·이미지(gitignore)|항상 `npm run generate`로 재생성|
-|`scripts/`|생성·검증·조회 파이프라인|정식 경계는 `generate-release.mjs`|
-|`server/`|읽기 전용 공개 API 2종|문서 API는 `WIKI_DOCUMENT_PG` 또는 `WIKI_DOCUMENT_PG_FILE` 필수|
-|`deploy/`|외부 owner 호출·배포 계약(Woodpecker, Dockerfile, nginx, ps1)|저장소는 호스트 자격증명 미보유|
+|`src/`|잔존 React SPA. `pages/`, `components/`, `hooks/`|2026-11-10 이후 공개 사이트가 아님. `src/generated*`은 생성물(gitignore)이라 직접 편집 금지|
+|`public/`|잔존 공개 생성 JSON·이미지(gitignore)|2026-11-10 이후 공개 사이트 산출물이 아님. 명시적 지시 없이 재빌드하지 않음|
+|`scripts/`|이관·잔존 PG 생성·검증 도구와 Pages 일회성 이관 기록|공개 사이트 정식 경계는 `site/build.mjs`. `generate-release.mjs`는 잔존 경로|
+|`server/`|잔존 읽기 전용 API 2종|공개 사이트는 이 API를 쓰지 않는다(`/wiki/api/` 404, 2026-12-05)|
+|`deploy/`|은퇴한 WSL owner 배포 계약 기록|Pages 배포는 `.github/workflows/pages.yml`. 저장소는 호스트 자격증명 미보유|
 |`snapshots/build-inputs/`|고정 외부 입력(atlas-data.js 등)|generate 소비 대상, 재수집 아님|
 |`.omo/`|비공개 작업·증거·editorial/Soul DB|git·공개 산출물에서 제외|
 |`docs/`, `assets/`, `vendor/`|운영 계약·문장 모티프 원본·tgz 의존성 + InkOS 서브모듈|`vendor/seoul-dengoku-inkos`는 격리 사용|
@@ -69,9 +53,19 @@ flowchart LR
 
 ## Development Commands
 
+공개 사이트(현재):
+
 ```bash
-npm ci --ignore-scripts                                  # 표준 설치(postinstall 미실행)
-npm run dev                                              # Vite dev — http://localhost:5174/wiki
+cd site && npm ci --no-audit --no-fund                 # site/ 전용 의존성
+SITE_BASE=/ node site/build.mjs                           # data/sql → dist-pages (또는 SITE_OUT)
+SITE_BASE=/ node site/check-site.mjs                      # 링크·언어·산출 검사
+```
+
+아래는 2026-11-10 이전 경로이며 공개 사이트 빌드가 아니다.
+
+```bash
+npm ci --ignore-scripts                                  # 루트 설치(postinstall 미실행)
+npm run dev                                              # 잔존 React Vite dev — http://localhost:5174/wiki
 npm run generate                                         # release 진입점; PG 메타데이터·스냅샷 검증 필요
 npm run build                                            # release --build; 동일 PG 검증 경계 적용
 node scripts/generate-release.mjs --verify-pg             # PG 공개·비공개 연결 필요; stage 검증만
@@ -90,11 +84,11 @@ node server/wiki-document-api.mjs                        # WIKI_DOCUMENT_PG 또�
 
 테스트 npm 스크립트(`npm test`, `test:parent`, `test:cast-sqlite` 등)는 PR #625에서 제거됐다. 검사·시험은 위처럼 직접 node 실행한다.
 
-문서 편집은 `document-cli.mjs edit` — stdin typed 명령 배열 + `--expected-revision --actor --reason` 필요. 편집은 draft 생성일 뿐 승인을 의미하지 않는다.
+공개 문서·데이터 편집은 `data/sql`을 고친다. 잔존 `document-cli.mjs edit`는 PostgreSQL typed CLI이며 공개 정본 편집 수단이 아니다(stdin typed 명령 배열 + `--expected-revision --actor --reason`). 그 편집은 draft 생성일 뿐 승인을 의미하지 않는다.
 
 ## Code Conventions & Common Patterns
 
-- **PostgreSQL 운영 저작.** 지원되는 typed CLI로 문서 변경; `public/`·`src/generated*`·`renders/` 직접 수정 금지. 단, `docs/repo-pg-orm.md`의 범위 표(12종 비revision 상수·상태 표)는 repo 편집이 **데이터 migration(drizzle)** 로 반영되는 공식 경로다(INSERT·non-PK UPDATE 한정, `current_region_disposition`·`current_right_retirement`은 INSERT-only). SQLite writer와 검사는 이관·대사용이며 PG 정본 편집 수단이 아니다.
+- **공개 정본은 `data/sql`.** 공개 위키·GDD·인물·지도 데이터는 SQL 파일을 pull request로 고친다. `public/`·`src/generated*`·`dist-pages/`·`renders/`를 직접 수정하지 않고, 명시적 지시 없이 사이트(`public/`)를 다시 빌드하지 않는다. 잔존 PostgreSQL typed CLI와 `docs/repo-pg-orm.md`의 drizzle 범위 표는 2026-11-10 이전 계약이며 공개 정본 편집 수단이 아니다.
 - **승인 경계.** 편집은 draft이며 기존 승인을 승계하지 않는다. 원천 승인·게시 편입·생성·배포는 별도 판단으로 보존하고, 실행된 검증 이상의 승인이나 배포를 주장하지 않는다.
 - **ESM + TypeScript strict.** `"type": "module"`, tsconfig 단일 파일(noEmit, bundler resolution, `@/*` → `src`). 네이밍: 컴포넌트 PascalCase(`ArticlePage.tsx`), 유틸 camelCase, 도메인 유틸은 `wiki*` 접두사(`wikiRouting.ts`, `wikiDocument.ts`).
 - **비동기·에러 패턴.** async/await + AbortController + request counter 가드, fire-and-forget은 `void controller.load(...)`. 로딩/오류/미발견 상태를 합치지 않고 명시적 union(`'ready'|'loading'|'not-found'|'error'`)으로 모델링. API 클라이언트는 typed error envelope 파싱(예: `FeedbackApiError`).
@@ -113,9 +107,13 @@ node server/wiki-document-api.mjs                        # WIKI_DOCUMENT_PG 또�
 
 |파일|역할|
 |---|---|
-|`WORLD_BUILDING_GUIDE.md`|집필·승인 기준 정본(역량 척도, 서울 유일 세계, 지리 계층, 증거 위계)|
-|`lore/AUTHORING-JSON.md`|문서 저작·편집 절차(envelope v1, status draft/approved/excluded)|
-|`src/main.tsx` / `src/App.tsx`|진입점·전체 라우팅(basename `/wiki`, legacy redirect 포함)|
+|`docs/WORK-POLICY.md`|프로젝트 전체 작업 정책(모든 에이전트)|
+|`data/sql/*.sql`|공개 사이트 정본(위키 문서·세력·인물·지도·GDD)|
+|`site/build.mjs`, `site/check-site.mjs`|Pages 빌드와 산출 검사|
+|`docs/GITHUB-PAGES-MIGRATION.md`|2026-11-10 공개 정본 전환 기록(`data/sql`, PG 없는 빌드)|
+|`WORLD_BUILDING_GUIDE.md`|집필·승인 기준(역량 척도, 서울 유일 세계, 지리 계층, 증거 위계). 세계 규칙에서는 `docs/CANON-BIBLE.md`가 우선|
+|`lore/AUTHORING-JSON.md`|잔존 typed 문서 절차(envelope v1, status draft/approved/excluded)|
+|`src/main.tsx` / `src/App.tsx`|잔존 React 진입점·라우팅(basename `/wiki`). 공개 사이트가 아님|
 |`src/documentApi.ts`|문서 fetch controller(요청 검증·경합 가드)|
 |`src/pages/ArticlePage.tsx`, `src/pages/PersonDetailPage.tsx`|기사 본문·공개 인물 상세 대표 화면|
 |`src/components/mapBridge.ts`|Unity 지도 브리지 계약|
@@ -126,7 +124,7 @@ node server/wiki-document-api.mjs                        # WIKI_DOCUMENT_PG 또�
 |`scripts/cast-sqlite/verify.mjs`, `scripts/postgres-migration/reconcile.mjs`|SQLite 이관 입력 검사·PG 대사; 운영 승인·배포 증명이 아님|
 |`scripts/document-store/`|비공개 문서·receipt·pinned reader|
 |`scripts/inkos-adapter/README.md`|InkOS 후보 전용·읽기 전용 경계|
-|`server/wiki-api.mjs`, `server/wiki-document-api.mjs`|공개 API|
+|`server/wiki-api.mjs`, `server/wiki-document-api.mjs`|잔존 API. 공개 사이트는 사용하지 않음|
 |`db/migrations/` + `scripts/db-migrate.mjs`|drizzle 마이그레이션과 적용기 — **구조(DDL)와 범위 표의 데이터(DML) 모두**(계약: `docs/repo-pg-orm.md`, 소유자 G1 승인 2026-11-07). main에 merge된 마이그레이션만 호스트 wiki-migrate 서비스가 적용한다(직접 수동 SQL 금지). 익명 공개 읽기는 `/wiki/api/tables`이며 허용 범위는 `server/wiki-table-allowlist.mjs`(공개 컨텐츠만, 어드민/시크릿 제외)|
 |`db/seeds/` + `scripts/seed-{export,apply}.mjs` + `scripts/seed-scope.mjs`|공개 위키 **컨텐츠**의 repo 가시 스냅샷(`seed:export` PG→repo 읽기 전용 반출, `seed:apply` 신규 환경 부트스트랩 적재). 이중 검사: 공개 허용목록(`server/wiki-table-allowlist.mjs`) AND 컨텐츠 범위(소유자 결정 2026-11-03 — 운영/시스템/메타/카탈로그 제외). `wiki_private` 반출 금지. 데이터 델타는 이 디렉터리의 git diff가 가시적 이력이다. `docs/repo-pg-orm.md` 범위 표는 repo 편집 원본으로 승격됐고(생성된 데이터 migration로 반영), 그 외 표는 여전히 읽기 전용 투영이다|
 |`renders/` (도입 예정, P2)|DB에서 렌더링된 **공개 출력 전체**의 추적 스냅샷(소유자 G2 승인 2026-11-07). 호스트 checked 생성 → snapshot PR로만 갱신, 직접 편집 금지. admission 판정은 공개 소비자와 동일 oracle|
