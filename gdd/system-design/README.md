@@ -6,4 +6,4 @@
 
 노드 상태는 [`gdd-lore-node-states.lifecycle.html`](gdd-lore-node-states.lifecycle.html)과 [정본 상태표](../canon/locales/ko-KR/system-design/gdd-lore-node-states.json), 캠페인 POV·권한 전이는 [`campaign-pov-authority/`](campaign-pov-authority/)에서 봅니다. [`tw-ck3-structure.architecture.html`](tw-ck3-structure.architecture.html)과 [`tw-ck3-turn.workflow.html`](tw-ck3-turn.workflow.html)은 이전 구조·전략 턴 청사진으로 보존하며 시간 기반 이동을 대체하지 않습니다. 이 폴더의 도식은 실제 게임 렌더가 아닙니다.
 
-서울 전체 지도와 개막 영토는 [서울:전국 공식 위키](https://seoul-dengoku.linalab.io/wiki/world/World-and-Subway-Layers)에서 확인합니다.
+서울 전체 지도와 개막 영토는 [서울 메트로 다이노시티 공식 위키](https://sss.linalab.io/wiki/)에서 확인합니다.

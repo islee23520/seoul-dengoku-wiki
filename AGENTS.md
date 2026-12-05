@@ -117,16 +117,16 @@ node server/wiki-document-api.mjs                        # WIKI_DOCUMENT_PG 또�
 |`src/documentApi.ts`|문서 fetch controller(요청 검증·경합 가드)|
 |`src/pages/ArticlePage.tsx`, `src/pages/PersonDetailPage.tsx`|기사 본문·공개 인물 상세 대표 화면|
 |`src/components/mapBridge.ts`|Unity 지도 브리지 계약|
-|`scripts/generate-release.mjs`|정식 generate/build 경계(flock lock, journal, 원자적 쓰기)|
+|`scripts/generate-release.mjs`|은퇴한 generate/build 경계(flock lock, journal, 원자적 쓰기). 현재 사이트 빌드가 아님|
 |`scripts/generate-catalog.mjs`|generate worker. 직접 실행으로 live 출력 갱신·stage 우회 금지|
-|`scripts/cast-sqlite/document-cli.mjs`|PostgreSQL 문서 list/read/edit; `--db` 및 SQLite 폴백 불가|
+|`scripts/cast-sqlite/document-cli.mjs`|은퇴한 PostgreSQL 문서 list/read/edit; `--db` 및 SQLite 폴백 불가|
 |`scripts/cast-sqlite/db-pg.mjs`|PostgreSQL 비동기 reader; `db.mjs`는 SQLite 이관 도구|
 |`scripts/cast-sqlite/verify.mjs`, `scripts/postgres-migration/reconcile.mjs`|SQLite 이관 입력 검사·PG 대사; 운영 승인·배포 증명이 아님|
 |`scripts/document-store/`|비공개 문서·receipt·pinned reader|
 |`scripts/inkos-adapter/README.md`|InkOS 후보 전용·읽기 전용 경계|
 |`server/wiki-api.mjs`, `server/wiki-document-api.mjs`|잔존 API. 공개 사이트는 사용하지 않음|
-|`db/migrations/` + `scripts/db-migrate.mjs`|drizzle 마이그레이션과 적용기 — **구조(DDL)와 범위 표의 데이터(DML) 모두**(계약: `docs/repo-pg-orm.md`, 소유자 G1 승인 2026-11-07). main에 merge된 마이그레이션만 호스트 wiki-migrate 서비스가 적용한다(직접 수동 SQL 금지). 익명 공개 읽기는 `/wiki/api/tables`이며 허용 범위는 `server/wiki-table-allowlist.mjs`(공개 컨텐츠만, 어드민/시크릿 제외)|
-|`db/seeds/` + `scripts/seed-{export,apply}.mjs` + `scripts/seed-scope.mjs`|공개 위키 **컨텐츠**의 repo 가시 스냅샷(`seed:export` PG→repo 읽기 전용 반출, `seed:apply` 신규 환경 부트스트랩 적재). 이중 검사: 공개 허용목록(`server/wiki-table-allowlist.mjs`) AND 컨텐츠 범위(소유자 결정 2026-11-03 — 운영/시스템/메타/카탈로그 제외). `wiki_private` 반출 금지. 데이터 델타는 이 디렉터리의 git diff가 가시적 이력이다. `docs/repo-pg-orm.md` 범위 표는 repo 편집 원본으로 승격됐고(생성된 데이터 migration로 반영), 그 외 표는 여전히 읽기 전용 투영이다|
+|`db/migrations/` + `scripts/db-migrate.mjs`|은퇴한 drizzle 마이그레이션과 적용기(계약: `docs/repo-pg-orm.md`, 소유자 G1 승인 2026-11-07). 당시에는 main에 merge된 마이그레이션만 호스트 wiki-migrate 서비스가 적용했다. 은퇴한 `/wiki/api/tables` 허용 범위는 `server/wiki-table-allowlist.mjs`|
+|`db/seeds/` + `scripts/seed-{export,apply}.mjs` + `scripts/seed-scope.mjs`|은퇴한 경로의 공개 위키 **컨텐츠** repo 가시 스냅샷(`seed:export` PG→repo 읽기 전용 반출, `seed:apply` 신규 환경 부트스트랩 적재). 이중 검사: 공개 허용목록(`server/wiki-table-allowlist.mjs`) AND 컨텐츠 범위(소유자 결정 2026-11-03 — 운영/시스템/메타/카탈로그 제외). `wiki_private` 반출 금지. 데이터 델타는 이 디렉터리의 git diff가 가시적 이력이다. `docs/repo-pg-orm.md` 범위 표는 repo 편집 원본으로 승격됐고(생성된 데이터 migration로 반영), 그 외 표는 여전히 읽기 전용 투영이다|
 |`renders/` (도입 예정, P2)|DB에서 렌더링된 **공개 출력 전체**의 추적 스냅샷(소유자 G2 승인 2026-11-07). 호스트 checked 생성 → snapshot PR로만 갱신, 직접 편집 금지. admission 판정은 공개 소비자와 동일 oracle|
 |`deploy/call-owner.mjs`, `deploy/check-live-contract.mjs`, `deploy/README.md`|외부 owner 배포 계약(신규 승인 경로 전환은 `docs/repo-pg-orm.md` — 구현 P5 대기)|
 |`docs/repo-pg-orm.md`|repo↔PG 계약: 범위 표 데이터 migration, 공개 렌더 투영, 계보·신선도 게이트(소유자 G1/G2 승인 2026-11-07)|

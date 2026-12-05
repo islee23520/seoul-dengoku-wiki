@@ -4,7 +4,7 @@
 인물의 영구 ID, 명명 출처, 생일·가계와 가치관 수치를 보관하는 구조화 데이터 도메인이다.
 
 ## WHERE TO LOOK
-아래 `.json` 이름은 PostgreSQL 정본의 논리 ID 또는 과거 provenance이며 물리 입력 파일이 아니다. 공개·비공개 정본 구분과 편집 절차는 루트 `lore/AUTHORING-JSON.md`와 `WORLD_BUILDING_GUIDE.md`를 따른다.
+아래 `.json` 이름은 은퇴한 PostgreSQL 경로의 논리 ID 또는 과거 provenance이며 물리 입력 파일이 아니다. 현재 저작 정본은 `data/sql`이다(2026-12-05, 리나). 편집 절차는 루트 `lore/AUTHORING-JSON.md`와 `WORLD_BUILDING_GUIDE.md`를 따른다.
 | 작업 | 위치 |
 |---|---|
 | 영구 ID 현재 조회 | PG의 `person-id-registry.json` 논리 문서와 disposition |

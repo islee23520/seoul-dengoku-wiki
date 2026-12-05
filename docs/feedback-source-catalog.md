@@ -1,6 +1,8 @@
 # Private feedback source catalog
 
-The authenticated PostgreSQL release stage (`npm run generate`, also invoked by `npm run build`) writes two ignored service inputs. It requires the public and generation-private connections described in [README](../README.md); do not invoke the catalog worker directly against live output:
+> **2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다. 현재 저작 정본은 `data/sql`이다. 아래 `npm run generate`/`build`와 PostgreSQL typed records 절차는 은퇴한 경로의 기록이며 현재 저작·배포 수단이 아니다.
+
+The retired authenticated PostgreSQL release stage (`npm run generate`, also invoked by `npm run build`) wrote two ignored service inputs. It required the public and generation-private connections described in the retired section of [README](../README.md); do not invoke the catalog worker directly against live output:
 
 - `src/generated-private/feedback-selectable-views.ko.json`
 - `src/generated-private/feedback-selectable-views.en.json`
@@ -20,7 +22,7 @@ stable leaf IDs. Person records use the canonical primary source envelope and th
 exact person heading segment; person revision is never computed from a browser or
 generated projection.
 
-Current envelopes are assembled from PostgreSQL typed records, not restored
+On the retired path, envelopes were assembled from PostgreSQL typed records, not restored
 `lore/*.json` authoring files. Logical source paths and JSON pointers identify
 document/provenance namespaces. Historical `source_file` bytes and sealed
 revisions remain immutable; a generated selectable revision is not approval,

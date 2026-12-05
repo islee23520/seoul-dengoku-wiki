@@ -1,4 +1,6 @@
 > **RETIRED 2026-11-10:** the WSL serving stack and `.woodpecker/deploy.yaml` were retired when the site moved to GitHub Pages (`docs/GITHUB-PAGES-MIGRATION.md`). This document is kept as history; do not follow it to deploy.
+>
+> **2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작과 옛 문서/테이블 API도 완전히 은퇴했다. 현재 공개 사이트는 `data/sql` → `site/build.mjs`(VitePress) → GitHub Pages(`https://sss.linalab.io/`)다. 아래 PostgreSQL·`wiki-postgres`·문서 API·호스트 마이그레이션 절차는 은퇴한 경로의 기록이며 현재 운영이 아니다.
 
 # Wiki deployment caller
 
@@ -8,7 +10,7 @@
 
 ## 운영 전환 관측 (2026-10-30)
 
-PostgreSQL `wiki`가 현재 운영 저작 정본이다. owner `e941e9f`의 승격 run
+이 절이 기록한 당시에는 PostgreSQL `wiki`가 운영 저작 정본이었다. 그 경로는 2026-12-05 완전히 은퇴했다. owner `e941e9f`의 승격 run
 `20261030T150126Z-11560`은 wiki 커밋 `24f3c676f7df0b9903e02f4278ac65bf8fac688f`에 대해
 HTTP 200, outcome `deployed`를 반환했다. 배포 보고의 5개 단계는 모두 PASS이며
 canonical TSV 대사도 통과했다. 이 기록은 아래의 앞선 로컬·격리 환경 대사와 별개다.
@@ -123,7 +125,7 @@ base는 `/wiki/seoul-showcase/`로 고정한다. root artifact allowlist가 하�
 파일을 제한하며 live contract는 쇼케이스 자체 JS entry와 JS/CSS의 HTTP 200 및
 MIME type을 검사한다. 위키 SPA fallback의 HTTP 200만으로 통과하지 않는다.
 
-## 공개 테이블 읽기 /wiki/api/tables (익명)
+## 공개 테이블 읽기 /wiki/api/tables (익명, 은퇴한 경로)
 
 `server/wiki-table-api.mjs`가 공개 위키 컨텐츠 테이블만 인증 없이 공개한다(2026-11-03 owner 지시: 시크릿·어드민 정보는 비공개, 공개된 내용/위키 컨텐츠 중심만 노출 — 같은 날 앞선 "wiki 스키마 전체 공개" 결정은 이 지시로 대체됨). 허용 범위는 `server/wiki-table-allowlist.mjs`의 명시 목록+접두사(typed 문서 코퍼스 `document_revision_text_*`·`text_*`·`region_content_*` 및 카탈로그·인물·용어·지리·public 투영 단일 테이블)이고, 어드민 행정 원본·정체성 대장·권한/승인 원장·시트 보존·인구/선거 원본·저작 입력·운영 메타는 제외된다. 비허용 테이블은 존재 여부도 노출하지 않고 404로 응답한다. 목록·페이지 행(JSON/CSV)·전체 테이블 CSV 다운로드는 모두 `wiki_reader` 권한으로 PostgreSQL을 직접 읽는다. `wiki_private`은 reader에 권한이 없어 구조적으로 노출되지 않는다. 8787 데이터 API가 `/wiki/api/tables`를 같은 컨테이너의 8788 문서 API로 넘기므로 nginx 관리 블록은 불변이다.
 

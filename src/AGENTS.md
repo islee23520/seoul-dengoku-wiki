@@ -1,7 +1,7 @@
 # 프런트엔드 작업 지침
 
 ## OVERVIEW
-React 위키의 진입점·라우팅·공개 데이터 연결 영역이다. 운영 저작 정본은 PostgreSQL `wiki`이며 브라우저는 공개 API와 허용된 생성 투영만 읽는다.
+이 디렉터리는 은퇴한 React 위키 SPA의 진입점·라우팅·공개 데이터 연결 영역이다(2026-12-05, 리나: PostgreSQL 저작과 `/wiki/api/`는 완전히 은퇴). 현재 공개 사이트는 `data/sql` → `site/build.mjs`(VitePress) → GitHub Pages다. 아래 지침은 잔존 React 코드를 다룰 때의 역사 안내이며 현재 저작·배포 수단이 아니다.
 
 ## STRUCTURE
 ```text

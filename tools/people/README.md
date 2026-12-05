@@ -1,6 +1,8 @@
 # Published people database
 
-This SQLite snapshot captures every registered person at https://seoul-dengoku.linalab.io/wiki/people. Public catalog and detail bytes remain source-bound with their URL, retrieval time, and SHA-256. Permanent `person_id` and `character_id` are distinct unique keys; never infer character IDs from route numbers or match people by name alone.
+> **2026-12-05 주:** 공개 위키는 VitePress 사이트 <https://sss.linalab.io/wiki/> 다. 아래 `https://seoul-dengoku.linalab.io/wiki/people` 수집 경로는 은퇴한 React 공개면의 기록이다.
+
+This SQLite snapshot captured every registered person at the retired public catalog https://seoul-dengoku.linalab.io/wiki/people. Public catalog and detail bytes remain source-bound with their URL, retrieval time, and SHA-256. Permanent `person_id` and `character_id` are distinct unique keys; never infer character IDs from route numbers or match people by name alone.
 
 ```bash
 node TOOL/tools/people/people-store.mjs collect

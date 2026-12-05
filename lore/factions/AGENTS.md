@@ -4,7 +4,7 @@
 안정 정치 ID, 지도자·가문·회랑 서사를 관리하며 지리 작위와 구분한다.
 
 ## WHERE TO LOOK
-아래 `.json` 이름은 PostgreSQL 정본의 논리 ID 또는 과거 provenance이며 물리 입력 파일이 아니다. 공개·비공개 정본 구분과 편집 절차는 루트 `lore/AUTHORING-JSON.md`와 `WORLD_BUILDING_GUIDE.md`를 따른다.
+아래 `.json` 이름은 은퇴한 PostgreSQL 경로의 논리 ID 또는 과거 provenance이며 물리 입력 파일이 아니다. 현재 저작 정본은 `data/sql`이다(2026-12-05, 리나). 편집 절차는 루트 `lore/AUTHORING-JSON.md`와 `WORLD_BUILDING_GUIDE.md`를 따른다.
 | 작업 | 위치 |
 |---|---|
 | S01–S16 정치 명부 | `Sixteen-States.json` |

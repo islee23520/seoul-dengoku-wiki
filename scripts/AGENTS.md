@@ -2,9 +2,9 @@
 
 ## OVERVIEW
 
-**정본 바이블 우선(2026-11-10).** `docs/CANON-BIBLE.md`가 다루는 주제(세계 규칙, 세 세력, 연표, 금지 어휘, 인물 예외)에서는 그 문서가 이 파일의 옛 서술보다 우선한다. Pages는 영어(기본)와 한국어 두 언어로 게시하므로 "공개 문서·카탈로그는 한국어 전용이며 영어 동시 저작·영문 공개 경로를 복원하지 않는다."를 대체한다. 저작 정본은 `data/sql`이므로 "운영 저작 정본은 PostgreSQL `wiki`다."도 대체한다.
+**정본 바이블 우선(2026-11-10).** `docs/CANON-BIBLE.md`가 다루는 주제(세계 규칙, 세 세력, 연표, 금지 어휘, 인물 예외)에서는 그 문서가 이 파일의 옛 서술보다 우선한다. Pages는 영어(기본)와 한국어 두 언어로 게시한다.
 
-공개 생성·승인 검사·인물 투영·GIS 전처리와 데이터 검증을 모은 Node ESM 도구 영역이다. 운영 저작 정본은 PostgreSQL `wiki`다.
+**2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다. 현재 저작 정본은 `data/sql`이며 공개 사이트 검사는 `site/build.mjs`와 `site/check-site.mjs`다. 이 디렉터리의 `generate-release`·typed CLI·시드 도구는 은퇴한 경로의 잔존 코드이며 현재 저작·배포 수단이 아니다.
 
 ## WHERE TO LOOK
 | 작업 | 위치 | 확인할 경계 |
@@ -15,26 +15,26 @@
 | JSON 렌더·검사 | `lore-json-render.mjs`, `lore-json-validate.mjs`, `check-lore-links.mjs` | 원천 schema, anchor, 링크 |
 | 지도·역·지형 | `physical_rail.py`, `bake-regional-terrain.py`, `station-catalog-geography.mjs` | 원천 지리와 공개 투영 구별 |
 | 초상 | `generate-portrait-tokens.mjs`, `portrait-public-boundary.mjs` | 파생 token과 승인된 선택 구별 |
-| PG 저작·정규화 인물 DB와 SQLite 이관 archive | `cast-sqlite/` | 운영 정본은 PG; SQLite 명시적 대사 전용, 하위 지침과 README 우선 |
+| 은퇴한 PG 저작·정규화 인물 DB와 SQLite 이관 archive | `cast-sqlite/` | 은퇴한 경로(2026-12-05). SQLite는 명시적 대사 전용, 하위 지침과 README 우선 |
 | 비공개 문서·증거 DB | `document-store/` | 내부 capability와 고정 identity |
 | 보조 입력 | `fixtures/`, `data/`, `historical-inputs/` | 검사 fixture·행정 자료·보존 입력 구별 |
 
 ## CONVENTIONS
 - `.mjs`와 명시적 상대 import를 쓴다. 기존 파일별 세미콜론·들여쓰기 스타일을 따른다.
-- release는 `npm run generate`, 빌드는 `npm run build`로 시작한다.
+- 은퇴한 경로의 release는 `npm run generate`, 빌드는 `npm run build`로 시작했다. 현재 공개 사이트는 `site/build.mjs`다.
 - 생성 worker는 `generatorStage()`가 제공하는 stage에 기록한다. `WIKI_GENERATION_STAGE`와 token은 release가 공급한다.
 - release lock은 협조하는 generate/build 명령만 보호한다. 실행 중 dev server와 직접 실행한 tsc/vite reader는 중지한다.
 - `public/`, `src/generated/`, `src/generated-private/`의 변경은 stage·journal 계약을 함께 확인한다.
 - 원천 해시·승인 receipt·현재성·공개 편입은 별도 판단이다. materialize 성공을 승인으로 취급하지 않는다.
 - `historical-inputs/`의 보존 자료를 현재 서울 자료의 자동 대체재로 쓰지 않는다.
-- 공개 문서·카탈로그는 한국어 전용이며 영어 동시 저작·영문 공개 경로를 복원하지 않는다. 서울 유일 세계·무협 제거 기준은 루트 `WORLD_BUILDING_GUIDE.md`를 따른다. 과거 원천 보존과 현재 공개 편입을 구분한다.
+- 공개 사이트는 영어와 한국어로 게시된다. 서울 유일 세계·무협 제거 기준은 루트 `WORLD_BUILDING_GUIDE.md`를 따른다. 과거 원천 보존과 현재 공개 편입을 구분한다.
 - 소유자 결정으로 일반 테스트 스위트와 package-level `npm test`는 제거됐다. 새 테스트 스크립트를 작성하지 않고 기존 데이터 검증 도구와 실제 실행 결과를 사용한다. 별도로 남아 있는 InkOS·어댑터 격리 진입점은 해당 안내를 따르며 일반 빌드·CI로 확대하지 않는다.
 - Python GIS 도구는 각 파일의 실행·의존성 선언을 확인한다. release lock broker는 `python3`와 `fcntl.flock`을 사용한다.
 
 ## COMMANDS
 저장소 루트에서 변경 영역에 해당하는 명령을 선택한다.
 로어 schema 검사는 Python `jsonschema`가 필요하다. 생성물·dist·비공개 승인 원천을 읽는 검사는 해당 입력이 준비된 checkout에서 실행하며, 누락 오류를 검사 통과로 보고하지 않는다.
-운영 저작·생성은 PostgreSQL을 사용한다. 아래 `cast:verify --db`는 checkout 밖에서 별도로 제공한 SQLite 이관·비교 사본의 명시적 검사이며 운영 검증이나 런타임 입력이 아니다. 추적 `data/canonical/wiki-cast.sqlite`는 제거됐으며 복원하지 않는다.
+아래 명령은 은퇴한 PostgreSQL 저작·생성 경로다(2026-12-05). 현재 공개 사이트 검사는 `site/build.mjs`와 `site/check-site.mjs`다. `cast:verify --db`는 checkout 밖에서 별도로 제공한 SQLite 이관·비교 사본의 명시적 검사이며 현재 정본 검증이나 런타임 입력이 아니다. 추적 `data/canonical/wiki-cast.sqlite`는 제거됐으며 복원하지 않는다.
 ```bash
 npm run generate
 npm run build

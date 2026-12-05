@@ -1,7 +1,10 @@
-# 서울:전국 GDD
+# 서울 메트로 다이노시티(SMD) GDD
 
-The GDD repository builds independently and publishes at
-`https://seoul-dengoku.linalab.io/gdd/`.
+The public GDD is now part of the VitePress GitHub Pages site at
+`https://sss.linalab.io/gdd/` (authoring source: `data/sql`, 2026-12-05).
+The standalone viewer commands below are a retained build record; do not treat
+the retired host URL `https://seoul-dengoku.linalab.io/gdd/` or a host `site/gdd/`
+deploy as the current publication path.
 
 ```sh
 npm ci --prefix viewer
