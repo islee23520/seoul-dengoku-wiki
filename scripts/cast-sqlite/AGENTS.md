@@ -1,7 +1,7 @@
-# PostgreSQL 저작·SQLite 이관 archive 작업 지침
+# PostgreSQL 저작·SQLite 이관 archive 작업 지침 (은퇴한 경로)
 
 ## OVERVIEW
-PostgreSQL 저작 정본의 typed document reader·편집과 SQLite 이관 참조본의 검증·외부 export를 다룬다. 삭제된 JSON에서 정본을 재구축하지 않는다.
+**2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다. 현재 저작 정본은 `data/sql`이다. 이 디렉터리의 typed document reader·편집과 SQLite 이관 검증은 은퇴한 경로의 잔존 코드이며 현재 저작 수단이 아니다. 삭제된 JSON에서 정본을 재구축하지 않는다.
 
 ## WHERE TO LOOK
 | 작업 | 위치 | 계약 |

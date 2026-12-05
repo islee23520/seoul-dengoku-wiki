@@ -1,8 +1,10 @@
-# PostgreSQL 저작과 SQLite 이관 도구 안내
+# PostgreSQL 저작과 SQLite 이관 도구 안내 (은퇴한 경로)
+
+> **2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다. 현재 저작 정본은 `data/sql`이며 공개 사이트는 `site/build.mjs`(VitePress) → GitHub Pages다. 아래 본문은 은퇴한 PostgreSQL typed CLI·문서 API·이관 도구의 기록이며 현재 저작·배포 절차가 아니다.
 
 ## 저작 권위 전환과 작업 상태
 
-PostgreSQL `wiki`가 현재 운영 저작 정본이다. `document-cli.mjs`와 공개 문서 API는 PG 전용이며 SQLite 폴백이 없다. 과거 운영 승격 SHA·run과 `deployed` 관측은 [운영 기록](../../deploy/README.md#운영-전환-관측-2026-10-30)을 참조하며 현재 배포 상태로 자동 재사용하지 않는다. 2026-10-31 소유자 지시로 이관 완료된 추적 `data/canonical/wiki-cast.sqlite`는 제거됐다. 외부 SQLite는 외부 경로를 명시적으로 제공한 이관·대사에만 사용하며 런타임 입력이나 운영 저작 정본이 아니다. 다른 archive·이전 배포 롤백과 PG 원천 바이트·해시·provenance·봉인 revision은 계속 보존한다. 이관·회귀 코드 삭제는 이번 변경 범위 밖이다. 앞선 격리 환경의 SQLite·PG reader 및 전체 worker 출력 1,433개 동등성, 일반 PG 빌드·계약·산출물·게이트 통과는 별도의 과거 이관 검증 기록이다. 일반 PG 생성·빌드의 메타데이터와 스냅샷·비공개 출처 검증은 계속 유지한다.
+이 문서가 기록한 당시에는 PostgreSQL `wiki`가 운영 저작 정본이었고, `document-cli.mjs`와 공개 문서 API는 PG 전용이며 SQLite 폴백이 없었다. 과거 운영 승격 SHA·run과 `deployed` 관측은 [운영 기록](../../deploy/README.md#운영-전환-관측-2026-10-30)을 참조하며 현재 배포 상태로 자동 재사용하지 않는다. 2026-10-31 소유자 지시로 이관 완료된 추적 `data/canonical/wiki-cast.sqlite`는 제거됐다. 외부 SQLite는 외부 경로를 명시적으로 제공한 이관·대사에만 사용하며 런타임 입력이나 저작 정본이 아니다. 다른 archive·이전 배포 롤백과 은퇴한 PG의 원천 바이트·해시·provenance·봉인 revision은 역사 증거로 보존한다. 이관·회귀 코드 삭제는 별도 정리 범위다. 앞선 격리 환경의 SQLite·PG reader 및 전체 worker 출력 1,433개 동등성, 일반 PG 빌드·계약·산출물·게이트 통과는 과거의 이관 검증 기록이다.
 
 - 물리적인 lore JSON 원천 파일은 모두 제거됐다. 문서·출처 기록에 남아 있는 `lore/.../*.json` 이름은 DB 안의 논리적 문서 식별자 또는 provenance이며, 디스크에서 다시 읽어야 할 입력 파일이 아니다.
 - 현재 envelope head는 예시를 포함해 99개다. 예시는 실제 게시 문서와 구별한다.
@@ -32,13 +34,13 @@ SQLite 이관·대사 작업에는 해당 캡처의 실제 SQLite 파일과 정�
 | `cast:verify` | 이관 SQLite의 storage·head·privacy 계약을 읽기 전용 검증 | PG 대사, 새 게시 승인, 의미 검토 |
 | 정식 생성 | 메타데이터와 스냅샷·비공개 출처 검증을 거치는 일반 PG release; `--verify-pg`는 stage 검증만 수행 | 출력 JSON을 저작 원천으로 승격하거나 배포를 증명하지 않음 |
 
-현재 document-cli의 지원 범위는 문서 편집이다. 인물 수치·권리·직책·가계·Soul 등 임의의 도메인을 같은 명령으로 수정할 수 있다고 약속하지 않는다. 필요한 변경을 기존 typed 명령으로 표현할 수 없다면 지원 범위를 확인하고 별도 구현·검토 대상으로 기록한다. 임의 SQL 쓰기로 지원되지 않는 편집 계약을 우회하지 않는다.
+은퇴한 document-cli의 지원 범위는 문서 편집이었다. 인물 수치·권리·직책·가계·Soul 등 임의의 도메인을 같은 명령으로 수정할 수 있다고 약속하지 않는다. 필요한 변경을 기존 typed 명령으로 표현할 수 없다면 지원 범위를 확인하고 별도 구현·검토 대상으로 기록한다. 임의 SQL 쓰기로 지원되지 않는 편집 계약을 우회하지 않는다.
 
-비공개 Soul 배정용 `scripts/document-store/soul-assignment-cli.mjs`는 별도 SQLite 저장소 도구이며 운영 PG 정본의 범용 편집 경로가 아니다. 이관·진단 입력을 명시적으로 제공한 경우에만 저장 방식과 권한을 확인한다. `init-edits --db <path> --actor <actor> --reason <reason>`는 mode `600`인 기존 DB에 개정 저장소를 명시적으로 추가한다. `read`와 `revision`은 해당 저장소의 head를 읽으며, `replace`는 `--person-id`, `--expected-revision`, `--actor`, `--reason`과 stdin의 완전한 typed assignment를 받는다. 편집은 `draft`이고 `approvalRef`를 허용하지 않는다. 원본 승인 revision `0`, 안정 ID와 과거 개정은 보존한다. 별도 검토 전까지 이 도구의 게시 인증은 명시적인 `view: 'approved'`로 원래 승인 스냅샷만 읽는다. 이 CLI가 있다는 이유로 PG Soul 편집·발급 경로가 구현됐다고 간주하지 않는다.
+비공개 Soul 배정용 `scripts/document-store/soul-assignment-cli.mjs`는 별도 SQLite 저장소 도구이며, 은퇴한 PG 경로의 범용 편집 수단도 아니다. 이관·진단 입력을 명시적으로 제공한 경우에만 저장 방식과 권한을 확인한다. `init-edits --db <path> --actor <actor> --reason <reason>`는 mode `600`인 기존 DB에 개정 저장소를 명시적으로 추가한다. `read`와 `revision`은 해당 저장소의 head를 읽으며, `replace`는 `--person-id`, `--expected-revision`, `--actor`, `--reason`과 stdin의 완전한 typed assignment를 받는다. 편집은 `draft`이고 `approvalRef`를 허용하지 않는다. 원본 승인 revision `0`, 안정 ID와 과거 개정은 보존한다. 별도 검토 전까지 이 도구의 게시 인증은 명시적인 `view: 'approved'`로 원래 승인 스냅샷만 읽는다. 이 CLI가 있다는 이유로 PG Soul 편집·발급 경로가 구현됐다고 간주하지 않는다.
 
 ## 문서 편집과 revision 이력
 
-운영 `document-cli.mjs`는 PostgreSQL 전용이다. `WIKI_AUTHORING_PG`(미설정 시 `WIKI_DOCUMENT_PG`) 또는 명시적 `--pg <connection-url>`로 연결을 선택하며 `wiki_author` 역할을 사용한다. 비밀번호를 프로세스 인자에 노출하지 않도록 환경변수를 권장한다. `--db`는 오류이며 PG 연결 실패 시 SQLite로 대체하지 않는다. 기존 `document-edit.mjs`의 SQLite export는 migration tooling 전용이고, 운영 쓰기는 `document-edit-pg.mjs`의 비동기 typed SQL 구현을 사용한다.
+은퇴한 경로의 `document-cli.mjs`는 PostgreSQL 전용이었다. `WIKI_AUTHORING_PG`(미설정 시 `WIKI_DOCUMENT_PG`) 또는 명시적 `--pg <connection-url>`로 연결을 선택하며 `wiki_author` 역할을 사용한다. 비밀번호를 프로세스 인자에 노출하지 않도록 환경변수를 권장한다. `--db`는 오류이며 PG 연결 실패 시 SQLite로 대체하지 않는다. 기존 `document-edit.mjs`의 SQLite export는 migration tooling 전용이고, 운영 쓰기는 `document-edit-pg.mjs`의 비동기 typed SQL 구현을 사용한다.
 
 전용 저작 계정은 `scripts/postgres-migration/wiki-author-login.sql`로 제공한다. 비공개 superuser 세션에서 `WIKI_AUTHOR_PASSWORD` 환경변수를 설정하고 `psql -X -v ON_ERROR_STOP=1 --dbname=seoul --file=scripts/postgres-migration/wiki-author-login.sql`을 실행한다. SQL을 기록하는 proxy·audit 수집 경로에서는 실행하지 않는다. 로그인 `wiki_author_login`은 `NOINHERIT`이며 `wiki_author`로 명시적 `SET ROLE`한 연결만 저작 권한을 얻는다. runtime/generation 계정에는 membership을 부여하지 않는다. typed 본문 변경·좌표 추가·projection 갱신·revision INSERT만 허용하고, 과거 revision UPDATE/DELETE·승인 발급·private 접근·DDL은 허용하지 않는다. 역할·권한 사전 조건이 안전하지 않거나 비밀번호가 비면 transaction 전체가 실패한다.
 

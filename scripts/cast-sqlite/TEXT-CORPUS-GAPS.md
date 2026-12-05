@@ -2,7 +2,7 @@
 
 ## 현재 적용 범위 (2026-10-31)
 
-이 문서는 SQLite schema-5 텍스트 매핑과 당시 검사 관측을 보존한 기술 기록이다. 현재 운영 저작 정본은 PostgreSQL `wiki`이며 현재 사용법은 [README](README.md), 공개 한국어·서울 유일 세계·무협 제거 기준은 [세계관 지침](../../WORLD_BUILDING_GUIDE.md)을 따른다. 이관 완료된 추적 `data/canonical/wiki-cast.sqlite`는 제거됐고 외부 SQLite는 명시적 경로를 제공한 이관·대사에만 사용한다.
+이 문서는 SQLite schema-5 텍스트 매핑과 당시 검사 관측을 보존한 기술 기록이다. **2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했고, 현재 저작 정본은 `data/sql`이다. 은퇴한 도구 사용법은 [README](README.md), 세계관 기준은 [세계관 지침](../../WORLD_BUILDING_GUIDE.md)을 따른다. 이관 완료된 추적 `data/canonical/wiki-cast.sqlite`는 제거됐고 외부 SQLite는 명시적 경로를 제공한 이관·대사에만 사용한다.
 
 아래 `.json` 경로는 DB의 논리 문서 ID·과거 provenance이며 물리 파일 복원 지시가 아니다. 옛 두 언어 보존은 영어 동시 저작·영문 공개 요구가 아니다. `build`, `offline/full verify`, suite 통과·실패 수와 “남은 작업”은 당시 관측으로만 읽고 현재 실행 명령·완료 상태로 사용하지 않는다. 일반 테스트 스위트는 제거됐으며 새 테스트를 작성하거나 과거 suite를 복원하지 않는다. PG의 보존 원천 바이트·해시·봉인 revision과 비공개 `wiki_private` 경계를 유지한다.
 

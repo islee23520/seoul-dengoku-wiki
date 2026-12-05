@@ -1,7 +1,7 @@
 # 라우트 화면 작업 지침
 
 ## OVERVIEW
-기사·인물·가문·제보·도구 화면 영역이다. 운영 PG 정본과 공개 API·생성 투영, 로컬 편집 도구의 후보 출력을 구분한다.
+이 디렉터리는 은퇴한 React SPA의 기사·인물·가문·제보·도구 화면 영역이다(2026-12-05, 리나: PostgreSQL 저작과 `/wiki/api/`는 완전히 은퇴). 현재 공개 사이트는 VitePress다. 아래 화면·API 연결은 잔존 코드의 역사 안내이며 현재 저작·배포 수단이 아니다.
 
 ## WHERE TO LOOK
 | 작업 | 위치 | 데이터·연결 |
@@ -19,7 +19,7 @@
 
 ## CONVENTIONS
 - 실제 라우트 등록과 lazy import는 `../App.tsx`에서 확인한다. 파일 존재만으로 노출 경로를 추정하지 않는다.
-- `ArticlePage`는 `documentApi.ts`를 통해 `/wiki/api/documents/world/<slug>?locale=ko` 본문 blocks를 받아 렌더한다. 생성 catalog metadata는 문서 선택용이며, Mermaid는 필요한 기사에서만 지연 로드한다.
+- `ArticlePage`는 은퇴한 경로에서 `documentApi.ts`를 통해 `/wiki/api/documents/world/<slug>?locale=ko` 본문 blocks를 받아 렌더했다. 생성 catalog metadata는 문서 선택용이었으며, Mermaid는 필요한 기사에서만 지연 로드한다. 이 API는 현재 공개 사이트에 없다.
 - 공개 기사는 한국어만 제공한다. 영문 라우트·언어 전환 UI·즉석 번역을 추가하지 않는다.
 - 옛 영문 본문은 보존 자료이며 영어 동시 저작을 요구하지 않는다. 현재 공개 서사는 서울 안에서 성립해야 하며 무공·무협 체계를 다시 노출하지 않는다. 기준은 루트 `WORLD_BUILDING_GUIDE.md`다.
 - 문서가 바뀔 때 이전 slug의 로드 실패나 비동기 결과가 새 기사 상태를 오염시키지 않게 한다.

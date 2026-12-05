@@ -1,6 +1,8 @@
 # db/seeds — 공개 위키 컨텐츠의 repo 가시 정본 스냅샷
 
-PostgreSQL `wiki` 스키마가 운영 저작 정본이다. 이 디렉터리는 그중 **위키 사이트가 실제
+> **2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다. 현재 저작 정본은 `data/sql`이다. 아래 시드·`seed:sync`·운영 PG 반영 절차는 은퇴한 경로의 기록이며 현재 저작 수단이 아니다.
+
+이 문서가 기록한 당시에는 PostgreSQL `wiki` 스키마가 운영 저작 정본이었다. 이 디렉터리는 그중 **위키 사이트가 실제
 렌더링하는 공개 컨텐츠**(소유자 결정 2026-11-03: 시드는 위키 컨텐츠에 대해서만)를 결정적
 (deterministic) JSONL로 버전 관리하는 투영이다. `docs/repo-pg-orm.md`(소유자 G1 승인
 2026-11-07)이 지정한 12종 비revision 상수·상태 표는 **repo 편집 원본**으로 승격됐다: 해당
@@ -14,7 +16,7 @@ PostgreSQL `wiki` 스키마가 운영 저작 정본이다. 이 디렉터리는 �
 seed 대상은 두 조건을 모두 통과하는 `wiki` 테이블이다:
 
 1. 공개 허용목록 — [`server/wiki-table-allowlist.mjs`](../server/wiki-table-allowlist.mjs)의
-   `isPublicTable`(owner 결정, PR #666 — `/wiki/api/tables` 익명 공개 읽기 경계와 동일선).
+   `isPublicTable`(owner 결정, PR #666 — 은퇴한 `/wiki/api/tables` 익명 공개 읽기 경계와 동일선).
 2. 컨텐츠 범위 — [`scripts/seed-scope.mjs`](../scripts/seed-scope.mjs)의 `isSeedTable`
    (소유자 결정 2026-11-03 — 운영/시스템/메타/카탈로그 성격 제외).
 

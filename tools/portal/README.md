@@ -1,5 +1,7 @@
 # Seoul Dengoku tools portal backend
 
+> **2026-12-05 주:** 공개 위키는 VitePress 사이트 <https://sss.linalab.io/> 다. 아래 `WIKI_BASE_URL` 기본값 `https://seoul-dengoku.linalab.io/wiki/` 와 peopleCatalog HTML/JSON 수집 서술은 은퇴한 React 공개면의 기록이며, 옛 `/wiki/api/` 는 현재 사이트에 없다.
+
 ComfyArt 캔버스 사용법: [사용 가이드](install/COMFYART-USAGE.md). ComfyArt 캔버스 운영: [설치·점검·되돌리기](install/COMFYART.md).
 
 Private Node >=24 TypeScript service. Run from TOOL/tools-portal. Frontend ownership is separate: DESIGN.md and public files are not backend-owned.
