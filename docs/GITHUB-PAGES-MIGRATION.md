@@ -1,5 +1,7 @@
 # GitHub Pages migration protocol
 
+> **2026-12-05 주:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다(리나). 현재 정본은 `data/sql` → `site/build.mjs` → GitHub Pages다. 아래 본문은 2026-11-10 전환 당시의 절차 기록이다. PostgreSQL에서 재동기화하거나 호스트 DB를 되살리는 안내는 현재 운영이 아니다.
+
 Seoul Metro Dynasties (wiki + GDD) is public, so it is served as a static site from GitHub Pages instead of the WSL stack
 (`seoul-wiki-api` :18787, `seoul-wiki-documents` :18788, `seoul-wiki-migrate.timer`, `cloudflared-seoul`, `linalab-seoul-postgres` :15433, nginx :18090).
 

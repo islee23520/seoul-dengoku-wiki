@@ -1,8 +1,10 @@
 # MongoDB derived store runbook
 
+> **2026-12-05 주:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다(리나). 현재 공개 정본은 `data/sql`이다. 아래 본문은 Mongo 적재 도구와 당시 PG 계약에 대한 기록이며, PostgreSQL을 현재 저작 정본으로 두지 않는다.
+
 ## Current status (2026-10-31): legacy diagnostic, not a PG export
 
-PostgreSQL `wiki` is the operational authoring authority; private editorial/Soul records stay in `wiki_private`. The migrated tracked canonical SQLite has been removed. `lore/*.json` names are logical document/provenance identifiers, not source files to restore. MongoDB is never canon or a runtime publication input. See [current build/authoring](../README.md) and [deployment observations](../deploy/README.md#운영-전환-관측-2026-10-30).
+As of 2026-10-31, this runbook treated PostgreSQL `wiki` as the operational authoring authority, with private editorial/Soul records in `wiki_private`. That PostgreSQL path was fully retired on 2026-12-05. The migrated tracked canonical SQLite has been removed. `lore/*.json` names are logical document/provenance identifiers, not source files to restore. MongoDB is never canon or a runtime publication input. See [current build/authoring](../README.md) and [deployment observations](../deploy/README.md#운영-전환-관측-2026-10-30).
 
 `npm run db:load` remains registered, but `scripts/mongo-load.mjs` calls synchronous SQLite `approvedDocuments` and then reads each logical source path from the filesystem. It does not use the asynchronous PostgreSQL admission/typed reader. Therefore it cannot load the current PG-only corpus as written. Supplying an external `WIKI_DOCUMENT_DB` alone does not supply the removed JSON files. Do not run it as a current production sync or recreate canonical files to make it pass. A supported PG export requires a separately scoped code change; this documentation refresh does not implement one.
 
