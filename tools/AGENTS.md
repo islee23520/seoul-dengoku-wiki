@@ -9,7 +9,6 @@ Moved from `seoul-dengoku-tools` on 2026-11-02 (`TOOL/...` -> `tools/...`). Each
 | `portrait/` | `TOOL/avatar-gen/portrait` | Portrait stack: `2d/`, `generator/`, `acceptance/`, `native/`, `pipeline/`, `tools/character-tool/` (Blender ARP/Voxel rigging CLI) |
 | `shared-web-ui/` | `TOOL/shared-web-ui` | Shared React UI + tokens; the wiki consumes the pinned tarball in `vendor/` |
 | `document-renderer/` | `TOOL/document-renderer` | Shared document renderer; the wiki consumes the pinned tarball in `vendor/`. seoul-dengoku-tools GDD canon and design-store import `tools/document-renderer/dist` from a sibling checkout |
-| `hub-deploy/` | `TOOL/tools/deploy` | Self-hosted hub build/deploy. Copied byte-for-byte; still assumes the old parent-monorepo layout. See `hub-deploy/MOVED.md` before use |
 | `people-cli/`, `cast-cli/`, `people/` | `TOOL/tools/{people-cli,cast-cli,people}` | People originals CLI, cast draft CLI, people snapshot store |
 | `portrait-template/` | `TOOL/tools/art/portrait-template` | Re-export shims over `portrait/2d` |
 
