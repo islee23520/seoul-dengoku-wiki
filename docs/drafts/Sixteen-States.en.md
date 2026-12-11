@@ -15,8 +15,8 @@ The unit of land for all three factions is the **station**. Here a station means
 | Faction | Land | Districts | Stations (provisional) | People (provisional) | Head | Has | Lacks |
 |---|---|---|---|---|---|---|---|
 | The Government | North of the Han River | 14 | 153 | about 300,000 | Presidency vacant at the opening; leading candidate Kim Yeongyu | Large university hospital buildings, the officer class, heavy weapons, tanks, original seed stock | Medical technicians, weapons software |
-| The Free City | South of the Han River | 10 | 130 | about 180,000 | Chair of the Board I Ilseop | Doctors and neural-link medicine, people and food, the Capital Defense Command equipment left in its territory | The officer class, medical-robot software, original seed stock |
-| The Arc | Gangnam-gu | 1 | 24 | about 120,000 | Hierophant Go Ye-jin | A monopoly on ancient data-center software, machine bodies | Factories, heavy weapons, hospitals, direct neural-link surgery |
+| The Free City | South of the Han River | 10 | 130 | about 260,000 | Chair of the Board I Ilseop | Doctors and neural-link medicine, people and food, the Capital Defense Command equipment left in its territory | The officer class, medical-robot software, original seed stock |
+| The Arc | Gangnam-gu | 1 | 24 | about 37,000 | Hierophant Go Ye-jin | A monopoly on ancient data-center software, machine bodies | Factories, heavy weapons, hospitals, direct neural-link surgery |
 
 Station and population counts are provisional values from the [station strongholds](/wiki/strongholds/) data. The Government holds the 14 districts north of the Han River, the Free City holds the 10 districts of Gangseo, Yangcheon, Yeongdeungpo, Guro, Geumcheon, Dongjak, Gwanak, Seocho, Songpa, and Gangdong, and the Arc holds Gangnam-gu.
 

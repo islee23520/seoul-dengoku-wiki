@@ -367,8 +367,8 @@ The waterfront''s first floor was `flooded` or storage. Habitation was above the
 
 수변 1층은 `flooded` 또는 창고이다. 거주는 3층 이상이다.
 ');
-INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, body_ko_md) VALUES ('Century-Annals', 'Century Annals', '서울전국 연표', 'chronology', 0, '
-<a id="서울전국-연표-20262126"></a>
+INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, body_ko_md) VALUES ('Century-Annals', 'Century Annals', '서울 메트로 다이노시티 연표', 'chronology', 0, '
+<a id="서울 메트로 다이노시티-연표-20262126"></a>
 
 # Century Annals
 
@@ -434,9 +434,9 @@ The Gangnam shelters were united under a single name, Arc.
 
 This is where the story begins. At the opening the Government''s presidency is vacant (President Yun Seo-rin died on opening day, and Kim Yeongyu is the leading candidate), the Free City''s Chair of the Board is I Ilseop, and Arc''s Hierophant is Go Ye-jin. The winter hasn''t ended.
 ', '
-<a id="서울전국-연표-20262126"></a>
+<a id="서울 메트로 다이노시티-연표-20262126"></a>
 
-# 서울전국 연표
+# 서울 메트로 다이노시티 연표
 
 이 연표는 기록으로 확인되는 사건만 적는다. 2126년 겨울에서 거꾸로 센 해이고, 해가 정확하지 않은 사건에는 ''약''이나 ''무렵''을 붙였다.
 
@@ -525,7 +525,7 @@ The right to live underground went first to the founding families of each factio
 
 A family that holds no station is a family of commoners. Among commoner families, the highest are those living on the ground floor, and the higher a family lives, the lower it stands.
 
-<a id="대한민국정부의-도심-지배와-분열"></a>
+<a id="도심을-다스리는-정부"></a>
 
 ## The Government That Rules the City Centre
 
@@ -567,7 +567,7 @@ The land outside Seoul is not ruled by people. The AI did not kill humanity dire
 
 역을 갖지 못한 가문은 일반 시민이다. 시민 가문 가운데 가장 높은 것은 지층(지상 1층)에 사는 집안이고, 높은 층에 사는 집안일수록 낮다.
 
-<a id="대한민국정부의-도심-지배와-분열"></a>
+<a id="도심을-다스리는-정부"></a>
 
 ## 도심을 다스리는 정부
 
@@ -1520,7 +1520,7 @@ Go Ye-jin keeps no humanoid at her side. To command something better than onesel
 - [Glossary](/wiki/Glossary/)
 ', '**가. 연대**
 
-2126년 세대는 사건의 시작점에 대정전을 둔다. 대정전은 백 년쯤 전, 약 2026년에 일어난 사건이다. 최초의 AI는 오염의 원인이 인류이니 인류가 줄어야 한다고 답했고, 겨울을 내렸다. AI는 직접 죽인 사람이 없다. 이야기의 현재는 2126년 겨울이다. 세기의 기록은 [서울전국 연표](/wiki/Century-Annals/)에 있다.
+2126년 세대는 사건의 시작점에 대정전을 둔다. 대정전은 백 년쯤 전, 약 2026년에 일어난 사건이다. 최초의 AI는 오염의 원인이 인류이니 인류가 줄어야 한다고 답했고, 겨울을 내렸다. AI는 직접 죽인 사람이 없다. 이야기의 현재는 2126년 겨울이다. 세기의 기록은 [서울 메트로 다이노시티 연표](/wiki/Century-Annals/)에 있다.
 
 **나. 신앙의 지형**
 
@@ -1574,7 +1574,7 @@ Go Ye-jin keeps no humanoid at her side. To command something better than onesel
 ## 출처
 
 - [대정전](/wiki/World-Unbinding/)
-- [서울전국 연표](/wiki/Century-Annals/)
+- [서울 메트로 다이노시티 연표](/wiki/Century-Annals/)
 - [서울의 세 세력](/wiki/Sixteen-States/)
 - [인물·세력·생업](/wiki/Characters-Factions-and-Professions/)
 - [용어 사전](/wiki/Glossary/)
@@ -20344,7 +20344,7 @@ In November 2125, the records office compiled a power-ranking ledger of the thre
 
 ## 출처
 
-- [서울전국 연표 2026-2126](/wiki/Century-Annals/)
+- [서울 메트로 다이노시티 연표 2026-2126](/wiki/Century-Annals/)
 - [시나리오 타임라인](/wiki/Scenario-Timeline/)
 - [신앙과 문화의 분열](/wiki/Faith-Culture-Schism/)
 - [식문화](/wiki/Food-Culture/)
@@ -20700,7 +20700,7 @@ In her third report, Ji Yeon-hui presented radio recordings, entry logs from the
 
 ## 기록이 남지 않은 시대
 
-대정전과 2112년 사이에는 연도를 붙일 수 있는 기록이 없다. 그 사이에 정부의 수직 계층이 굳었고, 강남 대피소들은 서울 밖 기계가 두려워 문을 닫고 지냈다. 언제 그렇게 됐는지는 모른다. 자세한 내용은 [서울전국 연표](/wiki/Century-Annals/#기록이-남지-않은-시대)에 있다.
+대정전과 2112년 사이에는 연도를 붙일 수 있는 기록이 없다. 그 사이에 정부의 수직 계층이 굳었고, 강남 대피소들은 서울 밖 기계가 두려워 문을 닫고 지냈다. 언제 그렇게 됐는지는 모른다. 자세한 내용은 [서울 메트로 다이노시티 연표](/wiki/Century-Annals/#기록이-남지-않은-시대)에 있다.
 
 <a id="20262126-연도별-진입"></a>
 
@@ -20756,7 +20756,7 @@ In her third report, Ji Yeon-hui presented radio recordings, entry logs from the
 
 ## 출처
 
-- [서울전국 연표](/wiki/Century-Annals/)
+- [서울 메트로 다이노시티 연표](/wiki/Century-Annals/)
 ');
 INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, body_ko_md) VALUES ('Seoul-Station-Catalog', 'Rail Station Catalog Connected to Seoul', '서울 연결 철도 역 카탈로그', 'places', 2, '<a id="서울-역-카탈로그"></a>
 
@@ -20782,12 +20782,13 @@ C. Territory by faction
 
 The Government holds 153 station strongholds in the 14 districts north of the Han, the Free City 130 in the 10 districts south of the Han, and the Arc 24 in Gangnam-gu. The stronghold count under each district below counts the 307 strongholds in [Station Strongholds](/wiki/strongholds/) by district; it differs from the number of table rows because of alias rows and map entries not counted as strongholds.
 
-## Gangnam-gu (24)
+## Gangnam-gu (25)
 
-Faction: Arc · 23 station strongholds
+Faction: Arc · 24 station strongholds
 
 | Name | English | Latitude | Longitude | Network |
 |---|---|---|---|---|
+| Gangnam | Gangnam | 37.49795 | 127.02756 | Seoul Metropolitan Subway |
 | Gangnam-gucheong | Gangnam-gu Office | 37.51718 | 127.04129 | Seoul Metropolitan Subway |
 | Gaepo-dong | Gaepo-dong | 37.48910 | 127.06604 | Seoul Metropolitan Subway |
 | Guryong | Guryong | 37.48693 | 127.05946 | Seoul Metropolitan Subway |
@@ -21050,14 +21051,13 @@ Faction: Government · 7 station strongholds
 | Chungjeongno | Chungjeongno | 37.55937 | 126.96291 | Seoul Metropolitan Subway |
 | Chungjeongno(Gyeonggidaeipgu) | Chungjeongno(Kyonggi University) | 37.55933 | 126.96370 | Seoul Metro |
 | Hongje | Hongje | 37.58869 | 126.94425 | Seoul Metropolitan Subway |
-
+## Seocho-gu (20)
 ## Seocho-gu (21)
-
+Faction: Free City · 17 station strongholds
 Faction: Free City · 18 station strongholds
 
 | Name | English | Latitude | Longitude | Network |
 |---|---|---|---|---|
-| Gangnam | Gangnam | 37.49795 | 127.02756 | Seoul Metropolitan Subway |
 | Gosokteomineol | Express Bus Terminal | 37.50504 | 127.00492 | Seoul Metropolitan Subway |
 | Gyodae | Seoul Nat''l Univ. of Education | 37.49366 | 127.01370 | Seoul Metropolitan Subway |
 | Gyodae(Beobwon·Geomchalcheong) | Seoul Nat''l Univ. of Education (Court & Public Prosecutors'' Office) | 37.49288 | 127.01381 | Seoul Metropolitan Subway |
@@ -21931,12 +21931,13 @@ The stations below lie on tracks physically connected to Seoul. Track continuity
 
 정부는 한강 북쪽 14구의 역 거점 153곳, 자유도시는 한강 이남 10구의 130곳, 아크는 강남구의 24곳을 쥔다. 아래 구별 표의 ''역 거점'' 수는 [역 거점](/wiki/strongholds/)에 실린 307곳을 구별로 센 것이며, 별칭 행과 거점으로 세지 않는 지도 항목 때문에 표의 행 수와 다르다.
 
-## 강남구 (24)
+## 강남구 (25)
 
-세력: 아크 · 역 거점 23곳
+세력: 아크 · 역 거점 24곳
 
 | 이름 | 영문 | 위도 | 경도 | 네트워크 |
 |---|---|---|---|---|
+| 강남 | Gangnam | 37.49795 | 127.02756 | 수도권 전철 |
 | 강남구청 | Gangnam-gu Office | 37.51718 | 127.04129 | 수도권 전철 |
 | 개포동 | Gaepo-dong | 37.48910 | 127.06604 | 수도권 전철 |
 | 구룡 | Guryong | 37.48693 | 127.05946 | 수도권 전철 |
@@ -22199,14 +22200,13 @@ The stations below lie on tracks physically connected to Seoul. Track continuity
 | 충정로 | Chungjeongno | 37.55937 | 126.96291 | 수도권 전철 |
 | 충정로(경기대입구) | Chungjeongno(Kyonggi University) | 37.55933 | 126.96370 | 서울교통공사 |
 | 홍제 | Hongje | 37.58869 | 126.94425 | 수도권 전철 |
-
+## 서초구 (20)
 ## 서초구 (21)
-
+세력: 자유도시 · 역 거점 17곳
 세력: 자유도시 · 역 거점 18곳
 
 | 이름 | 영문 | 위도 | 경도 | 네트워크 |
 |---|---|---|---|---|
-| 강남 | Gangnam | 37.49795 | 127.02756 | 수도권 전철 |
 | 고속터미널 | Express Bus Terminal | 37.50504 | 127.00492 | 수도권 전철 |
 | 교대 | Seoul Nat''l Univ. of Education | 37.49366 | 127.01370 | 수도권 전철 |
 | 교대(법원·검찰청) | Seoul Nat''l Univ. of Education (Court & Public Prosecutors'' Office) | 37.49288 | 127.01381 | Seoul Metropolitan Subway |
@@ -23395,8 +23395,8 @@ The unit of land for all three factions is the **station**. Here a station means
 | Faction | Land | Districts | Stations (provisional) | People (provisional) | Head | Has | Lacks |
 |---|---|---|---|---|---|---|---|
 | The Government | North of the Han River | 14 | 153 | about 300,000 | Presidency vacant at the opening; leading candidate Kim Yeongyu | Large university hospital buildings, the officer class, heavy weapons, tanks, original seed stock | Medical technicians, weapons software |
-| The Free City | South of the Han River | 10 | 130 | about 180,000 | Chair of the Board I Ilseop | Doctors and neural-link medicine, people and food, the Capital Defense Command equipment left in its territory | The officer class, medical-robot software, original seed stock |
-| The Arc | Gangnam-gu | 1 | 24 | about 120,000 | Hierophant Go Ye-jin | A monopoly on ancient data-center software, machine bodies | Factories, heavy weapons, hospitals, direct neural-link surgery |
+| The Free City | South of the Han River | 10 | 130 | about 260,000 | Chair of the Board I Ilseop | Doctors and neural-link medicine, people and food, the Capital Defense Command equipment left in its territory | The officer class, medical-robot software, original seed stock |
+| The Arc | Gangnam-gu | 1 | 24 | about 37,000 | Hierophant Go Ye-jin | A monopoly on ancient data-center software, machine bodies | Factories, heavy weapons, hospitals, direct neural-link surgery |
 
 Station and population counts are provisional values from the [station strongholds](/wiki/strongholds/) data. The Government holds the 14 districts north of the Han River, the Free City holds the 10 districts of Gangseo, Yangcheon, Yeongdeungpo, Guro, Geumcheon, Dongjak, Gwanak, Seocho, Songpa, and Gangdong, and the Arc holds Gangnam-gu.
 
@@ -23581,8 +23581,8 @@ The strength of the three factions is not settled. How many stations each holds,
 | 세력 | 땅 | 구 | 역(잠정) | 사람(잠정) | 최상단 | 가진 것 | 없는 것 |
 |---|---|---|---|---|---|---|---|
 | 정부 Government | 한강 북쪽 | 14 | 153 | 약 30만 | 대통령 공석(유력 후보 김연규) | 대형 대학병원 건물, 장교층, 중화기, 전차, 원종 씨앗 | 의료기술자, 무기 소프트웨어 |
-| 자유도시들 Free City | 한강 이남 | 10 | 130 | 약 18만 | 이사회장 이일섭 | 의사와 신경 연결 의술, 사람과 식량, 영토 안의 수방사 장비 | 장교층, 의료로봇 소프트웨어, 원종 씨앗 |
-| 아크 Arc | 강남구 | 1 | 24 | 약 12만 | 교주 고예진 | 고대 데이터센터 소프트웨어 독점, 기계 신체 | 공장, 중화기, 병원, 신경 직결 시술 |
+| 자유도시들 Free City | 한강 이남 | 10 | 130 | 약 26만 | 이사회장 이일섭 | 의사와 신경 연결 의술, 사람과 식량, 영토 안의 수방사 장비 | 장교층, 의료로봇 소프트웨어, 원종 씨앗 |
+| 아크 Arc | 강남구 | 1 | 24 | 약 3.7만 | 교주 고예진 | 고대 데이터센터 소프트웨어 독점, 기계 신체 | 공장, 중화기, 병원, 신경 직결 시술 |
 
 역 수와 사람 수는 [역 거점](/wiki/strongholds/) 자료의 잠정 값이다. 구 배정은 정부가 한강 북쪽 14구, 자유도시들이 강서·양천·영등포·구로·금천·동작·관악·서초·송파·강동 10구, 아크가 강남구다.
 
@@ -27367,7 +27367,7 @@ The table below links character IDs to people pages. Every character can be foun
 ## 분류별 문서
 
 - **개요**: [권역·피지컬 AI 서사선](/wiki/Regional-Physical-AI-Arcs/) · [대정전](/wiki/World-Unbinding/) · [세계 서사 총람](/wiki/World-Narrative-Atlas/) · [용어 사전](/wiki/Glossary/)
-- **연표**: [서울전국 연표](/wiki/Century-Annals/) · [시나리오 타임라인](/wiki/Scenario-Timeline/) · [신도림 연결부 화물문](/wiki/Sindorim-Junction-Cargo-Gate/)
+- **연표**: [서울 메트로 다이노시티 연표](/wiki/Century-Annals/) · [시나리오 타임라인](/wiki/Scenario-Timeline/) · [신도림 연결부 화물문](/wiki/Sindorim-Junction-Cargo-Gate/)
 - **인물**: [본관과 항렬](/wiki/Hangnyeol-and-Bon-gwan/) · [인물·세력·생업](/wiki/Characters-Factions-and-Professions/)
 - **세력**: [가문과 세 세력](/wiki/Chaebol-Houses-and-Century-Factions/) · [서울의 세 세력](/wiki/Sixteen-States/) · [세계 관계 원장](/wiki/World-Relation-Ledger/) · [역장 집안](/wiki/Operating-Houses/) · [이주민 회랑](/wiki/Diaspora-Corridors/)
 - **관직**: [관직](/wiki/Offices-and-Ranks/)
@@ -28400,7 +28400,7 @@ Look up characters on the [People](/wiki/people/) page. The additional people ta
 
 ## 연표
 
-연대는 [서울전국 연표](/wiki/Century-Annals/)와 [시나리오 타임라인](/wiki/Scenario-Timeline/)에 있다. 큰 줄기는 다음과 같다.
+연대는 [서울 메트로 다이노시티 연표](/wiki/Century-Annals/)와 [시나리오 타임라인](/wiki/Scenario-Timeline/)에 있다. 큰 줄기는 다음과 같다.
 
 | 시기 | 일 |
 |---|---|

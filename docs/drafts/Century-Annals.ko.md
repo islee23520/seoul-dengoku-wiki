@@ -1,13 +1,13 @@
 ---
 model: claude (writing worker, hand-written; no completion calls)
 title: Century Annals
-title_ko: 서울전국 연표
+title_ko: 서울 메트로 다이노시티 연표
 section_checkpoint: v4-remaining todo 3, rewritten by hand to CANON-BIBLE section 3
 ---
 
-<a id="서울전국-연표-20262126"></a>
+<a id="서울 메트로 다이노시티-연표-20262126"></a>
 
-# 서울전국 연표
+# 서울 메트로 다이노시티 연표
 
 이 연표는 기록으로 확인되는 사건만 적는다. 2126년 겨울에서 거꾸로 센 해이고, 해가 정확하지 않은 사건에는 '약'이나 '무렵'을 붙였다.
 

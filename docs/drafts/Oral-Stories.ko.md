@@ -28,7 +28,7 @@ section_checkpoint: W3-A patch: dates + anchors
 
 ## 출처
 
-- [서울전국 연표 2026-2126](/wiki/Century-Annals/)
+- [서울 메트로 다이노시티 연표 2026-2126](/wiki/Century-Annals/)
 - [시나리오 타임라인](/wiki/Scenario-Timeline/)
 - [신앙과 문화의 분열](/wiki/Faith-Culture-Schism/)
 - [식문화](/wiki/Food-Culture/)
