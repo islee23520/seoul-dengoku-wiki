@@ -1756,8 +1756,8 @@ The three factions share one frame. A person''s step is set by the number of Sta
 
 ## Parties
 
-- **OMO Party**: one of the Government''s two parties. Its leader is Kim Yeongyu, and its members are Kim Yeongyu and Bak Seong-su.
-- **Claw Party**: one of the Government''s two parties. Its leader and members are not yet determined.
+- **OMO Party**: one of the Government''s two parties. It is the ruling party that holds the ledger, and the party to which the previous President belonged. The ledger is the register and records administration that decides who is recognized as a citizen. Its leader is Kim Yeongyu, and its members are Kim Yeongyu and Bak Seong-su. Kim Yeongyu inherited the leadership of this party, which is why, despite having no military command experience, he is the sole and leading candidate in the election for the vacant presidency.
+- **Claw Party**: the opposition party among the Government''s two parties. Its leader and members are not yet determined.
 
 <a id="glossary-s5"></a>
 
@@ -1885,8 +1885,8 @@ District names stay as names of the land, and the unit of rule is the station. T
 
 ## 정당
 
-- **OMO당**(OMO Party): 정부의 두 당 가운데 하나. 당수는 김연규이고, 당원은 김연규와 박성수다.
-- **클로당**(Claw Party): 정부의 두 당 가운데 하나. 당수와 당원은 미정이다.
+- **OMO당**(OMO Party): 정부의 두 당 가운데 하나로, 전임 대통령이 속했던 장부를 쥔 집권당이다. 장부는 누가 국민으로 인정되는지 정하는 명부와 기록 행정이다. 당수는 김연규이고, 당원은 김연규와 박성수다. 김연규는 이 당의 당수 자리를 이어받았으며, 그래서 군 지휘 경력이 없는데도 대통령 공석 선거의 단독 후보이자 유력 후보다.
+- **클로당**(Claw Party): 정부의 두 당 가운데 하나인 야당이다. 당수와 당원은 미정이다.
 
 <a id="glossary-s5"></a>
 
