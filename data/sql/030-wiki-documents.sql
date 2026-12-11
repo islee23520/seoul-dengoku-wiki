@@ -20661,7 +20661,7 @@ In the Government, scarcity made people keep doing their parents'' work, and a v
 
 ### The Three Factions
 
-In 2126, Seoul has only three factions: the Government, the Free City, and the Arc. Seoul''s twenty-five districts are divided 14 for the Government, 7 for the Free City, and 4 for the Arc, and the smallest unit of rule is the station. The three factions share one frame of ranks. A person holding one station is a Stationmaster, and one leading two to four Stationmasters is a Division Chief. With five to nine, the Government calls them Bureau Chief, the Arc Bishop and the Free City Guild Master; with ten or more, Commissioner, Cardinal and Director. Place names and station names are carried over unchanged from old Seoul.
+In 2126, Seoul has only three factions: the Government, the Free City, and the Arc. Seoul''s twenty-five districts are divided 14 for the Government, 10 for the Free City, and 1 for the Arc, and the smallest unit of rule is the station. The three factions share one frame of ranks. A person holding one station is a Stationmaster, and one leading two to four Stationmasters is a Division Chief. With five to nine, the Government calls them Bureau Chief, the Arc Bishop and the Free City Guild Master; with ten or more, Commissioner, Cardinal and Director. Place names and station names are carried over unchanged from old Seoul.
 
 The Government holds the 14 districts north of the Han River. On paper it maintains ministries representing the three branches of the Republic of Korea and a multiparty system, but in practice only two parties remain, and in reality it is a modern feudal system. The presidency is for life; at the opening it is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu is the leading candidate. Commissioners are appointed by the President. Since the collapse, the Government recognizes only those recorded in its own registers as citizens, and they are effectively serfs. The Government keeps holding elections, but the result is the same every time. It regards the land across the river as "where the barbarians live." When the Government took on this form is not recorded.
 
@@ -20734,7 +20734,7 @@ In her third report, Ji Yeon-hui presented radio recordings, entry logs from the
 
 ### 세 세력의 갈래
 
-2126년 서울의 세력은 정부, 자유도시, 아크 셋뿐이다. 서울의 스물다섯 구는 정부 14구, 자유도시 7구, 아크 4구로 나뉘고, 다스림의 가장 작은 단위는 역이다. 세 세력은 같은 계층 골격을 쓴다. 역 하나를 가진 사람이 역장이고, 거느린 역장이 둘에서 넷이면 본부장이다. 다섯에서 아홉이면 정부는 국장, 아크는 주교, 자유도시는 조합장이고, 열 명 이상이면 정부는 청장, 아크는 추기경, 자유도시는 이사다. 지명과 역은 옛 서울의 것을 그대로 쓴다.
+2126년 서울의 세력은 정부, 자유도시, 아크 셋뿐이다. 서울의 스물다섯 구는 정부 14구, 자유도시 10구, 아크 1구로 나뉘고, 다스림의 가장 작은 단위는 역이다. 세 세력은 같은 계층 골격을 쓴다. 역 하나를 가진 사람이 역장이고, 거느린 역장이 둘에서 넷이면 본부장이다. 다섯에서 아홉이면 정부는 국장, 아크는 주교, 자유도시는 조합장이고, 열 명 이상이면 정부는 청장, 아크는 추기경, 자유도시는 이사다. 지명과 역은 옛 서울의 것을 그대로 쓴다.
 
 정부는 한강 북쪽 14구를 차지한다. 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지하지만 실제로 남은 당은 둘뿐이고, 실상은 현대의 봉건제다. 최상단은 종신 대통령직이며, 개막 시점에 공석이다. 개막 첫날 대통령 윤서린이 죽었고, 김연규가 유력 후보다. 청장은 대통령이 임명한다. 붕괴 뒤로 정부는 자기 장부에 기록된 사람만 국민으로 인정하며, 이들은 사실상 농노다. 정부는 선거를 계속 치르지만 매번 같은 답이 나온다. 강 건너는 "야만인들 사는 데"로 여긴다. 정부가 이런 형태를 갖춘 시기는 기록되지 않았다.
 
@@ -28277,7 +28277,7 @@ How families hold their places inside the three factions is covered in [Families
 
 ## Stations and Territory
 
-Seoul''s twenty-five districts are split 14 for the Government, 7 for the Free City, and 4 for the Arc. Place names, stations, and geography stay as they were. The smallest unit of rule is not the district but the station: a subway station together with the fortified ground above it. A station is worth more the more transfer lines it has and the deeper it goes, and above-ground stations are worth least. The district-by-district table is in [The Three Factions of Seoul](/wiki/Sixteen-States/) and [Offices and Ranks](/wiki/Offices-and-Ranks/). How the factions appear on the map is explained in [World Map](/wiki/World-and-Subway-Layers/) and [The Structure of the World Map](/wiki/World-Map-Construction/).
+Seoul''s twenty-five districts are split 14 for the Government, 10 for the Free City, and 1 for the Arc. Place names, stations, and geography stay as they were. The smallest unit of rule is not the district but the station: a subway station together with the fortified ground above it. A station is worth more the more transfer lines it has and the deeper it goes, and above-ground stations are worth least. The district-by-district table is in [The Three Factions of Seoul](/wiki/Sixteen-States/) and [Offices and Ranks](/wiki/Offices-and-Ranks/). How the factions appear on the map is explained in [World Map](/wiki/World-and-Subway-Layers/) and [The Structure of the World Map](/wiki/World-Map-Construction/).
 
 How deep a person lives shows their class. Underground, deeper means higher, because shutters keep intruders out, exits are easy to control and watch, and there is geothermal heat. Above ground, higher means lower: the upper floors are cold and windy and exposed to air fighting, surveillance and attack, drones included. Everyone who holds no station is an ordinary citizen, and among them those on the ground floor stand highest. Each faction''s founding retainers receive the right to live underground first.
 
@@ -28374,7 +28374,7 @@ Look up characters on the [People](/wiki/people/) page. The additional people ta
 
 ## 역과 영토
 
-서울의 스물다섯 구는 정부 14, 자유도시 7, 아크 4로 나뉜다. 지명과 역과 지리는 그대로 남는다. 다스림의 가장 작은 단위는 구가 아니라 역이다. 역은 지하철역과 그 위 지상 성채 영역을 함께 이른다. 역의 가치는 환승 노선이 많을수록, 지하로 깊을수록 높고, 지상역은 가장 낮다. 구별 배정표는 [서울의 세 세력](/wiki/Sixteen-States/)과 [관직](/wiki/Offices-and-Ranks/)에 있다. 지도 위의 세력 표시는 [세계 지도](/wiki/World-and-Subway-Layers/)와 [세계 지도의 구성](/wiki/World-Map-Construction/)이 설명한다.
+서울의 스물다섯 구는 정부 14, 자유도시 10, 아크 1로 나뉜다. 지명과 역과 지리는 그대로 남는다. 다스림의 가장 작은 단위는 구가 아니라 역이다. 역은 지하철역과 그 위 지상 성채 영역을 함께 이른다. 역의 가치는 환승 노선이 많을수록, 지하로 깊을수록 높고, 지상역은 가장 낮다. 구별 배정표는 [서울의 세 세력](/wiki/Sixteen-States/)과 [관직](/wiki/Offices-and-Ranks/)에 있다. 지도 위의 세력 표시는 [세계 지도](/wiki/World-and-Subway-Layers/)와 [세계 지도의 구성](/wiki/World-Map-Construction/)이 설명한다.
 
 사는 깊이가 계층을 드러낸다. 지하는 깊을수록 상류다. 셔터로 침입을 막고, 출구를 통제하고 감시하기 쉽고, 지열이 있기 때문이다. 지상은 높을수록 하층이다. 춥고 바람이 세며, 드론을 포함한 공중전과 감시, 공격에 약하다. 역을 가지지 못한 사람은 모두 일반 시민이고, 그 가운데 지상 1층에 사는 사람이 가장 위다. 지하 거주권은 각 세력의 개국공신이 먼저 받는다.
 
