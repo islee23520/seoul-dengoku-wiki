@@ -7,7 +7,7 @@ The map shows opening-day surface holdings alongside mapped rail locations. A ra
 
 | Map layer | Coverage |
 |---|---|
-| Surface holdings | The 307 station strongholds of the three factions at the opening (Government 153, Free City 131, Arc 23) |
+| Surface holdings | The 307 station strongholds of the three factions at the opening (Government 153, Free City 130, Arc 24) |
 | Rail locations | Mapped stations and tracks |
 
 ## Winter and Station Depth

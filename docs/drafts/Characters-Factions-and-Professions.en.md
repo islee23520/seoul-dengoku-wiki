@@ -6,7 +6,7 @@ section_checkpoint: W3-A final
 
 ## The Three Factions
 
-At the opening in 2126, Seoul is divided among three factions. The fourteen districts north of the Han River are the **Government**'s; the ten districts south of the Han River (the seven southwestern districts plus Seocho, Songpa, and Gangdong) are the **Free City**'s; Gangnam-gu is **Arc**'s. The smallest unit of rule is the station.
+At the opening in 2126, Seoul is divided among three factions. The fourteen districts north of the Han River are the **Government**'s; the ten districts south of the Han River are the **Free City**'s; Gangnam-gu is **Arc**'s. The smallest unit of rule is the station.
 
 **A. The Government**
 

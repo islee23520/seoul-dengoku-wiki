@@ -16,7 +16,7 @@ This page collects the terms the wiki shares. English spellings accompany each e
 ## Factions
 
 - **Government**: the faction ruling the fourteen districts north of the Han River. Its top office is the President.
-- **Free City**, **Free Cities**: the independent cities standing on their own across the ten districts south of the Han River (the seven southwestern districts plus Seocho, Songpa, and Gangdong). They hold that refusing to be ruled is freedom. There is no name for them taken together.
+- **Free City**, **Free Cities**: the independent cities standing on their own across the ten districts south of the Han River. They hold that refusing to be ruled is freedom. There is no name for them taken together.
 - **Arc**: the faith community of Gangnam-gu, split from the Free City.
 - **Station**: a subway station together with the fortified ground above it. It is the smallest unit of territory.
 
