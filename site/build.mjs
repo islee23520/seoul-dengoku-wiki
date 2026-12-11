@@ -66,16 +66,16 @@ const raw = {
 // Owner decision 2026-11-10: how each faction is governed. Rank is counted by the stations a person holds; districts (gu) are geographic only.
 const FACTION_STRUCTURE = {
   government: {
-    en: 'North of the Han river. Led by President Kim Yeongyu. Ranks count the stationmasters a person commands: stationmaster (one station), division chief (2 to 4), bureau chief (5 to 9) and commissioner (10 or more, appointed by the President). The Government holds the officers, heavy weapons, tanks, large university hospitals and the original seed stock, but has no doctors: it gives first aid only, so badly wounded soldiers do not return. Its advanced weapons run fully only with Arc software.',
-    ko: '한강 이북. 대통령 김연규가 이끈다. 계급은 거느린 역장 수로 센다: 역장(역 하나), 본부장(2~4명), 국장(5~9명), 청장(10명 이상, 대통령이 임명). 장교층, 중화기, 전차, 대형 대학병원, 원종 씨앗을 쥐었지만 의사가 없다. 응급 처치까지만 하므로 중상자는 돌아오지 못한다. 첨단 무기는 아크 소프트웨어가 있어야 완전히 돈다.',
+    en: 'Fourteen districts north of the Han river. At the opening the presidency is vacant, and Kim Yeongyu — leader of the ruling OMO Party, which holds the citizen register and to which the late President belonged (with the Claw Party in opposition) — is the leading candidate. Ranks count the stationmasters a person commands: stationmaster (one station), division chief (2 to 4), bureau chief (5 to 9) and commissioner (10 or more, appointed by the President). The Government holds the officers, heavy weapons, tanks, large university hospitals and the original seed stock, but has no doctors: it gives first aid only, so badly wounded soldiers do not return. Its advanced weapons run fully only with Arc software.',
+    ko: '한강 이북 14개 구. 개막 시점에 대통령직은 공석이며, 전임 대통령이 속했던 장부를 쥔 집권당 OMO당의 당수 김연규가 유력 후보다(클로당은 야당). 계급은 거느린 역장 수로 센다: 역장(역 하나), 본부장(2~4명), 국장(5~9명), 청장(10명 이상, 대통령이 임명). 장교층, 중화기, 전차, 대형 대학병원, 원종 씨앗을 쥐었지만 의사가 없다. 응급 처치까지만 하므로 중상자는 돌아오지 못한다. 첨단 무기는 아크 소프트웨어가 있어야 완전히 돈다.',
   },
   'free-city': {
-    en: 'South-west of the Han river. The cities hold that refusing to be ruled is freedom, and are joined only by the Board. Ranks: stationmaster, division chief, guild master (5 to 9) and director (10 or more, appointed by the Board). The I family are formally directors too, yet people want them to lead, so they have been Chair of the Board for generations; I Ilseop holds it now. The Free City has the doctors and neural-link surgery, conscripts with basic training and the old Capital Defense Command equipment, but no officers.',
-    ko: '한강 서남쪽. 지배를 거부하는 것을 자유로 여기며 이사회 하나로만 이어진 도시들이다. 계급은 역장, 본부장, 조합장(5~9명), 이사(10명 이상, 이사회가 임명)다. 이씨 가문도 계급으로는 이사이지만, 사람들이 그들이 이끌어 주길 바라 대대로 이사회장을 맡는다. 지금은 이일섭이다. 의사와 신경 연결 의술, 기초군사훈련을 받은 징집병, 수방사 장비가 있지만 장교가 없다.',
+    en: 'Ten districts south of the Han river. The cities hold that refusing to be ruled is freedom, and are joined only by the Board. Ranks: stationmaster, division chief, guild master (5 to 9) and director (10 or more, appointed by the Board). The I family are formally directors too, yet people want them to lead, so they have been Chair of the Board for generations; I Ilseop holds it now. The Free Cities have the doctors and neural-link surgery, conscripts with basic training and the old Capital Defense Command equipment, but no officers.',
+    ko: '한강 이남 10개 구. 지배를 거부하는 것을 자유로 여기며 이사회 하나로만 이어진 도시들이다. 계급은 역장, 본부장, 조합장(5~9명), 이사(10명 이상, 이사회가 임명)다. 이씨 가문도 계급으로는 이사이지만, 사람들이 그들이 이끌어 주길 바라 대대로 이사회장을 맡는다. 지금은 이일섭이다. 의사와 신경 연결 의술, 기초군사훈련을 받은 징집병, 수방사 장비가 있지만 장교가 없다.',
   },
   arc: {
-    en: 'The four districts of Gangnam. Led by the Hierophant Go Ye-jin. Ranks: stationmaster, division chief, bishop (5 to 9) and cardinal (10 or more, ordained by the Hierophant). Followers replace body parts with machines that take simple commands. The Arc holds the ancient datacenter software but has no factories, heavy weapons or hospitals; its weapon is switching other factions\' hardware on and off.',
-    ko: '강남 4개 구. 교주 고예진이 이끈다. 계급은 역장, 본부장, 주교(5~9명), 추기경(10명 이상, 교주가 서품)이다. 신도는 단순한 명령을 받는 기계로 몸을 바꾼다. 고대 데이터센터 소프트웨어를 쥐었지만 공장·중화기·병원이 없다. 아크의 무기는 남의 하드웨어를 켜고 끄는 힘이다.',
+    en: 'Gangnam-gu. Led by the Hierophant Go Ye-jin. Ranks: stationmaster, division chief, bishop (5 to 9) and cardinal (10 or more, ordained by the Hierophant). Followers replace body parts with machines that take simple commands. The Arc holds the ancient datacenter software but has no factories, heavy weapons or hospitals; its weapon is switching other factions\' hardware on and off.',
+    ko: '강남구. 교주 고예진이 이끈다. 계급은 역장, 본부장, 주교(5~9명), 추기경(10명 이상, 교주가 서품)이다. 신도는 단순한 명령을 받는 기계로 몸을 바꾼다. 고대 데이터센터 소프트웨어를 쥐었지만 공장·중화기·병원이 없다. 아크의 무기는 남의 하드웨어를 켜고 끄는 힘이다.',
   },
 };
 const UI = {
@@ -179,8 +179,28 @@ const LEGACY_DISTRICT_ROUTE = 'wiki/duchies/';
 // v4: the infected dossiers Hostile-Group-G19..G24 are retired; their old pages get redirect stubs to the ecology index.
 const RETIRED_INFECTED_SLUGS = [19, 20, 21, 22, 23, 24].map((n) => `Hostile-Group-G${n}`);
 const ECOLOGY_INDEX_ROUTE = 'wiki/Hostile-Ecology-Index/';
-// v4: pre-v4 GDD material kept as history (owner Q6 A, 2026-11-17). Pages and sidebar stay; the local search index skips them.
-const PRE_V4_GDD_SLUGS = new Set(['adr-003', 'archify-d09', 'archify-d11', 'archify-d12', 'gdd-lore-node-states', 'mechanism-d09', 'mechanism-d11', 'mechanism-d12', 'mechanism-design-index-d09', 'mechanism-design-index-d11', 'mechanism-design-index-d12']);
+// v4: pre-v4 GDD material kept as history (owner Q6 A, 2026-11-17). Pages and sidebar stay with a visible archive tag; the local search index skips them.
+const PRE_V4_GDD_SLUGS = new Set([
+  'adr-002', 'adr-003', 'adr-004', 'adr-005', 'adr-008',
+  'archify-d01', 'archify-d02', 'archify-d09', 'archify-d11', 'archify-d12', 'archify-d14',
+  'asset-pipeline', 'campaign-movement-296', 'character-art-direction', 'character-sheet-formulas',
+  'design-requirements', 'development-roadmap', 'game-references', 'game-thesis', 'gdd-lore-node-states',
+  'home', 'implementation-mapping', 'issue-101-ui-ux-decisions', 'korean-terminology-and-naming',
+  'mechanism-d09', 'mechanism-d11', 'mechanism-d12', 'mechanism-d14',
+  'mechanism-design-index-d07', 'mechanism-design-index-d09', 'mechanism-design-index-d11', 'mechanism-design-index-d12', 'mechanism-design-index-d18',
+  'online-user-journey', 'open-decisions',
+  'rules-battle-clauses', 'rules-campaign-loop-clauses', 'rules-economy-logistics-clauses', 'rules-factions-warfare-clauses',
+  'rules-save-determinism-clauses', 'rules-strongholds-clauses', 'rules-travel-encounters-clauses',
+  'scenario-hold-the-gate', 'station-interior-design', 'ui-implementation-pipeline',
+  'unity-architecture', 'unity-architecture-implementation-plan', 'unity-system-design',
+]);
+const gddDisplayTitle = (d, L, g) => {
+  const base = g(d, 'title');
+  if (!PRE_V4_GDD_SLUGS.has(d.slug)) return base;
+  return L === UI.ko
+    ? (base.includes('v4 이전 자료') ? base : `${base} (v4 이전 자료 · 이력 보존)`)
+    : (/Pre-v4 material/i.test(base) ? base : `${base} (Pre-v4 material · kept as history)`);
+};
 const titleById = new Map(raw.map.titles.map((t) => [t.id, t]));
 const districtRows = raw.map.titles.filter((t) => t.rank === 'duchy');
 const districtSlug = (t) => t.id.split(':').pop();
@@ -275,9 +295,10 @@ for (const L of [UI.en, UI.ko]) {
   // GDD
   raw.gddDocs.forEach((d) => {
     const content = (L === UI.ko ? d.body_ko_md : d.body_md).replace(/^#\s+.+\n+/, '');
-    write(`${L.prefix}gdd/${d.category_id}/${d.slug}/index.md`, page(g(d, 'title'), `# ${g(d, 'title')}\n\n${g(d, 'summary') ? `${g(d, 'summary')}\n\n` : ''}${body(content, L)}`, PRE_V4_GDD_SLUGS.has(d.slug) ? { search: false } : {}));
+    const titleText = gddDisplayTitle(d, L, g);
+    write(`${L.prefix}gdd/${d.category_id}/${d.slug}/index.md`, page(titleText, `# ${titleText}\n\n${g(d, 'summary') ? `${g(d, 'summary')}\n\n` : ''}${body(content, L)}`, PRE_V4_GDD_SLUGS.has(d.slug) ? { search: false } : {}));
   });
-  const gddGroups = raw.gddCats.map((c) => ({ text: g(c, 'label'), collapsed: true, items: raw.gddDocs.filter((d) => d.category_id === c.id).map((d) => ({ text: g(d, 'title'), link: P(`gdd/${d.category_id}/${d.slug}/`) })) })).filter((x) => x.items.length);
+  const gddGroups = raw.gddCats.map((c) => ({ text: g(c, 'label'), collapsed: true, items: raw.gddDocs.filter((d) => d.category_id === c.id).map((d) => ({ text: gddDisplayTitle(d, L, g), link: P(`gdd/${d.category_id}/${d.slug}/`) })) })).filter((x) => x.items.length);
   write(`${L.prefix}gdd/index.md`, page(L.gdd, `# ${L.gdd}\n\n${L.gddLead(raw.gddDocs.length)}\n\n${gddGroups.map((x) => `## ${x.text}\n\n${x.items.map((i) => `- [${i.text}](${i.link})`).join('\n')}\n`).join('\n')}`));
 
   // home (hero + feature cards); showcase links are real files outside VitePress, so they open as full page loads

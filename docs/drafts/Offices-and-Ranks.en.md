@@ -104,7 +104,7 @@ Apart from station rank, bodies that carry out particular work have their own ra
 | Officer corps | Government | Military ranks. The officer class exists only in the Government |
 | White Cross Corps | Government | Head of corps, first-aid worker, transport worker. A first-aid and transport body with no doctors |
 | Dongbangsa | Arc | The Arc's hereditary rifle guard. Its commander is Bae Ujin |
-| Arc priests | Arc | Who they are is undecided |
+| Arc officiants | Arc | Who they are is undecided |
 
 Why doctors and officers are found in only one faction each is undecided.
 

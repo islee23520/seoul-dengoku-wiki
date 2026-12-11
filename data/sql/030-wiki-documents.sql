@@ -593,7 +593,7 @@ At the opening in 2126, Seoul is divided among three factions. The fourteen dist
 
 **A. The Government**
 
-On paper the Government keeps the ministries of the three branches of the Republic of Korea and a multiparty system. In practice there are only two parties, the OMO Party and the Claw Party. At the top is the President, who serves for life. At the opening the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu is the leading candidate. The Government recognizes as citizens only the people entered in its own registers. It regards the land across the river as where barbarians live.
+On paper the Government keeps the ministries of the three branches of the Republic of Korea and a multiparty system. In practice there are only two parties: the ruling OMO Party, which holds the citizen ledger and to which the previous President belonged (led by Kim Yeongyu), and the opposition Claw Party (leader and members undetermined). At the top is the President, who serves for life. At the opening the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu, who inherited the leadership of the ruling OMO Party, is the sole and leading candidate. The Government recognizes as citizens only the people entered in its own registers. It regards the land across the river as where barbarians live.
 
 **B. The Free City**
 
@@ -718,7 +718,7 @@ The people known by name at the opening are listed below. English spellings foll
 
 **가. 정부**
 
-정부는 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지한다. 실제로는 OMO당(OMO Party)과 클로당(Claw Party) 두 당뿐이다. 최상단은 대통령(President)이며 종신이다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 김연규(Kim Yeongyu)가 유력 후보다. 정부는 자기 장부에 기록된 사람만 국민으로 인정한다. 강 건너는 야만인들 사는 데라고 생각한다.
+정부는 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지한다. 실제로는 전임 대통령이 속했던 장부를 쥔 집권당 OMO당(OMO Party, 당수 김연규)과 야당 클로당(Claw Party, 당수·당원 미정) 두 당뿐이다. 최상단은 대통령(President)이며 종신이다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 집권 OMO당의 당수 자리를 이어받은 김연규(Kim Yeongyu)가 단독이자 유력 후보다. 정부는 자기 장부에 기록된 사람만 국민으로 인정한다. 강 건너는 야만인들 사는 데라고 생각한다.
 
 **나. 자유도시**
 
@@ -2111,7 +2111,7 @@ The hostile human groups are not enemies from outside the three factions; they a
 | [G07 · Yongsan Raiders](/wiki/Hostile-Group-G07/) | Government | People who hold no station go after food. The Government wins, but badly wounded soldiers do not come back |
 | [G08 · Dongdaemun Raiders](/wiki/Hostile-Group-G08/) | Government | They take the emergency supplies of the doctorless White Cross |
 | [G09 · Sangam Deserters](/wiki/Hostile-Group-G09/) | Government | Soldiers who left the Government army. With no officers or doctors, what they hold can only shrink |
-| [G10 · Bogukmun group](/wiki/Hostile-Group-G10/) | Government (Bogukmun), Arc (Garak, Jamsil) | They go after grain and distributed seed. Only the Government holds the original seed stock |
+| [G10 · Bogukmun group](/wiki/Hostile-Group-G10/) | Government (Bogukmun), Free Cities (Garak, Jamsil) | They go after grain and distributed seed. Only the Government holds the original seed stock |
 | [G11 · Gangnam Stray Humanoids](/wiki/Hostile-Group-G11/) | Arc | Synthetics running on basic functions without a signature. Repairs need Government or Free City hands |
 | [G12 · Sinnae Deserters](/wiki/Hostile-Group-G12/) | Government | Soldiers who left the Government army. A faction that takes them keeps them at the very bottom |
 
@@ -2546,7 +2546,7 @@ The Sangam Deserters are soldiers who walked out of the Government army with rif
 
 ## G10 · Bogukmun group
 
-The Bogukmun group moves between Government ground (the Bukhansan Bogukmun shelter corridor) and Arc ground (the lower ration depots of Garak and Jamsil). It is made of people who crossed from the Government to Arc, lost what they held and their territory, and fell to the lowest class, together with people no station would take in. What it is after is grain sacks and bags of distributed seed.
+The Bogukmun group moves between Government ground (the Bukhansan Bogukmun shelter corridor) and Free City ground (the lower ration depots of Garak and Jamsil). It is made of people who crossed from the Government to the Free Cities, lost what they held and their territory, and fell to the lowest class, together with people no station would take in. What it is after is grain sacks and bags of distributed seed.
 
 - Dossier: [G10 · Bogukmun group](/wiki/Hostile-Group-G10/)
 
@@ -2556,7 +2556,7 @@ The Bogukmun group moves between Government ground (the Bukhansan Bogukmun shelt
 
 - Stage: 1
 - Trigger: On an early-summer night the group leader stands at the threshold of the Bukhansan Bogukmun shelter corridor, and the Government seed store is due to send seed bags out through that door. A ration worker stands before the door holding the issue list.
-- Actors: arc, government
+- Actors: free-city, government
 - Ecological mechanism: The Government corridor duty staff watch the lock of the iron door and the people on the stairs, and the seed-store duty staff watch the shelf of bags. When the list is handed over, the ration worker remains before the door and the attendants stand beside the bags at the threshold.
 - Choices: The corridor duty staff lock the iron door and the seed store keeps the bags on the upper shelf. / The duty staff open the iron door only in the morning and send out only the bags on the list. / Give the ration worker up outside the door and pay bags beyond the list as ransom.
 - Outcomes: If the iron door is locked, the bags are on the upper shelf and the leader stands outside the door. If it is opened only in the morning, only the listed bags are outside and the attendants stand beside them. If the worker is given up, the worker stands among the elite squad and bags beyond the list are stacked at the threshold.
@@ -2569,8 +2569,8 @@ The Bogukmun group moves between Government ground (the Bukhansan Bogukmun shelt
 
 - Stage: 2
 - Trigger: On a ration-day noon the waiting line before the door of the lower ration depot at Jamsil runs up the stairs. The scouts fill the front of the door and the elite squad stands on both sides of the leaf.
-- Actors: arc, government
-- Ecological mechanism: The Arc ration duty staff have only a rifle-level guard and cannot hold the door for long. As the group stands at the door, grain sacks inside dwindle.
+- Actors: free-city, government
+- Ecological mechanism: The Free City lower-depot ration duty staff have only a rifle guard without officers and cannot hold the door for long. As the group stands at the door, grain sacks inside dwindle.
 - Choices: The ration duty staff close the door and call on the Government corridor duty staff for help. / Bring part of the sacks out of the door and share them from the front of the waiting line. / Bargain over the sack count with the group leader and have the elite squad withdraw from the door.
 - Outcomes: If the door is closed, the line stands up the stairs and help comes one change of cycle later. If sacks are shared out, they empty at the front of the line and the elite squad remains beside the door. If bargained, the elite squad withdraws and the promised sacks are stacked before the door.
 - Moral cost: The day''s ration sacks dwindle and the waiting line runs up to the upper stairs. One team of the Government corridor duty staff spends the night on the stair outside the poorly drained stretch. People outside the vent stand in the rains without raincoats.
@@ -2582,11 +2582,11 @@ The Bogukmun group moves between Government ground (the Bukhansan Bogukmun shelt
 
 - Stage: 3
 - Trigger: While the sea wind comes into the corridor, the number on the outer stair grows and the attendants remain inside the corridor with firewood bundles. The group leader is at the threshold.
-- Actors: arc, government
+- Actors: free-city, government
 - Ecological mechanism: The scouts stand facing the leader. The ration worker stands before the door until the seed store hands over the issue list.
 - Choices: The corridor duty staff leave only the lamp of the outer stair lit and lock the inner iron door. / The seed store keeps seed bags on a different shelf from the ration sacks and stops lower-level issue. / The ration worker opens the morning door only after receiving the list and brings out the listed bags.
 - Outcomes: If only the outer lamp is lit, the scouts stand on the bright stair and the attendants at the inner threshold are on the dark side. If the bags are moved to another shelf, the seed bags are tied on the upper floor and the lower-floor sacks are before the scouts. If the door is opened after the list is received, only the listed bags are outside and the leader looks at the bags from the threshold.
-- Moral cost: On the dimmed stair the people waiting stand in the dark. When seed issue stops, the distributed bags due to Arc and the Free Cities are late. When bags go out only by the list, people not on the list are left outside.
+- Moral cost: On the dimmed stair the people waiting stand in the dark. When seed issue stops, the distributed bags due to the Free Cities are late. When bags go out only by the list, people not on the list are left outside.
 - Source dossier: G10
 
 <a id="Hostile-Ecology-Index-heading-0290"></a>
@@ -2825,7 +2825,7 @@ It reads lit lamps and the heat of a warmed maintenance hall as anomalies in the
 | [G07 · 용산 약탈단](/wiki/Hostile-Group-G07/) | 정부 | 역을 갖지 못한 사람들이 식량을 노린다. 정부는 이기지만 크게 다친 병사는 돌아오지 못한다 |
 | [G08 · 동대문 약탈단](/wiki/Hostile-Group-G08/) | 정부 | 의사 없는 흰십자단의 응급 물자를 빼 간다 |
 | [G09 · 상암 탈영병](/wiki/Hostile-Group-G09/) | 정부 | 정부 군을 떠난 병사들. 장교와 의사가 없어 가진 것이 줄어들 뿐이다 |
-| [G10 · 보국문 집단](/wiki/Hostile-Group-G10/) | 정부(보국문), 아크(가락·잠실) | 곡물과 분양 종자를 노린다. 원종 씨앗은 정부만 쥔다 |
+| [G10 · 보국문 집단](/wiki/Hostile-Group-G10/) | 정부(보국문), 자유도시(가락·잠실) | 곡물과 분양 종자를 노린다. 원종 씨앗은 정부만 쥔다 |
 | [G11 · 강남 이탈 인간형](/wiki/Hostile-Group-G11/) | 아크 | 서명 없이 기초 기능으로 움직이는 합성체. 수리는 정부나 자유도시의 손이 필요하다 |
 | [G12 · 신내 탈영병](/wiki/Hostile-Group-G12/) | 정부 | 정부 군을 떠난 병사들. 받아 간 세력은 최하층민으로 둔다 |
 
@@ -3260,7 +3260,7 @@ It reads lit lamps and the heat of a warmed maintenance hall as anomalies in the
 
 ## G10 · 보국문 집단
 
-보국문 집단은 정부 땅(북한산보국문 대피 회랑)과 아크 땅(가락·잠실 하층 배급고) 사이를 오가는 무리다. 정부에서 아크 쪽으로 넘어갔다가 가진 것과 영토를 잃고 최하층민이 된 사람들, 그리고 어느 역도 받아 주지 않은 사람들이 모였다. 노리는 것은 곡물 자루와 분양 종자 포대다.
+보국문 집단은 정부 땅(북한산보국문 대피 회랑)과 자유도시 땅(가락·잠실 하층 배급고) 사이를 오가는 무리다. 정부에서 자유도시 쪽으로 넘어갔다가 가진 것과 영토를 잃고 최하층민이 된 사람들, 그리고 어느 역도 받아 주지 않은 사람들이 모였다. 노리는 것은 곡물 자루와 분양 종자 포대다.
 
 - 도감: [G10 · 보국문 집단](/wiki/Hostile-Group-G10/)
 
@@ -3270,7 +3270,7 @@ It reads lit lamps and the heat of a warmed maintenance hall as anomalies in the
 
 - 단계: 1
 - 촉발: 초여름 밤 집단 인도자가 북한산보국문 대피 회랑 문턱에 서 있고, 정부 종자 창고가 종자 포대를 그 문으로 내보내게 되어 있다. 배급 담당자가 출고 목록을 들고 문 앞에 서 있다.
-- 관련 세력: arc, government
+- 관련 세력: free-city, government
 - 생태 기제: 정부 회랑 당직이 철문의 잠금과 계단의 인원을 보고 종자 창고 당직이 포대의 선반을 본다. 목록을 넘기면 배급 담당자가 문 앞에 남고 수행이 문턱의 포대 옆에 선다.
 - 선택지: 회랑 당직이 철문을 잠그고 종자 창고가 포대를 윗층 선반에 둔다. / 당직이 오전에만 철문을 열고 목록에 적힌 포대만 문 밖으로 낸다. / 배급 담당자를 문 밖으로 내어 주고 목록 밖 포대를 몸값으로 낸다.
 - 결과: 철문을 잠그면 포대는 윗층 선반에 있고 인도자는 문 밖에 서 있다. 오전만 열면 목록의 포대만 문 밖에 있고 수행이 그 포대 옆에 선다. 담당자를 내어 주면 담당자는 정예조 사이에 서 있고 목록 밖 포대가 문턱에 쌓인다.
@@ -3283,8 +3283,8 @@ It reads lit lamps and the heat of a warmed maintenance hall as anomalies in the
 
 - 단계: 2
 - 촉발: 배급일 낮 잠실 하층 배급고 문 앞에 대기 줄이 계단 위까지 이어져 있다. 척후조가 문 앞을 채우고 정예조가 문짝 양쪽에 서 있다.
-- 관련 세력: arc, government
-- 생태 기제: 아크 배급 당직은 소총 수준의 방위뿐이어서 문을 오래 지키지 못한다. 집단이 문 앞에 서는 만큼 곡물 자루가 안쪽에서 줄어든다.
+- 관련 세력: free-city, government
+- 생태 기제: 자유도시 하층 배급 당직은 장교 없는 소총 경비뿐이어서 문을 오래 지키지 못한다. 집단이 문 앞에 서는 만큼 곡물 자루가 안쪽에서 줄어든다.
 - 선택지: 배급 당직이 문을 닫고 정부 쪽 회랑 당직에게 지원을 요청한다. / 자루 일부를 문 밖으로 내어 대기 줄의 앞쪽부터 나눈다. / 집단 인도자와 자루 수를 흥정해 정예조를 문에서 물린다.
 - 결과: 문을 닫으면 줄이 계단 위에 서 있고 지원은 한 교체 주기 뒤에 온다. 나누어 내면 자루는 줄 앞쪽에서 비고 정예조는 문 옆에 남는다. 흥정하면 정예조는 물러서고 약속한 자루가 문 앞에 쌓인다.
 - 도덕 비용: 당일 배급 자루가 줄고 대기 줄이 윗층 계단까지 이어진다. 정부 회랑 당직 한 조가 배수 불량 구간 밖 계단에서 밤을 샌다. 환기구 밖 인원이 우의 없이 장마 속에 서 있다.
@@ -3296,11 +3296,11 @@ It reads lit lamps and the heat of a warmed maintenance hall as anomalies in the
 
 - 단계: 3
 - 촉발: 바닷바람이 회랑으로 들어오는 동안 외곽 계단의 인원이 늘고 회랑 안쪽에는 수행이 땔감 묶음을 들고 남는다. 집단 인도자는 문턱에 있다.
-- 관련 세력: arc, government
+- 관련 세력: free-city, government
 - 생태 기제: 척후조는 인도자 쪽을 향해 선다. 배급 담당자는 종자 창고가 출고 목록을 넘기기 전까지 문 앞에 서 있다.
 - 선택지: 회랑 당직이 외곽 계단의 등만 켜 두고 안쪽 철문을 잠근다. / 종자 창고가 종자 포대를 배급 자루와 다른 선반에 두고 하층 출고를 멈춘다. / 배급 담당자가 목록을 받은 뒤에만 오전 문을 열고 목록의 포대를 낸다.
 - 결과: 외곽 등만 켜면 척후조는 밝은 계단에 서고 안쪽 문턱의 수행이 어두운 쪽에 있다. 포대를 다른 선반에 두면 종자 포대가 윗층에 묶이고 아래층 자루가 척후조 앞에 있다. 목록을 받은 뒤 문을 열면 적힌 포대만 문 밖에 있고 인도자는 문턱에서 포대 쪽을 본다.
-- 도덕 비용: 불을 줄인 계단에서 대기 인원은 어둠 속에 서 있다. 종자 출고를 멈추면 아크와 자유도시가 받을 분양 포대가 늦어진다. 목록대로만 내면 목록 밖 사람은 문 밖에 남는다.
+- 도덕 비용: 불을 줄인 계단에서 대기 인원은 어둠 속에 서 있다. 종자 출고를 멈추면 자유도시가 받을 분양 포대가 늦어진다. 목록대로만 내면 목록 밖 사람은 문 밖에 남는다.
 - 원본 항목: G10
 
 <a id="Hostile-Ecology-Index-heading-0290"></a>
@@ -6361,7 +6361,7 @@ INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, bo
 
 ## Relation to the Three Factions
 
-The Bogukmun group moves between Government ground (the Bukhansan Bogukmun shelter corridor) and Arc ground (the lower ration depots of Garak and Jamsil). It is made of people who crossed from the Government to Arc, lost what they held and their territory, and fell to the lowest class, together with people no station would take in. What it is after is grain sacks and bags of distributed seed. Only the Government holds the original seed; seed anywhere else was only passed on from the Government stock. So a bag of seed is worth more than the same weight of grain, and for a faction like the Free Cities, whose weapons are people and food, it is the supply that fixes the conscription ceiling. The group does not only steal bags: it seizes ration workers and takes seed as ransom. The lower ration depots of Garak and Jamsil where the group stands are Arc ground. Arc keeps only a rifle-level minimum guard and cannot hold the depot doors for long. The lines of cost are set out in [The Cost Structure of the Three Factions](/wiki/Cost-Structure/).
+The Bogukmun group moves between Government ground (the Bukhansan Bogukmun shelter corridor) and Free City ground (the lower ration depots of Garak and Jamsil). It is made of people who crossed from the Government to the Free Cities, lost what they held and their territory, and fell to the lowest class, together with people no station would take in. What it is after is grain sacks and bags of distributed seed. Only the Government holds the original seed; seed anywhere else was only passed on from the Government stock. So a bag of seed is worth more than the same weight of grain, and for a faction like the Free Cities, whose weapons are people and food, it is the supply that fixes the conscription ceiling. The group does not only steal bags: it seizes ration workers and takes seed as ransom. The lower ration depots of Garak and Jamsil where the group stands are Free City ground. The Free City lower depots keep only a rifle guard without officers and cannot hold the depot doors for long. The lines of cost are set out in [The Cost Structure of the Three Factions](/wiki/Cost-Structure/).
 
 <a id="Hostile-Group-G10-heading-0003"></a>
 
@@ -6486,7 +6486,7 @@ On a day when the corridor is dry, the floor of the drain shows and the marker c
 
 - Stage: 1
 - Trigger: On an early-summer night the group leader stands at the threshold of the Bukhansan Bogukmun shelter corridor, and the Government seed store is due to send seed bags out through that door. A ration worker stands before the door holding the issue list.
-- Actors: arc, government
+- Actors: free-city, government
 - Ecological mechanism: The Government corridor duty staff watch the lock of the iron door and the people on the stairs, and the seed-store duty staff watch the shelf of bags. When the list is handed over, the ration worker remains before the door and the attendants stand beside the bags at the threshold.
 - Choices: The corridor duty staff lock the iron door and the seed store keeps the bags on the upper shelf. / The duty staff open the iron door only in the morning and send out only the bags on the list. / Give the ration worker up outside the door and pay bags beyond the list as ransom.
 - Outcomes: If the iron door is locked, the bags are on the upper shelf and the leader stands outside the door. If it is opened only in the morning, only the listed bags are outside and the attendants stand beside them. If the worker is given up, the worker stands among the elite squad and bags beyond the list are stacked at the threshold.
@@ -6499,8 +6499,8 @@ On a day when the corridor is dry, the floor of the drain shows and the marker c
 
 - Stage: 2
 - Trigger: On a ration-day noon the waiting line before the door of the lower ration depot at Jamsil runs up the stairs. The scouts fill the front of the door and the elite squad stands on both sides of the leaf.
-- Actors: arc, government
-- Ecological mechanism: The Arc ration duty staff have only a rifle-level guard and cannot hold the door for long. As the group stands at the door, grain sacks inside dwindle.
+- Actors: free-city, government
+- Ecological mechanism: The Free City lower-depot ration duty staff have only a rifle guard without officers and cannot hold the door for long. As the group stands at the door, grain sacks inside dwindle.
 - Choices: The ration duty staff close the door and call on the Government corridor duty staff for help. / Bring part of the sacks out of the door and share them from the front of the waiting line. / Bargain over the sack count with the group leader and have the elite squad withdraw from the door.
 - Outcomes: If the door is closed, the line stands up the stairs and help comes one change of cycle later. If sacks are shared out, they empty at the front of the line and the elite squad remains beside the door. If bargained, the elite squad withdraws and the promised sacks are stacked before the door.
 - Moral cost: The day''s ration sacks dwindle and the waiting line runs up to the upper stairs. One team of the Government corridor duty staff spends the night on the stair outside the poorly drained stretch. People outside the vent stand in the rains without raincoats.
@@ -6512,11 +6512,11 @@ On a day when the corridor is dry, the floor of the drain shows and the marker c
 
 - Stage: 3
 - Trigger: While the sea wind comes into the corridor, the number on the outer stair grows and the attendants remain inside the corridor with firewood bundles. The group leader is at the threshold.
-- Actors: arc, government
+- Actors: free-city, government
 - Ecological mechanism: The scouts stand facing the leader. The ration worker stands before the door until the seed store hands over the issue list.
 - Choices: The corridor duty staff leave only the lamp of the outer stair lit and lock the inner iron door. / The seed store keeps seed bags on a different shelf from the ration sacks and stops lower-level issue. / The ration worker opens the morning door only after receiving the list and brings out the listed bags.
 - Outcomes: If only the outer lamp is lit, the scouts stand on the bright stair and the attendants at the inner threshold are on the dark side. If the bags are moved to another shelf, the seed bags are tied on the upper floor and the lower-floor sacks are before the scouts. If the door is opened after the list is received, only the listed bags are outside and the leader looks at the bags from the threshold.
-- Moral cost: On the dimmed stair the people waiting stand in the dark. When seed issue stops, the distributed bags due to Arc and the Free Cities are late. When bags go out only by the list, people not on the list are left outside.
+- Moral cost: On the dimmed stair the people waiting stand in the dark. When seed issue stops, the distributed bags due to the Free Cities are late. When bags go out only by the list, people not on the list are left outside.
 - Source dossier: G10
 ', '
 <a id="Hostile-Group-G10-heading-0001"></a>
@@ -6525,7 +6525,7 @@ On a day when the corridor is dry, the floor of the drain shows and the marker c
 
 ## 세 세력과의 관계
 
-보국문 집단은 정부 땅(북한산보국문 대피 회랑)과 아크 땅(가락·잠실 하층 배급고) 사이를 오가는 무리다. 정부에서 아크 쪽으로 넘어갔다가 가진 것과 영토를 잃고 최하층민이 된 사람들, 그리고 어느 역도 받아 주지 않은 사람들이 모였다. 노리는 것은 곡물 자루와 분양 종자 포대다. 원종 씨앗은 정부만 쥐고 있고, 다른 곳의 종자는 정부 원종에서 나눠 받은 것뿐이다. 그래서 종자 포대는 같은 무게의 곡물보다 값이 크고, 자유도시처럼 사람과 식량이 무기인 세력에게는 징병 상한을 정하는 물자다. 집단은 포대만 훔치지 않고 배급 담당자를 붙잡아 몸값으로 종자를 받는다. 집단이 서는 가락·잠실 하층 배급고는 아크 땅이다. 아크는 소총 수준의 최소 방위만 하므로 배급고 문을 오래 지키지 못한다. 비용의 갈래는 [세 세력의 비용 구조](/wiki/Cost-Structure/)에 있다.
+보국문 집단은 정부 땅(북한산보국문 대피 회랑)과 자유도시 땅(가락·잠실 하층 배급고) 사이를 오가는 무리다. 정부에서 자유도시 쪽으로 넘어갔다가 가진 것과 영토를 잃고 최하층민이 된 사람들, 그리고 어느 역도 받아 주지 않은 사람들이 모였다. 노리는 것은 곡물 자루와 분양 종자 포대다. 원종 씨앗은 정부만 쥐고 있고, 다른 곳의 종자는 정부 원종에서 나눠 받은 것뿐이다. 그래서 종자 포대는 같은 무게의 곡물보다 값이 크고, 자유도시처럼 사람과 식량이 무기인 세력에게는 징병 상한을 정하는 물자다. 집단은 포대만 훔치지 않고 배급 담당자를 붙잡아 몸값으로 종자를 받는다. 집단이 서는 가락·잠실 하층 배급고는 자유도시 땅이다. 자유도시 하층 배급고는 장교 없는 소총 경비만 두므로 배급고 문을 오래 지키지 못한다. 비용의 갈래는 [세 세력의 비용 구조](/wiki/Cost-Structure/)에 있다.
 
 <a id="Hostile-Group-G10-heading-0003"></a>
 
@@ -6650,7 +6650,7 @@ On a day when the corridor is dry, the floor of the drain shows and the marker c
 
 - 단계: 1
 - 촉발: 초여름 밤 집단 인도자가 북한산보국문 대피 회랑 문턱에 서 있고, 정부 종자 창고가 종자 포대를 그 문으로 내보내게 되어 있다. 배급 담당자가 출고 목록을 들고 문 앞에 서 있다.
-- 관련 세력: arc, government
+- 관련 세력: free-city, government
 - 생태 기제: 정부 회랑 당직이 철문의 잠금과 계단의 인원을 보고 종자 창고 당직이 포대의 선반을 본다. 목록을 넘기면 배급 담당자가 문 앞에 남고 수행이 문턱의 포대 옆에 선다.
 - 선택지: 회랑 당직이 철문을 잠그고 종자 창고가 포대를 윗층 선반에 둔다. / 당직이 오전에만 철문을 열고 목록에 적힌 포대만 문 밖으로 낸다. / 배급 담당자를 문 밖으로 내어 주고 목록 밖 포대를 몸값으로 낸다.
 - 결과: 철문을 잠그면 포대는 윗층 선반에 있고 인도자는 문 밖에 서 있다. 오전만 열면 목록의 포대만 문 밖에 있고 수행이 그 포대 옆에 선다. 담당자를 내어 주면 담당자는 정예조 사이에 서 있고 목록 밖 포대가 문턱에 쌓인다.
@@ -6663,8 +6663,8 @@ On a day when the corridor is dry, the floor of the drain shows and the marker c
 
 - 단계: 2
 - 촉발: 배급일 낮 잠실 하층 배급고 문 앞에 대기 줄이 계단 위까지 이어져 있다. 척후조가 문 앞을 채우고 정예조가 문짝 양쪽에 서 있다.
-- 관련 세력: arc, government
-- 생태 기제: 아크 배급 당직은 소총 수준의 방위뿐이어서 문을 오래 지키지 못한다. 집단이 문 앞에 서는 만큼 곡물 자루가 안쪽에서 줄어든다.
+- 관련 세력: free-city, government
+- 생태 기제: 자유도시 하층 배급 당직은 장교 없는 소총 경비뿐이어서 문을 오래 지키지 못한다. 집단이 문 앞에 서는 만큼 곡물 자루가 안쪽에서 줄어든다.
 - 선택지: 배급 당직이 문을 닫고 정부 쪽 회랑 당직에게 지원을 요청한다. / 자루 일부를 문 밖으로 내어 대기 줄의 앞쪽부터 나눈다. / 집단 인도자와 자루 수를 흥정해 정예조를 문에서 물린다.
 - 결과: 문을 닫으면 줄이 계단 위에 서 있고 지원은 한 교체 주기 뒤에 온다. 나누어 내면 자루는 줄 앞쪽에서 비고 정예조는 문 옆에 남는다. 흥정하면 정예조는 물러서고 약속한 자루가 문 앞에 쌓인다.
 - 도덕 비용: 당일 배급 자루가 줄고 대기 줄이 윗층 계단까지 이어진다. 정부 회랑 당직 한 조가 배수 불량 구간 밖 계단에서 밤을 샌다. 환기구 밖 인원이 우의 없이 장마 속에 서 있다.
@@ -6676,11 +6676,11 @@ On a day when the corridor is dry, the floor of the drain shows and the marker c
 
 - 단계: 3
 - 촉발: 바닷바람이 회랑으로 들어오는 동안 외곽 계단의 인원이 늘고 회랑 안쪽에는 수행이 땔감 묶음을 들고 남는다. 집단 인도자는 문턱에 있다.
-- 관련 세력: arc, government
+- 관련 세력: free-city, government
 - 생태 기제: 척후조는 인도자 쪽을 향해 선다. 배급 담당자는 종자 창고가 출고 목록을 넘기기 전까지 문 앞에 서 있다.
 - 선택지: 회랑 당직이 외곽 계단의 등만 켜 두고 안쪽 철문을 잠근다. / 종자 창고가 종자 포대를 배급 자루와 다른 선반에 두고 하층 출고를 멈춘다. / 배급 담당자가 목록을 받은 뒤에만 오전 문을 열고 목록의 포대를 낸다.
 - 결과: 외곽 등만 켜면 척후조는 밝은 계단에 서고 안쪽 문턱의 수행이 어두운 쪽에 있다. 포대를 다른 선반에 두면 종자 포대가 윗층에 묶이고 아래층 자루가 척후조 앞에 있다. 목록을 받은 뒤 문을 열면 적힌 포대만 문 밖에 있고 인도자는 문턱에서 포대 쪽을 본다.
-- 도덕 비용: 불을 줄인 계단에서 대기 인원은 어둠 속에 서 있다. 종자 출고를 멈추면 아크와 자유도시가 받을 분양 포대가 늦어진다. 목록대로만 내면 목록 밖 사람은 문 밖에 남는다.
+- 도덕 비용: 불을 줄인 계단에서 대기 인원은 어둠 속에 서 있다. 종자 출고를 멈추면 자유도시가 받을 분양 포대가 늦어진다. 목록대로만 내면 목록 밖 사람은 문 밖에 남는다.
 - 원본 항목: G10
 ');
 INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, body_ko_md) VALUES ('Hostile-Group-G11', 'G11 · Gangnam Stray Humanoids', 'G11 · 강남 이탈 인간형', 'bestiary', 11, '
@@ -20034,7 +20034,7 @@ Apart from station rank, bodies that carry out particular work have their own ra
 | Officer corps | Government | Military ranks. The officer class exists only in the Government |
 | White Cross Corps | Government | Head of corps, first-aid worker, transport worker. A first-aid and transport body with no doctors |
 | Dongbangsa | Arc | The Arc''s hereditary rifle guard. Its commander is Bae Ujin |
-| Arc priests | Arc | Who they are is undecided |
+| Arc officiants | Arc | Who they are is undecided |
 
 Why doctors and officers are found in only one faction each is undecided.
 
@@ -20512,7 +20512,7 @@ The Gangnam shelters lived behind shut doors for decades because they feared the
 
 ## The Three Factions
 
-- **Government**: the fourteen districts north of the Han. On paper it keeps ministries for the three branches and a multiparty system, but in practice there are only two parties, the OMO Party and the Claw Party. The presidency is for life; at the opening it is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu is the leading candidate, with Stationmasters, Division Chiefs, Bureau Chiefs and Commissioners below. It counts as citizens only the people on its own ledger. It thinks of the far bank as the place where barbarians live.
+- **Government**: the fourteen districts north of the Han. On paper it keeps ministries for the three branches and a multiparty system, but in practice there are only two parties: the ruling OMO Party, which holds the citizen ledger and to which the previous President belonged, and the opposition Claw Party. The presidency is for life; at the opening it is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu, leader of the ruling OMO Party, is the sole and leading candidate, with Stationmasters, Division Chiefs, Bureau Chiefs and Commissioners below. It counts as citizens only the people on its own ledger. It thinks of the far bank as the place where barbarians live.
 - **Free City**: ten districts south of the Han River. It isn''t one power but a set of independent cities, each standing on its own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. Its weapons are people and food, and its doctors let it hold out longest. There''s no name for them as a whole. Its ranks are Stationmaster, Division Chief, Guild Master and Director, and at the top is the Chair of the Board, I Ilseop. He is heir of a medical house of neural-link medicine, and people want that house to lead them.
 - **Arc**: Gangnam-gu. It split off from the Free City. Go Ye-jin, a former engineer, is its Hierophant, and the faithful call her the Messiah. Its ranks are Stationmaster, Division Chief, Bishop and Cardinal. The faithful replace parts of their bodies with machines, and this is called baptism. In the Arc, faith is counted by the number of implanted parts. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor.
 
@@ -20574,7 +20574,7 @@ AI가 직접 죽인 사람은 없다. 사람들은 추위를 피해 지하철역
 
 ## 세 세력
 
-- **정부**: 한강 북쪽 14구. 서류상으로는 삼권 부처와 다당제를 두지만 실제로는 OMO당과 클로당 두 당뿐이다. 최상단은 종신 대통령직이며 개막 시점에 공석이다(개막 첫날 대통령 윤서린이 죽었다). 김연규가 유력 후보이고, 그 아래 역장, 본부장, 국장, 청장이 있다. 자기 장부에 오른 사람만 국민으로 친다. 강 건너는 야만인들이 사는 곳이라고 여긴다.
+- **정부**: 한강 북쪽 14구. 서류상으로는 삼권 부처와 다당제를 두지만 실제로는 전임 대통령이 속했던 장부를 쥔 집권당 OMO당과 야당 클로당 두 당뿐이다. 최상단은 종신 대통령직이며 개막 시점에 공석이다(개막 첫날 대통령 윤서린이 죽었다). 집권 OMO당 당수 김연규가 단독이자 유력 후보이고, 그 아래 역장, 본부장, 국장, 청장이 있다. 자기 장부에 오른 사람만 국민으로 친다. 강 건너는 야만인들이 사는 곳이라고 여긴다.
 - **자유도시**: 한강 이남 10구. 하나의 권력이 아니라 도시마다 따로 선 독립 도시들이고, 지배를 거부하는 것을 자유로 여긴다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다. 묶어 부르는 이름은 없다. 계급은 역장, 본부장, 조합장, 이사이고, 최상단은 이사회장 이일섭이다. 이일섭은 신경 연결 의술 의료 가문의 후계자이고, 사람들은 그 가문이 이끌어 주기를 바란다.
 - **아크**: 강남구. 자유도시에서 갈라져 나왔다. 엔지니어 출신 고예진이 교주이고, 신도들은 그를 메시아라고 부른다. 계급은 역장, 본부장, 주교, 추기경이다. 신도는 몸의 부위를 기계로 바꾸며, 이것을 세례라고 한다. 아크에서는 신앙을 이식한 부위 수로 센다. 아크가 붙이는 기계 몸은 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다.
 
@@ -23423,7 +23423,7 @@ The rules for each title are covered in [Offices and Ranks](/wiki/Offices-and-Ra
 
 The Government holds the 14 districts north of the Han River and 153 stations. Of the three factions it has the most land and the most people. At the opening the presidency is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu (K1007) is the leading candidate. Below the President come commissioners, bureau chiefs, division chiefs, and stationmasters.
 
-- **A country on paper.** On paper, the Government keeps the ministries and elections of the Republic of Korea. The northern Government still holds elections. Every time, the same answer comes out. The real order of rank is set not by the paperwork but by the number of stationmasters a person commands.
+- **A country on paper.** On paper, the Government keeps the ministries and multiparty elections of the Republic of Korea, though in practice there are only two parties: the OMO Party (the ruling party that holds the citizen register, to which the previous President belonged; led by Kim Yeongyu) and the Claw Party (the opposition party; leader and members undetermined). The northern Government still holds elections. Every time, the same answer comes out. The real order of rank is set not by the paperwork but by the number of stationmasters a person commands.
 - **The register.** The Government recognizes as citizens only the people written in its own register. Scarcity made children take up their parents'' work, and that produced a hardened vertical hierarchy.
 - **The strongest in a fight.** The officer class, heavy weapons, and tanks are in the Government. That makes it the strongest in a head-on battle. The Government also holds the original seed stock.
 - **Wounded who never come back.** The Government holds several large university hospital buildings but has no medical technicians. It can only give first aid, so the badly wounded do not return to the line. The White Cross Corps is the first-aid and transport body left in the Government, and it has no doctors.
@@ -23456,7 +23456,7 @@ The Arc holds Gangnam-gu and 24 stations. It originally split off from the Free 
 - **The power of software.** The Arc holds a monopoly on ancient data-center software. It has no material base such as factories, heavy weapons, or hospitals, and it is armed only at the rifle level. The Arc''s weapon is the power to switch other people''s hardware on and off. Every time it uses that power, the other side suspects a backdoor.
 - **The Dongbangsa.** The Dongbangsa is the Arc''s hereditary rifle guard. Its commander is Bae Ujin.
 - **Close aide.** Go Ye-jin''s close aide is Ji Yeon-hui (K1017).
-- **Priests.** Who the Arc''s priests are is undecided.
+- **Officiants.** Who the Arc''s officiants are is undecided.
 
 The Arc does not draw a fortified line above ground. It defends itself by sealing its deep levels. Suseo (three lines) is the Arc station with the most lines.
 
@@ -23609,7 +23609,7 @@ The strength of the three factions is not settled. How many stations each holds,
 
 정부는 한강 북쪽 14구와 153개 역을 쥔다. 세 세력 가운데 땅과 사람이 가장 많다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 김연규(K1007)가 유력 후보다. 대통령 아래로 청장, 국장, 본부장, 역장이 이어진다.
 
-- **서류 위의 나라.** 정부는 서류상 대한민국의 부처와 선거를 그대로 유지한다. 강북 정부는 지금도 선거를 한다. 매번 같은 답이 나온다. 실제 서열은 장부가 아니라 거느린 역장의 수로 정해진다.
+- **서류 위의 나라.** 정부는 서류상 대한민국의 부처와 다당제 선거를 그대로 유지하지만 실제로는 OMO당(전임 대통령이 속했던 장부를 쥔 집권당, 당수 김연규)과 클로당(야당, 당수·당원 미정) 두 당뿐이다. 강북 정부는 지금도 선거를 한다. 매번 같은 답이 나온다. 실제 서열은 장부가 아니라 거느린 역장의 수로 정해진다.
 - **명부.** 정부는 자기 명부에 오른 사람만 국민으로 인정한다. 결핍 때문에 자식이 부모의 일을 이어 하게 됐고, 그래서 굳은 수직 계층이 생겼다.
 - **싸움에 강한 세력.** 장교층과 중화기와 전차가 정부에 있다. 그래서 정면 전투에 가장 강하다. 원종 씨앗도 정부가 쥔다.
 - **돌아오지 못하는 부상병.** 정부는 대형 대학병원 건물을 여러 곳 쥐고 있지만 의료기술자가 없다. 응급 처치까지만 하므로 중상자는 돌아오지 못한다. 흰십자단은 정부에 남은 응급 처치·이송 조직이고, 의사가 없다.
@@ -28265,7 +28265,7 @@ The setting is Seoul in the winter of 2126. About a hundred years ago, around 20
 
 Seoul has only three political powers. The details are in [The Three Factions of Seoul](/wiki/Sixteen-States/) and [Characters, Factions, and Trades](/wiki/Characters-Factions-and-Professions/).
 
-- **Government**: the 14 districts north of the Han River. On paper it keeps the ministries of the three branches and a multi-party system, but in practice there are only two parties, the OMO Party and the Claw Party. The Government recognizes as citizens only the people recorded in its own ledgers. At the opening its presidency is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu is the leading candidate.
+- **Government**: the 14 districts north of the Han River. On paper it keeps the ministries of the three branches and a multi-party system, but in practice there are only two parties: the ruling OMO Party, which holds the citizen ledger and to which the previous President belonged, and the opposition Claw Party. The Government recognizes as citizens only the people recorded in its own ledgers. At the opening its presidency is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu, leader of the ruling OMO Party, is the sole and leading candidate.
 - **Free City**: the 10 districts south of the Han River. Independent cities standing on their own, holding that refusing to be ruled is freedom. There is no name for them taken together. The Chair of the Board is I Ilseop. Most residents are skilled hands who live by their work. Nearly all of Seoul''s doctors and neural-link surgeons are in the Free City. The Free City''s weapons are people and food, and its doctors let it hold out longest.
 - **Arc**: Gangnam-gu. It split off from the Free City and is led by the Hierophant, Go Ye-jin, a former engineer.
 
@@ -28362,7 +28362,7 @@ Look up characters on the [People](/wiki/people/) page. The additional people ta
 
 서울의 정치 세력은 셋뿐이다. 자세한 내용은 [서울의 세 세력](/wiki/Sixteen-States/)과 [인물·세력·생업](/wiki/Characters-Factions-and-Professions/)에 있다.
 
-- **정부**(Government): 한강 북쪽 14구. 서류상 삼권 부처와 다당제를 유지하지만 실제로는 OMO당과 클로당 두 당뿐이다. 정부는 자기 장부에 기록된 사람만 국민으로 인정한다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 김연규가 유력 후보다.
+- **정부**(Government): 한강 북쪽 14구. 서류상 삼권 부처와 다당제를 유지하지만 실제로는 전임 대통령이 속했던 장부를 쥔 집권당 OMO당과 야당 클로당 두 당뿐이다. 정부는 자기 장부에 기록된 사람만 국민으로 인정한다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 집권 OMO당 당수 김연규가 단독이자 유력 후보다.
 - **자유도시**(Free City): 한강 이남 10구. 각자 선 독립 도시들이며, 지배를 거부하는 것을 자유로 여긴다. 묶어 부르는 이름은 없다. 이사회장은 이일섭이다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다.
 - **아크**(Arc): 강남구. 자유도시에서 갈라져 나왔고, 엔지니어 출신 교주 고예진이 이끈다.
 
@@ -29562,7 +29562,7 @@ There is no rock-paper-scissors loop. The top of the ladder (artillery, air defe
 
 | Resource | Government | Free Cities | Arc |
 |---|---|---|---|
-| Food | Stable thanks to the original seed stock | Uses the most (people are the weapon). Capped without seed | Little (few people) |
+| Food | Heavy pressure on reserves from the largest population (holds original seed stock in vaults, lacks winter farming tech) | Produces and uses the most (people are the weapon). Capped by seed degeneration without original seed | Little (few people) |
 | Ammunition and fuel | Self-supplied from depots. Tanks eat fuel | Draws down CDC stockpiles | Almost none |
 | Medicine and medical care | First-aid kits only | Doctors turn medicine into people | Mechanical bodies are maintained with power |
 | License | Needed for every L4 precision weapon | Medical robots, drone swarms | Lends it out (leverage) |
@@ -29913,7 +29913,7 @@ Check: in the existing example where the Government wins 154 to 141 over the Fre
 
 | 자원 | 정부 | 자유도시 | 아크 |
 |---|---|---|---|
-| 식량 | 원종 씨앗으로 안정 | 가장 많이 쓴다(사람이 무기). 씨앗이 없으면 상한이 걸린다 | 적다(사람이 적다) |
+| 식량 | 인구가 가장 많아 비축 압박이 크다(원종 씨앗은 금고에 있고 겨울 경작 기술이 없다) | 가장 많이 만들고 쓴다(사람이 무기). 원종 씨앗이 없으면 퇴화로 상한이 걸린다 | 적다(사람이 적다) |
 | 탄약·연료 | 정비창에서 자급. 전차가 연료를 먹는다 | 수방사 비축분을 쓰는 소모형 | 거의 없다 |
 | 의약품·의료 | 응급 키트뿐 | 의사가 약품을 사람으로 바꾼다 | 기계신체 정비는 전력으로 한다 |
 | 라이선스 | L4 정밀 화기마다 든다 | 의료로봇, 군집 드론 | 내준다(지렛대) |

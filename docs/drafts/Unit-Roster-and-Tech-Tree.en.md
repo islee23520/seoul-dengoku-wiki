@@ -310,7 +310,7 @@ There is no rock-paper-scissors loop. The top of the ladder (artillery, air defe
 
 | Resource | Government | Free Cities | Arc |
 |---|---|---|---|
-| Food | Stable thanks to the original seed stock | Uses the most (people are the weapon). Capped without seed | Little (few people) |
+| Food | Heavy pressure on reserves from the largest population (holds original seed stock in vaults, lacks winter farming tech) | Produces and uses the most (people are the weapon). Capped by seed degeneration without original seed | Little (few people) |
 | Ammunition and fuel | Self-supplied from depots. Tanks eat fuel | Draws down CDC stockpiles | Almost none |
 | Medicine and medical care | First-aid kits only | Doctors turn medicine into people | Mechanical bodies are maintained with power |
 | License | Needed for every L4 precision weapon | Medical robots, drone swarms | Lends it out (leverage) |

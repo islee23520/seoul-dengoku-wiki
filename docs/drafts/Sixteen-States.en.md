@@ -43,7 +43,7 @@ The rules for each title are covered in [Offices and Ranks](/wiki/Offices-and-Ra
 
 The Government holds the 14 districts north of the Han River and 153 stations. Of the three factions it has the most land and the most people. At the opening the presidency is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu (K1007) is the leading candidate. Below the President come commissioners, bureau chiefs, division chiefs, and stationmasters.
 
-- **A country on paper.** On paper, the Government keeps the ministries and elections of the Republic of Korea. The northern Government still holds elections. Every time, the same answer comes out. The real order of rank is set not by the paperwork but by the number of stationmasters a person commands.
+- **A country on paper.** On paper, the Government keeps the ministries and multiparty elections of the Republic of Korea, though in practice there are only two parties: the OMO Party (the ruling party that holds the citizen register, to which the previous President belonged; led by Kim Yeongyu) and the Claw Party (the opposition party; leader and members undetermined). The northern Government still holds elections. Every time, the same answer comes out. The real order of rank is set not by the paperwork but by the number of stationmasters a person commands.
 - **The register.** The Government recognizes as citizens only the people written in its own register. Scarcity made children take up their parents' work, and that produced a hardened vertical hierarchy.
 - **The strongest in a fight.** The officer class, heavy weapons, and tanks are in the Government. That makes it the strongest in a head-on battle. The Government also holds the original seed stock.
 - **Wounded who never come back.** The Government holds several large university hospital buildings but has no medical technicians. It can only give first aid, so the badly wounded do not return to the line. The White Cross Corps is the first-aid and transport body left in the Government, and it has no doctors.
@@ -76,7 +76,7 @@ The Arc holds Gangnam-gu and 24 stations. It originally split off from the Free 
 - **The power of software.** The Arc holds a monopoly on ancient data-center software. It has no material base such as factories, heavy weapons, or hospitals, and it is armed only at the rifle level. The Arc's weapon is the power to switch other people's hardware on and off. Every time it uses that power, the other side suspects a backdoor.
 - **The Dongbangsa.** The Dongbangsa is the Arc's hereditary rifle guard. Its commander is Bae Ujin.
 - **Close aide.** Go Ye-jin's close aide is Ji Yeon-hui (K1017).
-- **Priests.** Who the Arc's priests are is undecided.
+- **Officiants.** Who the Arc's officiants are is undecided.
 
 The Arc does not draw a fortified line above ground. It defends itself by sealing its deep levels. Suseo (three lines) is the Arc station with the most lines.
 
