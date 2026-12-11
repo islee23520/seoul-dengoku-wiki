@@ -87,7 +87,7 @@
   },
   {
    "id": "S03",
-   "faction": "arc",
+   "faction": "free-city",
    "wikiStateRow": {
     "table": "wiki_state",
     "slug": "s03",
@@ -106,7 +106,7 @@
     "table": "CANON-BIBLE 2.4",
     "row": 22,
     "district_ko": "서초구",
-    "faction": "arc"
+    "faction": "free-city"
    }
   },
   {
@@ -135,7 +135,7 @@
   },
   {
    "id": "S05",
-   "faction": "arc",
+   "faction": "free-city",
    "wikiStateRow": {
     "table": "wiki_state",
     "slug": "s05",
@@ -154,7 +154,7 @@
     "table": "CANON-BIBLE 2.4",
     "row": 25,
     "district_ko": "강동구",
-    "faction": "arc"
+    "faction": "free-city"
    }
   },
   {
@@ -291,13 +291,13 @@
     "table": "map_station",
     "name": "Gangnam",
     "name_ko": "강남",
-    "district": "Seocho-gu",
-    "district_ko": "서초구"
+    "district": "Gangnam-gu",
+    "district_ko": "강남구"
    },
    "bibleRow": {
     "table": "CANON-BIBLE 2.4",
-    "row": 22,
-    "district_ko": "서초구",
+    "row": 23,
+    "district_ko": "강남구",
     "faction": "arc"
    }
   },
