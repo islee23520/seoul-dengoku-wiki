@@ -2381,7 +2381,7 @@ Grey herons and cormorants are birds that catch fish at the waterside. The heron
 
 - Stage: 2
 - Trigger: Every time a train passes on the depot’s inner line, the birds take off and the train stops and inspection drags on.
-- Actors: Arc stationmaster in Seocho, train maintenance workers, ordinary citizens
+- Actors: Free City stationmaster in Seocho, train maintenance workers, ordinary citizens
 - Ecological mechanism: Birds learn the repeated train times and quiet inspection hours, and gather beside the tracks or leave according to the schedule.
 - Choices: Change train times / Remove perches around the tracks / Slow the trains
 - Outcomes: Changing times leaves the birds wandering for a few days before they learn again. Removing perches takes labor. Slowing trains slows operations.
@@ -2709,7 +2709,7 @@ It gathers around the heat of charging pads and a lit hour lamp. Low in danger, 
 
 ## G15 · Care Wheel
 
-Care equipment from before the Great Blackout that repeats a protection roster that was never updated. Patrol carts run between Myeongdong in Jung-gu and Ttukseom in Seongdong-gu on Government ground and Garak in Songpa-gu on Arc ground.
+Care equipment from before the Great Blackout that repeats a protection roster that was never updated. Patrol carts run between Myeongdong in Jung-gu and Ttukseom in Seongdong-gu on Government ground and Garak in Songpa-gu on Free City ground.
 
 It reads lit bed lamps and human body heat as people to protect. It does not become a unit; its remaining records are read with Arc software.
 
@@ -2720,7 +2720,7 @@ It reads lit bed lamps and human body heat as people to protect. It does not bec
 
 ## G16 · Girder Spider
 
-Construction equipment from before the Great Blackout that repeats unfinished drawings. It remains in the utility tunnels beneath the Suseo drawing vault in Gangnam-gu and on the equipment decks at Amsa and Godeok in Gangdong-gu, Arc ground.
+Construction equipment from before the Great Blackout that repeats unfinished drawings. It remains in the utility tunnels beneath the Suseo drawing vault in Gangnam-gu (Arc ground) and on the equipment decks at Amsa and Godeok in Gangdong-gu (Free City ground).
 
 It reads site lights and the heat of distribution boards as unbuilt members and lists them for demolition. Captured, it becomes a trained quadruped unit or a neural-direct quadruped troop.
 
@@ -2764,7 +2764,7 @@ They read lit lamps and human body heat as rescue targets and approach in files.
 
 ## G26 · Iron Dinosaur
 
-Construction and towing heavy equipment from before the Great Blackout that repeats its last work order. It slept complete at the Changdong depot siding on the Gangnam Line in Dobong-gu (Government) and the Godeok depot on the Gwangjin Line in Gangdong-gu (Arc).
+Construction and towing heavy equipment from before the Great Blackout that repeats its last work order. It slept complete at the Changdong depot siding on the Gangnam Line in Dobong-gu (Government) and the Godeok depot on the Gwangjin Line in Gangdong-gu (Free City).
 
 It reads lit lamps and the heat of a warmed maintenance hall as anomalies in the work zone and sounds its alarm. Captured, it becomes hydraulic siege heavy equipment.
 
@@ -3095,7 +3095,7 @@ It reads lit lamps and the heat of a warmed maintenance hall as anomalies in the
 
 - 단계: 2
 - 촉발: 차량기지 구내선에 열차가 지나가는 시각마다 새들이 날아올라 열차가 서고 점검이 길어진다.
-- 관련 세력: 아크 서초 쪽 역장, 열차 정비 일꾼, 일반 시민
+- 관련 세력: 자유도시 서초 쪽 역장, 열차 정비 일꾼, 일반 시민
 - 생태 기제: 새는 반복되는 열차 시각과 조용한 점검 시간을 배우고, 시간표에 맞춰 선로 곁에 모이거나 떠난다.
 - 선택지: 열차 시각을 바꾼다 / 선로 둘레의 앉을 자리를 없앤다 / 열차 속도를 낮춘다
 - 결과: 시각을 바꾸면 새가 며칠 헤매다 다시 익힌다. 앉을 자리를 없애면 일손이 든다. 속도를 낮추면 운행이 느려진다.
@@ -3423,7 +3423,7 @@ It reads lit lamps and the heat of a warmed maintenance hall as anomalies in the
 
 ## G15 · 돌봄바퀴
 
-대정전 전 돌봄 설비가 갱신되지 않은 보호 명단을 되풀이한다. 정부 땅 중구 명동과 성동구 뚝섬, 아크 땅 송파구 가락 사이를 순회 카트가 오간다.
+대정전 전 돌봄 설비가 갱신되지 않은 보호 명단을 되풀이한다. 정부 땅 중구 명동과 성동구 뚝섬, 자유도시 땅 송파구 가락 사이를 순회 카트가 오간다.
 
 켜진 병상 등과 사람 체온을 보호 대상으로 읽는다. 병종이 되지 않고, 남은 기록은 아크 소프트웨어로 읽는다.
 
@@ -3434,7 +3434,7 @@ It reads lit lamps and the heat of a warmed maintenance hall as anomalies in the
 
 ## G16 · 철골거미
 
-대정전 전 건설 장비가 미완 도면을 되풀이한다. 아크 땅 강남구 수서 도면 금고 아래 공동구와 강동구 암사·고덕 장비 데크에 남았다.
+대정전 전 건설 장비가 미완 도면을 되풀이한다. 아크 땅 강남구 수서 도면 금고 아래 공동구와 자유도시 땅 강동구 암사·고덕 장비 데크에 남았다.
 
 현장의 불빛과 분전의 열을 미완 부재로 읽고 철거 대상으로 올린다. 잡으면 조련 사족 기체나 신경 직결 사족 기체대가 된다.
 
@@ -3478,7 +3478,7 @@ It reads lit lamps and the heat of a warmed maintenance hall as anomalies in the
 
 ## G26 · 철공룡
 
-대정전 전 건설·견인 중장비가 마지막 작업 순서를 되풀이한다. 정부 땅 도봉구 강남선 창동 차량기지 측선과 아크 땅 강동구 광진선 고덕 기지에 완편으로 잠들어 있었다.
+대정전 전 건설·견인 중장비가 마지막 작업 순서를 되풀이한다. 정부 땅 도봉구 강남선 창동 차량기지 측선과 자유도시 땅 강동구 광진선 고덕 기지에 완편으로 잠들어 있었다.
 
 켜진 불빛과 데운 정비고의 열을 작업 구역의 이상으로 읽고 경보를 울린다. 잡으면 유압 공성 중장비가 된다.
 
@@ -3594,7 +3594,7 @@ Below are the boars that come down close to people in winter, set out as herds a
 
 A boar’s territory is set not by lines on a map but by the depth of snow and the smell of food. In the north they come down from the slopes of Bukhansan along Jeongneung, Pyeongchang-dong, and the Bulgwangcheon stream. In the west, from Nanji on the Han River, they follow reed beds and the riverbank levee toward the surface villages of Mapo. In the south they come down from the foothills of Gwanaksan and Umyeonsan along the Namtaeryeong road toward Gwanak and Seocho.
 
-On Government land in the north (Seongbuk, Gangbuk, Eunpyeong, Mapo), surface villages and vegetable plots suffer first. The Government has no doctors, so the White Cross can give only first aid, and anyone badly torn by tusks does not come back. On the Free City side in Gwanak there are doctors who can treat wounds, but people carry the cost of feeding. On Arc land in Seocho the Umyeonsan herd comes around station entrances and grain stores.
+On Government land in the north (Seongbuk, Gangbuk, Eunpyeong, Mapo), surface villages and vegetable plots suffer first. The Government has no doctors, so the White Cross can give only first aid, and anyone badly torn by tusks does not come back. On the Free City side in Gwanak there are doctors who can treat wounds, but people carry the cost of feeding. On Free City land in Seocho the Umyeonsan herd comes around station entrances and grain stores.
 
 Boars enter the stations by three routes: open entrances, gaps where a shutter does not fully close, and vents. The deep underground levels can be sealed with shutters and are safe, but people who live on the ground floor and above must hold out behind a single wall or fence. This is why the higher people live, the greater the danger.
 
@@ -3753,7 +3753,7 @@ Results are not measured by the number killed. Look at how many times they reach
 
 멧돼지의 땅은 지도의 선이 아니라 눈의 깊이와 먹이 냄새가 정한다. 북쪽에서는 북한산 기슭에서 정릉, 평창동, 불광천을 따라 내려온다. 서쪽 한강 난지에서는 갈대밭과 강변 둑을 따라 마포 쪽 지상 마을로 이어진다. 남쪽에서는 관악산과 우면산 자락에서 남태령 도로를 따라 관악·서초 쪽으로 내려온다.
 
-정부의 북쪽 땅(성북·강북·은평·마포)에서는 지상 마을과 텃밭이 먼저 피해를 입는다. 정부에는 의사가 없어 흰십자단이 응급 처치까지만 하고, 엄니에 찢긴 중상자는 돌아오지 못한다. 자유도시 관악 쪽은 의사가 있어 상처를 치료할 수 있지만 먹이는 사람이 부담한다. 아크의 서초 쪽 땅에서는 우면산 무리가 역 출입구와 곡물 창고 둘레로 온다.
+정부의 북쪽 땅(성북·강북·은평·마포)에서는 지상 마을과 텃밭이 먼저 피해를 입는다. 정부에는 의사가 없어 흰십자단이 응급 처치까지만 하고, 엄니에 찢긴 중상자는 돌아오지 못한다. 자유도시 관악 쪽은 의사가 있어 상처를 치료할 수 있지만 먹이는 사람이 부담한다. 자유도시의 서초 쪽 땅에서는 우면산 무리가 역 출입구와 곡물 창고 둘레로 온다.
 
 멧돼지가 역 안으로 들어오는 길은 세 곳이다. 열린 출입구, 셔터가 완전히 닫히지 않은 틈, 환기구다. 지하 깊은 층은 셔터로 막을 수 있어 안전하지만, 지상 1층부터 위에 사는 사람은 담과 울타리 하나로 버텨야 한다. 사는 높이가 높을수록 위험이 큰 이유다.
 
@@ -4541,7 +4541,7 @@ Below are the raccoon dogs that come down close to people in winter, set out as 
 
 ## Habitat and Winter Response
 
-A raccoon dog’s territory is set by waterside and pipes. The great habitats are Ttukseom in Seongdong-gu and the Jungnangcheon embankment in Jungnang-gu on Government land, the underground drainage pipes of Yeouido in Yeongdeungpo-gu in the Free City, and the Tancheon embankment in Songpa-gu and Gangnam-gu on Arc land. When snow settles and the streams freeze, they leave their burrows and move to vents on the embankments and underground spaces of stations.
+A raccoon dog’s territory is set by waterside and pipes. The great habitats are Ttukseom in Seongdong-gu and the Jungnangcheon embankment in Jungnang-gu on Government land, the underground drainage pipes of Yeouido in Yeongdeungpo-gu in the Free City, and the Tancheon embankment spanning Songpa-gu (Free City land) and Gangnam-gu (Arc land). When snow settles and the streams freeze, they leave their burrows and move to vents on the embankments and underground spaces of stations.
 
 Raccoon dogs enter stations by three routes: vents, gaps where a shutter does not close, and drains. Deep levels are easily blocked by closing shutters and fitting wire mesh over vents. But people who live on the ground floor and above must block holes under walls and gaps in grain stores themselves. Arc has few people watching the station entrances, so fitting mesh over vents is slow there.
 
@@ -4698,7 +4698,7 @@ Results are not measured by the number caught. Look at the number of times they 
 
 ## 서식지와 겨울 대응
 
-너구리의 땅은 물가와 관로가 정한다. 정부 땅 성동구 뚝섬과 중랑구 중랑천 둑, 자유도시 영등포구 여의도의 지하 배수 관로, 아크 땅인 송파구와 강남구의 탄천 둑이 큰 서식지다. 눈이 쌓이고 하천이 얼면 굴에서 나와 둑 위의 환기구와 역 지하 칸으로 옮긴다.
+너구리의 땅은 물가와 관로가 정한다. 정부 땅 성동구 뚝섬과 중랑구 중랑천 둑, 자유도시 영등포구 여의도의 지하 배수 관로, 자유도시 땅 송파구와 아크 땅 강남구의 탄천 둑이 큰 서식지다. 눈이 쌓이고 하천이 얼면 굴에서 나와 둑 위의 환기구와 역 지하 칸으로 옮긴다.
 
 너구리가 역 안으로 들어오는 길은 세 곳이다. 환기구, 셔터가 닫히지 않은 틈, 배수구다. 깊은 층은 셔터로 막고 환기구에 철망을 달면 쉽게 막을 수 있다. 그러나 지상 1층 이상에 사는 사람은 담 아래 구멍과 곡물 창고 틈을 직접 막아야 한다. 아크는 역 출입구를 감시하는 인원이 적어 환기구에 철망을 다는 일이 늦다.
 
@@ -5142,7 +5142,7 @@ Below are the grey herons and cormorants that come down close to people in winte
 
 ### G06E10 · Unfrozen drainage pond
 
-- Size and place: The drainage ponds of the depots in Gangnam-gu and Seocho-gu. This is Arc land.
+- Size and place: The drainage ponds of the depots in Gangnam-gu (Arc land) and Seocho-gu (Free City land).
 - Winter behavior: Heat rises so they do not freeze and birds gather. They are close to the depot’s inner lines.
 - Danger: Birds and trains collide, and when migrants settle all at once the water is polluted.
 - Response: Keep birds from settling around the inner lines and slow trains.
@@ -5171,7 +5171,7 @@ Below are the grey herons and cormorants that come down close to people in winte
 
 ## Habitat and Winter Response
 
-A heron’s or cormorant’s territory is set by unfrozen water. North of the river, the wetlands along the Han River toward Seoul Station and the Han riverbank at Nanji (Government land) are large resting places. South of the river, the Han riverbank at Amsa and the drainage ponds at the depots in Gangnam and Seocho (Arc land) give unfrozen shelter, and the drainage ponds become unfrozen pools where migrants gather. As winter deepens, the unfrozen water draws together into one place, and both birds and people target the same spot.
+A heron’s or cormorant’s territory is set by unfrozen water. North of the river, the wetlands along the Han River toward Seoul Station and the Han riverbank at Nanji (Government land) are large resting places. South of the river, the Han riverbank at Amsa and the drainage ponds at the depots in Seocho (Free City land) and Gangnam (Arc land) give unfrozen shelter, and the drainage ponds become unfrozen pools where migrants gather. As winter deepens, the unfrozen water draws together into one place, and both birds and people target the same spot.
 
 When birds gather close to a depot’s inner lines, they collide with trains and cause accidents. Tidying the area around the inner lines so birds cannot settle, and slowing trains, is Arc’s job, but Arc has few people and cannot do it at once. On Government land, people working on pylons and wires carry the risk of collision and electrocution. Free City fish farms can make and fit covers themselves, so damage there is comparatively small.
 
@@ -5202,7 +5202,7 @@ Good response means blocking food and places to perch. Cover tanks and farms, an
 
 - Stage: 2
 - Trigger: Every time a train passes on the depot’s inner line, the birds take off and the train stops and inspection drags on.
-- Actors: Arc stationmaster in Seocho, train maintenance workers, ordinary citizens
+- Actors: Free City stationmaster in Seocho, train maintenance workers, ordinary citizens
 - Ecological mechanism: Birds learn the repeated train times and quiet inspection hours, and gather beside the tracks or leave according to the schedule.
 - Choices: Change train times / Remove perches around the tracks / Slow the trains
 - Outcomes: Changing times leaves the birds wandering for a few days before they learn again. Removing perches takes labor. Slowing trains slows operations.
@@ -5299,7 +5299,7 @@ Good response means blocking food and places to perch. Cover tanks and farms, an
 
 ### G06E10 · 얼지 않는 배수 연못
 
-- 규모·곳: 강남구와 서초구 차량기지의 배수 연못. 아크 땅이다.
+- 규모·곳: 강남구(아크 땅)와 서초구(자유도시 땅) 차량기지의 배수 연못.
 - 겨울 행동: 열이 올라와 얼지 않아 새들이 모인다. 차량기지 구내선과 가깝다.
 - 위험: 새와 열차가 충돌하고, 철새가 한꺼번에 내려앉으면 물이 오염된다.
 - 대응: 구내선 주변에 새가 앉지 못하게 하고 열차 속도를 낮춘다.
@@ -5328,7 +5328,7 @@ Good response means blocking food and places to perch. Cover tanks and farms, an
 
 ## 서식지와 겨울 대응
 
-왜가리와 가마우지의 땅은 얼지 않는 물이 정한다. 강 북쪽에서는 서울역 쪽 한강 수변 습지와 난지의 한강변(정부 땅)이 큰 쉼터다. 강 남쪽에서는 암사의 한강변과 강남·서초의 차량기지 배수 연못(아크 땅)이 얼지 않는 쉼터가 되고, 배수 연못은 얼지 않는 물웅덩이가 되어 철새가 모인다. 겨울이 깊어질수록 얼지 않는 물은 한곳으로 몰려 새도 사람도 같은 자리를 노린다.
+왜가리와 가마우지의 땅은 얼지 않는 물이 정한다. 강 북쪽에서는 서울역 쪽 한강 수변 습지와 난지의 한강변(정부 땅)이 큰 쉼터다. 강 남쪽에서는 암사의 한강변과 서초(자유도시 땅)·강남(아크 땅)의 차량기지 배수 연못이 얼지 않는 쉼터가 되고, 배수 연못은 얼지 않는 물웅덩이가 되어 철새가 모인다. 겨울이 깊어질수록 얼지 않는 물은 한곳으로 몰려 새도 사람도 같은 자리를 노린다.
 
 차량기지 구내선 가까이에 새가 모이면 열차와 부딪혀 사고가 난다. 새가 앉지 못하게 구내선 둘레를 정리하고 열차 속도를 낮추는 일은 아크의 몫이지만, 아크는 인원이 적어 곧바로 하지 못한다. 정부 땅에서는 철탑과 전선 위에서 일하는 사람이 부딪힘과 감전의 위험을 진다. 자유도시의 양식장은 덮개를 직접 만들어 씌울 수 있어 비교적 피해가 작다.
 
@@ -5359,7 +5359,7 @@ Good response means blocking food and places to perch. Cover tanks and farms, an
 
 - 단계: 2
 - 촉발: 차량기지 구내선에 열차가 지나가는 시각마다 새들이 날아올라 열차가 서고 점검이 길어진다.
-- 관련 세력: 아크 서초 쪽 역장, 열차 정비 일꾼, 일반 시민
+- 관련 세력: 자유도시 서초 쪽 역장, 열차 정비 일꾼, 일반 시민
 - 생태 기제: 새는 반복되는 열차 시각과 조용한 점검 시간을 배우고, 시간표에 맞춰 선로 곁에 모이거나 떠난다.
 - 선택지: 열차 시각을 바꾼다 / 선로 둘레의 앉을 자리를 없앤다 / 열차 속도를 낮춘다
 - 결과: 시각을 바꾸면 새가 며칠 헤매다 다시 익힌다. 앉을 자리를 없애면 일손이 든다. 속도를 낮추면 운행이 느려진다.
@@ -10648,7 +10648,7 @@ The Care Wheel is no faction''s enemy. To a person caught in its routine it is a
 - Machine type: M4 care robot
 - Use: it does not become a unit. The care lists and records left in its memory can be read with Arc software and become material for events over public feeling
 - Steps: all three factions can capture it. Hardware repair is done by the Government (depots) and the Free Cities (maintenance engineers); signal check and wake-up are done by the Arc. A care machine''s medical functions cannot stand in for the doctors the Government lacks.
-- Territory: patrol carts run between the temporary bed cells of Myeongdong in Jung-gu and the assistive-device bench at Ttukseom in Seongdong-gu (both Government) and the Garak ration-welfare route in Songpa-gu (Arc ground). The route crosses the Government–Arc boundary, so neither faction can cut the rounds alone.
+- Territory: patrol carts run between the temporary bed cells of Myeongdong in Jung-gu and the assistive-device bench at Ttukseom in Seongdong-gu (both Government) and the Garak ration-welfare route in Songpa-gu (Free City ground). The route crosses the Government–Free City boundary, so neither faction can cut the rounds alone.
 - Draw: it reads lit bed lamps and human body heat as an "anomaly that needs protection" and moves toward them. The low pulse of a sleeper and heating warmth call the rounds. The Government does not field this type as a unit; the remaining records can only be read with Arc software.
 - Units and unlock conditions are in [Unit Roster and Tech Tree](/wiki/Unit-Roster-and-Tech-Tree/).
 
@@ -11885,7 +11885,7 @@ Coexistence meant accepting slow opening procedures and the cost of extra watche
 - 기종 번호: M4 돌봄 로봇
 - 쓰임: 병종이 되지 않는다. 기억 장치에 남은 보호 명단과 기록은 아크 소프트웨어로 읽을 수 있어, 명단을 둘러싼 민심 사건의 재료가 된다
 - 단계: 포획은 세 세력 모두 할 수 있다. 하드웨어 정비는 정부(정비창)와 자유도시(정비 공병)가 하고, 신호 확인과 깨우기는 아크가 한다. 돌봄 기체의 의료 기능은 의사가 없는 정부에게 대신이 되지 못한다.
-- 땅: 정부의 중구 명동 임시 병상 칸과 성동구 뚝섬 보조기 벤치, 송파구 가락 배급 복지 동선(아크 땅)을 순회 카트가 오간다. 정부와 아크의 경계를 넘는 구간이 있어 어느 세력도 이 순회를 혼자 끊지 못한다.
+- 땅: 정부의 중구 명동 임시 병상 칸과 성동구 뚝섬 보조기 벤치, 송파구 가락 배급 복지 동선(자유도시 땅)을 순회 카트가 오간다. 정부와 자유도시의 경계를 넘는 구간이 있어 어느 세력도 이 순회를 혼자 끊지 못한다.
 - 이끌림: 켜진 병상 등과 사람의 체온을 ''보호가 필요한 이상''으로 읽고 다가온다. 잠든 사람의 낮은 심박과 난방 열이 순회를 부른다. 정부는 이 기종을 병종으로 쓰지 않고, 남은 기록은 아크 소프트웨어로만 읽는다.
 - 병종과 해금 조건은 [병종 로스터와 테크트리](/wiki/Unit-Roster-and-Tech-Tree/)에 있다.
 
@@ -13123,7 +13123,7 @@ The Girder Spider is no faction''s enemy. To a person caught in its routine it i
 - Machine type: M2 inspection robot (four-legged)
 - Use: the source of the four-legged mount [R-U02 stabilized quadruped](/wiki/Unit-Roster-and-Tech-Tree/) (L2) and of the [F-U15 neural-direct quadruped troop](/wiki/Unit-Roster-and-Tech-Tree/) (L5) driven by thought by a surgically linked pilot (numbers proposed)
 - Steps: all three factions can capture it. Hardware repair is done by the Government (depots) and the Free Cities (maintenance engineers); signal check and wake-up are done by the Arc. The thought-control step opens only after a Free City doctor performs neural-link surgery.
-- Territory: the utility tunnels beneath the Suseo drawing vault in Gangnam-gu and the equipment decks at Amsa and Godeok in Gangdong-gu, both Arc ground. These are machines left behind at old construction sites inside Seoul, joined by material signals coming in from beyond the cordon outside Seoul.
+- Territory: the utility tunnels beneath the Suseo drawing vault in Gangnam-gu (Arc ground) and the equipment decks at Amsa and Godeok in Gangdong-gu (Free City ground). These are machines left behind at old construction sites inside Seoul, joined by material signals coming in from beyond the cordon outside Seoul.
 - Draw: it reads site lights and the heat of a distribution board as an "unbuilt member" and lists them for demolition. A stove and human warmth inside a tent count the same. The Arc can switch some of these units on and off, but the engineers who can repair the hardware are in the Government and the Free Cities, so a unit the Arc wakes alone wears out with use.
 - Units and unlock conditions are in [Unit Roster and Tech Tree](/wiki/Unit-Roster-and-Tech-Tree/).
 
@@ -13921,7 +13921,7 @@ Coexistence left the labor of watching the old cache and continually updating th
 - 기종 번호: M2 점검 로봇(사족 보행)
 - 쓰임: 네 발 탑승 기체 [R-U02 조련 사족 기체](/wiki/Unit-Roster-and-Tech-Tree/)(L2)와, 수술받은 조종사가 생각으로 모는 [F-U15 신경 직결 사족 기체대](/wiki/Unit-Roster-and-Tech-Tree/)(L5)의 원천이다(수치는 제안)
 - 단계: 포획은 세 세력 모두 할 수 있다. 하드웨어 정비는 정부(정비창)와 자유도시(정비 공병)가 하고, 신호 확인과 깨우기는 아크가 한다. 생각으로 모는 단계는 자유도시 의사가 신경 연결 수술을 해야 열린다.
-- 땅: 아크의 강남구 수서 도면 금고 아래 공동구와 강동구 암사·고덕의 장비 데크다. 서울 안 옛 공사 현장에 남은 기체이며, 서울 밖 봉쇄선 쪽에서 들어오는 자재 신호가 더해진다.
+- 땅: 아크의 강남구 수서 도면 금고 아래 공동구와 자유도시의 강동구 암사·고덕 장비 데크다. 서울 안 옛 공사 현장에 남은 기체이며, 서울 밖 봉쇄선 쪽에서 들어오는 자재 신호가 더해진다.
 - 이끌림: 현장의 불빛과 분전의 열을 ''미완 부재''로 읽고 철거 대상으로 올린다. 천막 안의 난로와 사람 온기도 같다. 아크는 일부 기체를 켜고 끌 수 있지만, 하드웨어를 고칠 공병은 정부와 자유도시에 있어 아크가 혼자 깨운 기체는 쓸수록 준다.
 - 병종과 해금 조건은 [병종 로스터와 테크트리](/wiki/Unit-Roster-and-Tech-Tree/)에 있다.
 
@@ -18327,7 +18327,7 @@ The Iron Dinosaur is no faction''s enemy. To a person caught in its routine it i
 - Machine type: M13 Iron Dinosaur (dinosaur-form hydraulic heavy machine)
 - Use: the [R-U05 hydraulic siege machine](/wiki/Unit-Roster-and-Tech-Tree/) (L4, numbers proposed) that breaks shutters and blast doors
 - Steps: all three factions can capture it. Hardware repair is done by the Government (depots) and the Free Cities (maintenance engineers); signal check and wake-up are done by the Arc. Only the Government and the Free Cities can maintain the hydraulics, so even if the Arc wakes it, it cannot keep it running for long.
-- Territory: the Changdong depot siding on the Gangnam Line in Dobong-gu (Government) and the maintenance lanes and hangars of the Godeok depot on the Gwangjin Line in Gangdong-gu (Arc). These are machines that slept complete in depots inside Seoul, and they also react to heavy freight wagons coming in from beyond the cordon outside Seoul.
+- Territory: the Changdong depot siding on the Gangnam Line in Dobong-gu (Government) and the maintenance lanes and hangars of the Godeok depot on the Gwangjin Line in Gangdong-gu (Free City). These are machines that slept complete in depots inside Seoul, and they also react to heavy freight wagons coming in from beyond the cordon outside Seoul.
 - Draw: it reads lit lamps and the heat of a warmed maintenance hall as an "anomaly in the work zone" and approaches, sounding its alarm. It unfolds its knee in a long daylight or near human warmth. Captured units are repaired by Government depot and Free City maintenance engineers and used as hydraulic siege heavy equipment. This type is R-U05.
 - Units and unlock conditions are in [Unit Roster and Tech Tree](/wiki/Unit-Roster-and-Tech-Tree/).
 
@@ -18885,7 +18885,7 @@ The ending that saved the formation required public load tests and joint supervi
 - 기종 번호: M13 철공룡(공룡형 유압 중장비)
 - 쓰임: 셔터와 차단문을 부수는 [R-U05 유압 공성 중장비](/wiki/Unit-Roster-and-Tech-Tree/)(L4, 수치는 제안)
 - 단계: 포획은 세 세력 모두 할 수 있다. 하드웨어 정비는 정부(정비창)와 자유도시(정비 공병)가 하고, 신호 확인과 깨우기는 아크가 한다. 유압 정비는 정부와 자유도시만 할 수 있어, 아크는 이 기체를 깨워도 오래 쓰지 못한다.
-- 땅: 정부 땅인 도봉구 강남선 창동 차량기지 측선과 아크 땅인 강동구 광진선 고덕 기지의 정비로·격납고다. 서울 안 차량기지에 완편으로 잠들어 있던 기체이며, 서울 밖 봉쇄선 쪽에서 들어오는 무거운 화차에도 반응한다.
+- 땅: 정부 땅인 도봉구 강남선 창동 차량기지 측선과 자유도시 땅인 강동구 광진선 고덕 기지의 정비로·격납고다. 서울 안 차량기지에 완편으로 잠들어 있던 기체이며, 서울 밖 봉쇄선 쪽에서 들어오는 무거운 화차에도 반응한다.
 - 이끌림: 켜진 불빛과 데운 정비고의 열을 ''작업 구역의 이상''으로 읽고 다가와 경보를 울린다. 긴 낮이나 사람 온기에 무릎을 편다. 잡은 기체는 정부 정비창 공병과 자유도시 정비 공병이 고쳐 유압 공성 중장비로 쓴다. 이 기종이 R-U05다.
 - 병종과 해금 조건은 [병종 로스터와 테크트리](/wiki/Unit-Roster-and-Tech-Tree/)에 있다.
 
@@ -20120,7 +20120,7 @@ The common body of the Free City is called the Board.
 | 본부장 | 2~4 | 거느린 역장 수 |
 | 국장 | 5~9 | 거느린 역장 수 |
 | 청장 | 10 이상 | 대통령이 임명한다 |
-| 대통령 | 최상단 | 김연규 |
+| 대통령 | 최상단 | 개막 시 공석(개막 첫날 윤서린 사망), 유력 후보 김연규 |
 
 정부는 서류상 대한민국의 부처와 선거를 유지한다. 강북 정부는 지금도 선거를 한다. 매번 같은 답이 나온다. 대통령은 종신이다. 실제 서열은 위 표대로 거느린 역장의 수로 정해진다.
 
@@ -20815,7 +20815,7 @@ Faction: Arc · 23 station strongholds
 
 ## Gangdong-gu (14)
 
-Faction: Arc · 13 station strongholds
+Faction: Free City · 13 station strongholds
 
 | Name | English | Latitude | Longitude | Network |
 |---|---|---|---|---|
@@ -21053,7 +21053,7 @@ Faction: Government · 7 station strongholds
 
 ## Seocho-gu (21)
 
-Faction: Arc · 18 station strongholds
+Faction: Free City · 18 station strongholds
 
 | Name | English | Latitude | Longitude | Network |
 |---|---|---|---|---|
@@ -21121,7 +21121,7 @@ Faction: Government · 13 station strongholds
 
 ## Songpa-gu (24)
 
-Faction: Arc · 23 station strongholds
+Faction: Free City · 23 station strongholds
 
 | Name | English | Latitude | Longitude | Network |
 |---|---|---|---|---|
@@ -21964,7 +21964,7 @@ The stations below lie on tracks physically connected to Seoul. Track continuity
 
 ## 강동구 (14)
 
-세력: 아크 · 역 거점 13곳
+세력: 자유도시 · 역 거점 13곳
 
 | 이름 | 영문 | 위도 | 경도 | 네트워크 |
 |---|---|---|---|---|
@@ -22202,7 +22202,7 @@ The stations below lie on tracks physically connected to Seoul. Track continuity
 
 ## 서초구 (21)
 
-세력: 아크 · 역 거점 18곳
+세력: 자유도시 · 역 거점 18곳
 
 | 이름 | 영문 | 위도 | 경도 | 네트워크 |
 |---|---|---|---|---|
@@ -22270,7 +22270,7 @@ The stations below lie on tracks physically connected to Seoul. Track continuity
 
 ## 송파구 (24)
 
-세력: 아크 · 역 거점 23곳
+세력: 자유도시 · 역 거점 23곳
 
 | 이름 | 영문 | 위도 | 경도 | 네트워크 |
 |---|---|---|---|---|
@@ -23458,7 +23458,7 @@ The Arc holds Gangnam-gu and 24 stations. It originally split off from the Free 
 - **Close aide.** Go Ye-jin''s close aide is Ji Yeon-hui (K1017).
 - **Priests.** Who the Arc''s priests are is undecided.
 
-The Arc does not draw a fortified line above ground. It defends itself by sealing its deep levels. The Express Bus Terminal and Suseo (three lines each) are the Arc stations with the most lines.
+The Arc does not draw a fortified line above ground. It defends itself by sealing its deep levels. Suseo (three lines) is the Arc station with the most lines.
 
 ## A Structure of Mutual Dependence
 
@@ -23530,7 +23530,7 @@ Stations remain the places people live even after the Great Blackout. Undergroun
 | East | Guui | Gwangjin-gu | Government |
 | Northeast | Sinnae | Jungnang-gu | Government |
 | South | Samseong | Gangnam-gu | Arc |
-| South | Gangnam | Seocho-gu | Arc |
+| South | Gangnam | Seocho-gu | Free City |
 | South | Yangjae | Seocho-gu | Free City |
 | South | Noksapyeong | Yongsan-gu | Government |
 
@@ -23644,7 +23644,7 @@ The strength of the three factions is not settled. How many stations each holds,
 - **측근.** 고예진의 측근은 지연희(K1017)다.
 - **사제.** 아크 사제의 인선은 미정이다.
 
-아크는 지상에 성곽선을 두르지 않고 깊은 층을 봉쇄해 지킨다. 고속터미널과 수서(각 3개 노선)가 아크에서 노선이 가장 많은 역이다.
+아크는 지상에 성곽선을 두르지 않고 깊은 층을 봉쇄해 지킨다. 수서(3개 노선)가 아크에서 노선이 가장 많은 역이다.
 
 ## 서로에게 기대는 구조
 
@@ -23716,7 +23716,7 @@ AI는 공동의 적이 아니다. 드론과 감시 장비는 세력이 나중에
 | 동부 | 구의 | 광진구 | 정부 Government |
 | 동북 | 신내 | 중랑구 | 정부 Government |
 | 남부 | 삼성 | 강남구 | 아크 Arc |
-| 남부 | 강남 | 서초구 | 아크 Arc |
+| 남부 | 강남 | 서초구 | 자유도시들 Free City |
 | 남부 | 양재 | 서초구 | 자유도시들 Free City |
 | 남부 | 녹사평 | 용산구 | 정부 Government |
 
@@ -28370,7 +28370,7 @@ Look up characters on the [People](/wiki/people/) page. The additional people ta
 
 ## 주인공과 시점
 
-<a id="world-narrative-atlas-protagonists"></a>주요 서사는 세 주인공의 시점(POV)으로 진행된다. 현재 주인공은 정부의 대통령 [김연규](/wiki/people/person-1007/), 자유도시들의 이사회장 [이일섭](/wiki/people/person-0998/), 아크의 교주 [고예진](/wiki/people/person-1018/)이다. 세 사람은 각자 자기 세력 안에서 같은 겨울을 보고, 서로 다른 이해관계로 같은 사건을 겪는다. 이 총람과 연표·세력·인물 문서는 시점 밖의 기록이며, 세 주인공의 이야기는 이 기록 위에서 이어진다.
+<a id="world-narrative-atlas-protagonists"></a>주요 서사는 세 주인공의 시점(POV)으로 진행된다. 현재 주인공은 정부의 지도자(개막 시 공석 선거의 유력 후보) [김연규](/wiki/people/person-1007/), 자유도시들의 이사회장 [이일섭](/wiki/people/person-0998/), 아크의 교주 [고예진](/wiki/people/person-1018/)이다. 세 사람은 각자 자기 세력 안에서 같은 겨울을 보고, 서로 다른 이해관계로 같은 사건을 겪는다. 이 총람과 연표·세력·인물 문서는 시점 밖의 기록이며, 세 주인공의 이야기는 이 기록 위에서 이어진다.
 
 ## 역과 영토
 
@@ -28596,7 +28596,7 @@ Modern and future weapons, humanoids, and machines still exist, but they are sca
 
 ## The Three Factions of Seoul and the World Beyond
 
-In 2126, about a hundred years after the Great Blackout, three factions remain in Seoul: the Government, the Free City, and the Arc. Seoul''s twenty-five districts are divided 14 for the Government, 7 for the Free City, and 4 for the Arc, and the smallest unit of rule is the station. People live in the subway stations, and only as many survived as the stations could hold. The map structure of stations and lines is described in [Seoul and Subway Layers](/wiki/World-and-Subway-Layers/).
+In 2126, about a hundred years after the Great Blackout, three factions remain in Seoul: the Government, the Free City, and the Arc. Seoul''s twenty-five districts are divided 14 for the Government, 10 for the Free City, and 1 for the Arc, and the smallest unit of rule is the station. People live in the subway stations, and only as many survived as the stations could hold. The map structure of stations and lines is described in [Seoul and Subway Layers](/wiki/World-and-Subway-Layers/).
 
 | Faction | Territory | Districts | Top office |
 |---|---|---|---|
@@ -28735,7 +28735,7 @@ Go Ye-jin calls the First AI "God," because human language has no other word for
 
 ## 서울의 세 세력과 바깥
 
-대정전 뒤 약 백 년이 지난 2126년, 서울에는 정부, 자유도시, 아크 세 세력이 남았다. 서울의 스물다섯 구는 정부 14, 자유도시 7, 아크 4로 나뉘고, 다스림의 가장 작은 단위는 역이다. 사람들은 지하철역에 살고, 역이 품을 수 있는 만큼만 살아남았다. 역과 노선의 지도 구조는 [서울과 지하철 레이어](/wiki/World-and-Subway-Layers/)에 있다.
+대정전 뒤 약 백 년이 지난 2126년, 서울에는 정부, 자유도시, 아크 세 세력이 남았다. 서울의 스물다섯 구는 정부 14, 자유도시 10, 아크 1로 나뉘고, 다스림의 가장 작은 단위는 역이다. 사람들은 지하철역에 살고, 역이 품을 수 있는 만큼만 살아남았다. 역과 노선의 지도 구조는 [서울과 지하철 레이어](/wiki/World-and-Subway-Layers/)에 있다.
 
 | 세력 | 영역 | 구 | 최상단 |
 |---|---|---|---|

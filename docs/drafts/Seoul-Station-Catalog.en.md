@@ -23,7 +23,7 @@ A station is worth more the more transfer lines meet in it and the deeper it goe
 
 C. Territory by faction
 
-The Government holds 153 station strongholds in the 14 districts north of the Han, the Free City 131 in the 10 districts south of the Han (the 7 southwestern districts plus Seocho, Songpa, and Gangdong), and the Arc 23 in Gangnam-gu. The stronghold count under each district below counts the 307 strongholds in [Station Strongholds](/wiki/strongholds/) by district; it differs from the number of table rows because of alias rows and map entries not counted as strongholds.
+The Government holds 153 station strongholds in the 14 districts north of the Han, the Free City 130 in the 10 districts south of the Han, and the Arc 24 in Gangnam-gu. The stronghold count under each district below counts the 307 strongholds in [Station Strongholds](/wiki/strongholds/) by district; it differs from the number of table rows because of alias rows and map entries not counted as strongholds.
 
 ## Gangnam-gu (24)
 

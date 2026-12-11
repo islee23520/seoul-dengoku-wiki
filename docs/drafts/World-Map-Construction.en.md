@@ -55,7 +55,7 @@ The principal markets where bulk goods moved — Garak Market, Gangseo Market, Y
 
 A. Basis of territory
 
-Faction territory does not replace the districts. Place names, stations, and facilities remain as they were. The smallest unit of territory is the station, and a "station" means the subway station together with the surface stronghold above it. Counted by the stations they hold, the Government has 153 station strongholds in the 14 districts north of the Han River, the Free City 131 in the 10 districts south of the Han River (the 7 southwestern districts plus Seocho, Songpa, and Gangdong), and the Arc 23 in Gangnam-gu.
+Faction territory does not replace the districts. Place names, stations, and facilities remain as they were. The smallest unit of territory is the station, and a "station" means the subway station together with the surface stronghold above it. Counted by the stations they hold, the Government has 153 station strongholds in the 14 districts north of the Han River, the Free City 130 in the 10 districts south of the Han River, and the Arc 24 in Gangnam-gu.
 
 | District | Faction |
 |---|---|
