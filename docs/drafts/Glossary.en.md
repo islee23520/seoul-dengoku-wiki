@@ -53,8 +53,8 @@ The three factions share one frame. A person's step is set by the number of Stat
 
 ## Parties
 
-- **OMO Party**: one of the Government's two parties. Its leader is Kim Yeongyu, and its members are Kim Yeongyu and Bak Seong-su.
-- **Claw Party**: one of the Government's two parties. Its leader and members are not yet determined.
+- **OMO Party**: one of the Government's two parties. It is the ruling party that holds the ledger, and the party to which the previous President belonged. The ledger is the register and records administration that decides who is recognized as a citizen. Its leader is Kim Yeongyu, and its members are Kim Yeongyu and Bak Seong-su. Kim Yeongyu inherited the leadership of this party, which is why, despite having no military command experience, he is the sole and leading candidate in the election for the vacant presidency.
+- **Claw Party**: the opposition party among the Government's two parties. Its leader and members are not yet determined.
 
 <a id="glossary-s5"></a>
 
