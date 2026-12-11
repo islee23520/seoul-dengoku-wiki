@@ -8,7 +8,7 @@ model: claude-opus (agent-authored v4 rewrite by worker v4rw-hostile-humans from
 
 ## Relation to the Three Factions
 
-The Bogukmun group moves between Government ground (the Bukhansan Bogukmun shelter corridor) and Arc ground (the lower ration depots of Garak and Jamsil). It is made of people who crossed from the Government to Arc, lost what they held and their territory, and fell to the lowest class, together with people no station would take in. What it is after is grain sacks and bags of distributed seed. Only the Government holds the original seed; seed anywhere else was only passed on from the Government stock. So a bag of seed is worth more than the same weight of grain, and for a faction like the Free Cities, whose weapons are people and food, it is the supply that fixes the conscription ceiling. The group does not only steal bags: it seizes ration workers and takes seed as ransom. The lower ration depots of Garak and Jamsil where the group stands are Arc ground. Arc keeps only a rifle-level minimum guard and cannot hold the depot doors for long. The lines of cost are set out in [The Cost Structure of the Three Factions](/wiki/Cost-Structure/).
+The Bogukmun group moves between Government ground (the Bukhansan Bogukmun shelter corridor) and Free City ground (the lower ration depots of Garak and Jamsil). It is made of people who crossed from the Government to the Free Cities, lost what they held and their territory, and fell to the lowest class, together with people no station would take in. What it is after is grain sacks and bags of distributed seed. Only the Government holds the original seed; seed anywhere else was only passed on from the Government stock. So a bag of seed is worth more than the same weight of grain, and for a faction like the Free Cities, whose weapons are people and food, it is the supply that fixes the conscription ceiling. The group does not only steal bags: it seizes ration workers and takes seed as ransom. The lower ration depots of Garak and Jamsil where the group stands are Free City ground. The Free City lower depots keep only a rifle guard without officers and cannot hold the depot doors for long. The lines of cost are set out in [The Cost Structure of the Three Factions](/wiki/Cost-Structure/).
 
 <a id="Hostile-Group-G10-heading-0003"></a>
 
@@ -133,7 +133,7 @@ On a day when the corridor is dry, the floor of the drain shows and the marker c
 
 - Stage: 1
 - Trigger: On an early-summer night the group leader stands at the threshold of the Bukhansan Bogukmun shelter corridor, and the Government seed store is due to send seed bags out through that door. A ration worker stands before the door holding the issue list.
-- Actors: arc, government
+- Actors: free-city, government
 - Ecological mechanism: The Government corridor duty staff watch the lock of the iron door and the people on the stairs, and the seed-store duty staff watch the shelf of bags. When the list is handed over, the ration worker remains before the door and the attendants stand beside the bags at the threshold.
 - Choices: The corridor duty staff lock the iron door and the seed store keeps the bags on the upper shelf. / The duty staff open the iron door only in the morning and send out only the bags on the list. / Give the ration worker up outside the door and pay bags beyond the list as ransom.
 - Outcomes: If the iron door is locked, the bags are on the upper shelf and the leader stands outside the door. If it is opened only in the morning, only the listed bags are outside and the attendants stand beside them. If the worker is given up, the worker stands among the elite squad and bags beyond the list are stacked at the threshold.
@@ -146,8 +146,8 @@ On a day when the corridor is dry, the floor of the drain shows and the marker c
 
 - Stage: 2
 - Trigger: On a ration-day noon the waiting line before the door of the lower ration depot at Jamsil runs up the stairs. The scouts fill the front of the door and the elite squad stands on both sides of the leaf.
-- Actors: arc, government
-- Ecological mechanism: The Arc ration duty staff have only a rifle-level guard and cannot hold the door for long. As the group stands at the door, grain sacks inside dwindle.
+- Actors: free-city, government
+- Ecological mechanism: The Free City lower-depot ration duty staff have only a rifle guard without officers and cannot hold the door for long. As the group stands at the door, grain sacks inside dwindle.
 - Choices: The ration duty staff close the door and call on the Government corridor duty staff for help. / Bring part of the sacks out of the door and share them from the front of the waiting line. / Bargain over the sack count with the group leader and have the elite squad withdraw from the door.
 - Outcomes: If the door is closed, the line stands up the stairs and help comes one change of cycle later. If sacks are shared out, they empty at the front of the line and the elite squad remains beside the door. If bargained, the elite squad withdraws and the promised sacks are stacked before the door.
 - Moral cost: The day's ration sacks dwindle and the waiting line runs up to the upper stairs. One team of the Government corridor duty staff spends the night on the stair outside the poorly drained stretch. People outside the vent stand in the rains without raincoats.
@@ -159,9 +159,9 @@ On a day when the corridor is dry, the floor of the drain shows and the marker c
 
 - Stage: 3
 - Trigger: While the sea wind comes into the corridor, the number on the outer stair grows and the attendants remain inside the corridor with firewood bundles. The group leader is at the threshold.
-- Actors: arc, government
+- Actors: free-city, government
 - Ecological mechanism: The scouts stand facing the leader. The ration worker stands before the door until the seed store hands over the issue list.
 - Choices: The corridor duty staff leave only the lamp of the outer stair lit and lock the inner iron door. / The seed store keeps seed bags on a different shelf from the ration sacks and stops lower-level issue. / The ration worker opens the morning door only after receiving the list and brings out the listed bags.
 - Outcomes: If only the outer lamp is lit, the scouts stand on the bright stair and the attendants at the inner threshold are on the dark side. If the bags are moved to another shelf, the seed bags are tied on the upper floor and the lower-floor sacks are before the scouts. If the door is opened after the list is received, only the listed bags are outside and the leader looks at the bags from the threshold.
-- Moral cost: On the dimmed stair the people waiting stand in the dark. When seed issue stops, the distributed bags due to Arc and the Free Cities are late. When bags go out only by the list, people not on the list are left outside.
+- Moral cost: On the dimmed stair the people waiting stand in the dark. When seed issue stops, the distributed bags due to the Free Cities are late. When bags go out only by the list, people not on the list are left outside.
 - Source dossier: G10

@@ -10,7 +10,7 @@ At the opening in 2126, Seoul is divided among three factions. The fourteen dist
 
 **A. The Government**
 
-On paper the Government keeps the ministries of the three branches of the Republic of Korea and a multiparty system. In practice there are only two parties, the OMO Party and the Claw Party. At the top is the President, who serves for life. At the opening the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu is the leading candidate. The Government recognizes as citizens only the people entered in its own registers. It regards the land across the river as where barbarians live.
+On paper the Government keeps the ministries of the three branches of the Republic of Korea and a multiparty system. In practice there are only two parties: the ruling OMO Party, which holds the citizen ledger and to which the previous President belonged (led by Kim Yeongyu), and the opposition Claw Party (leader and members undetermined). At the top is the President, who serves for life. At the opening the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu, who inherited the leadership of the ruling OMO Party, is the sole and leading candidate. The Government recognizes as citizens only the people entered in its own registers. It regards the land across the river as where barbarians live.
 
 **B. The Free City**
 

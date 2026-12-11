@@ -22,7 +22,7 @@
       "flags": "",
       "lang": "ko",
       "allowedContext": [],
-      "note": "[정본 바이블 4절] 십육국 국가 체제(한국어 가시 산문). 면제는 구문 기준: 링크 대상 ](...) 안, id=\"...\"·href=\"...\" 속성 값 안. 대체: 세 세력과 25공작령. 근거: 소유자 결정."
+      "note": "[정본 바이블 4절] 십육국 국가 체제(한국어 가시 산문). 면제는 구문 기준: 링크 대상 ](...) 안, id=\"...\"·href=\"...\" 속성 값 안. 대체: 세 세력과 역. 근거: 소유자 결정."
     },
     {
       "id": "sixteen-states-en",
@@ -30,7 +30,7 @@
       "flags": "i",
       "lang": "en",
       "allowedContext": [],
-      "note": "[정본 바이블 4절] 십육국 서술(영어 가시 산문). 면제는 구문 기준: 마크다운 링크 대상 ](...) 안, HTML id=\"...\"·href=\"...\" 속성 값 안. 이웃한 / 나 - 로는 면제하지 않는다. 대체: 세 세력과 25공작령. 근거: 소유자 결정."
+      "note": "[정본 바이블 4절] 십육국 서술(영어 가시 산문). 면제는 구문 기준: 마크다운 링크 대상 ](...) 안, HTML id=\"...\"·href=\"...\" 속성 값 안. 이웃한 / 나 - 로는 면제하지 않는다. 대체: 세 세력과 역. 근거: 소유자 결정."
     },
     {
       "id": "slaughter-order-ko",
@@ -111,6 +111,86 @@
       "lang": "ko",
       "allowedContext": [],
       "note": "[정본 바이블 4절, 2.10절] 물 공급을 권력·생업으로 삼는 설정. 역 배수 시설·한강·하천 같은 물리 지리는 잡지 않는다. 대체: v4 생업(역 운영·정비·배급 등). 근거: 소유자 1794895830."
+    },
+    {
+      "id": "retired-union-and-typos-ko",
+      "pattern": "유니온|김현규",
+      "flags": "",
+      "lang": "ko",
+      "allowedContext": [],
+      "note": "[정본 바이블 1절 규칙 7, 2.0절] 폐기된 자유도시 연합 호칭 '유니온'과 김연규 오기 '김현규'."
+    },
+    {
+      "id": "retired-feudal-ko",
+      "pattern": "관악 ?공작|선출 ?군주|상원의원|25 ?공작령|공작령",
+      "flags": "",
+      "lang": "ko",
+      "allowedContext": [],
+      "note": "[정본 바이블 1절 규칙 8, 5절] 폐지된 공작령·관악 공작·상원의원·선출 군주 용어."
+    },
+    {
+      "id": "retired-feudal-en",
+      "pattern": "\\b(?:Duke of Gwanak|elected monarch|25 duchies)\\b",
+      "flags": "i",
+      "lang": "en",
+      "allowedContext": [],
+      "note": "[정본 바이블 1절 규칙 8, 5절] retired feudal titles in prose."
+    },
+    {
+      "id": "old-territory-split-ko",
+      "pattern": "남서쪽 ?7구|강남 ?4(?:개 ?)?구",
+      "flags": "",
+      "lang": "ko",
+      "allowedContext": [],
+      "note": "[정본 바이블 2.4절] 옛 14/7/4 구 배정 표현. 현행 정본은 정부 14구·자유도시들 10구·아크 1구(강남구)."
+    },
+    {
+      "id": "old-territory-split-en",
+      "pattern": "\\b(?:seven southwestern districts|four districts of Gangnam|four Gangnam districts)\\b",
+      "flags": "i",
+      "lang": "en",
+      "allowedContext": [],
+      "note": "[정본 바이블 2.4절] retired 14/7/4 district split phrasing."
+    },
+    {
+      "id": "retired-polity-extra-ko",
+      "pattern": "후국회의|용산선로협의회|구의수비대|서울특별시 지방공무원 조직",
+      "flags": "",
+      "lang": "ko",
+      "allowedContext": [],
+      "note": "[정본 바이블 6.2절, B19] 폐기된 지역 회의·수비대·지방공무원 소속 라벨."
+    },
+    {
+      "id": "retired-polity-extra-en",
+      "pattern": "\\b(?:Post-State Council|Yongsan Track Council|Guui Garrison)\\b",
+      "flags": "i",
+      "lang": "en",
+      "allowedContext": [],
+      "note": "[정본 바이블 6.2절, B19] retired regional council and garrison organization names."
+    },
+    {
+      "id": "winter-food-error-ko",
+      "pattern": "원종 씨앗으로 안정",
+      "flags": "",
+      "lang": "ko",
+      "allowedContext": [],
+      "note": "[정본 바이블 2.5절, 2026-12-11] 겨울 배경에서 정부가 원종 씨앗만으로 식량을 안정 확보한다는 오기."
+    },
+    {
+      "id": "winter-food-error-en",
+      "pattern": "\\bStable thanks to the original seed stock\\b",
+      "flags": "i",
+      "lang": "en",
+      "allowedContext": [],
+      "note": "[정본 바이블 2.5절, 2026-12-11] winter food balance error."
+    },
+    {
+      "id": "editor-meta-ko",
+      "pattern": "확정하지 않으며 새 직위|사건과 서울 복귀 요구는 삭제한다|개인 청사 주소 확정 아님",
+      "flags": "",
+      "lang": "ko",
+      "allowedContext": [],
+      "note": "[2026-12-11] 에이전트 편집 지시 메타 문장이 독자용 본문에 노출되는 것을 차단."
     }
   ],
   "required": [
