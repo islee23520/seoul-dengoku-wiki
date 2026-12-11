@@ -1,11 +1,11 @@
 ---
 model: claude (writing worker, hand-written; no completion calls)
 title: Century Annals
-title_ko: 서울전국 연표
+title_ko: 서울 메트로 다이노시티 연표
 section_checkpoint: v4-remaining todo 3, rewritten by hand to CANON-BIBLE section 3
 ---
 
-<a id="서울전국-연표-20262126"></a>
+<a id="서울 메트로 다이노시티-연표-20262126"></a>
 
 # Century Annals
 

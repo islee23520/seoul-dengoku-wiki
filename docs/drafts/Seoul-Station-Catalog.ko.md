@@ -25,12 +25,13 @@ model: cpa/claude-opus-5-5; 0 completion calls; replacements written by the agen
 
 정부는 한강 북쪽 14구의 역 거점 153곳, 자유도시는 한강 이남 10구의 130곳, 아크는 강남구의 24곳을 쥔다. 아래 구별 표의 '역 거점' 수는 [역 거점](/wiki/strongholds/)에 실린 307곳을 구별로 센 것이며, 별칭 행과 거점으로 세지 않는 지도 항목 때문에 표의 행 수와 다르다.
 
-## 강남구 (24)
+## 강남구 (25)
 
-세력: 아크 · 역 거점 23곳
+세력: 아크 · 역 거점 24곳
 
 | 이름 | 영문 | 위도 | 경도 | 네트워크 |
 |---|---|---|---|---|
+| 강남 | Gangnam | 37.49795 | 127.02756 | 수도권 전철 |
 | 강남구청 | Gangnam-gu Office | 37.51718 | 127.04129 | 수도권 전철 |
 | 개포동 | Gaepo-dong | 37.48910 | 127.06604 | 수도권 전철 |
 | 구룡 | Guryong | 37.48693 | 127.05946 | 수도권 전철 |
@@ -293,14 +294,13 @@ model: cpa/claude-opus-5-5; 0 completion calls; replacements written by the agen
 | 충정로 | Chungjeongno | 37.55937 | 126.96291 | 수도권 전철 |
 | 충정로(경기대입구) | Chungjeongno(Kyonggi University) | 37.55933 | 126.96370 | 서울교통공사 |
 | 홍제 | Hongje | 37.58869 | 126.94425 | 수도권 전철 |
-
+## 서초구 (20)
 ## 서초구 (21)
-
+세력: 자유도시 · 역 거점 17곳
 세력: 자유도시 · 역 거점 18곳
 
 | 이름 | 영문 | 위도 | 경도 | 네트워크 |
 |---|---|---|---|---|
-| 강남 | Gangnam | 37.49795 | 127.02756 | 수도권 전철 |
 | 고속터미널 | Express Bus Terminal | 37.50504 | 127.00492 | 수도권 전철 |
 | 교대 | Seoul Nat'l Univ. of Education | 37.49366 | 127.01370 | 수도권 전철 |
 | 교대(법원·검찰청) | Seoul Nat'l Univ. of Education (Court & Public Prosecutors' Office) | 37.49288 | 127.01381 | Seoul Metropolitan Subway |

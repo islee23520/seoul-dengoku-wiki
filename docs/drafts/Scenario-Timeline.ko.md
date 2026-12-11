@@ -20,7 +20,7 @@ section_checkpoint: v4-remaining todo 3, rewritten by hand to CANON-BIBLE sectio
 
 ## 기록이 남지 않은 시대
 
-대정전과 2112년 사이에는 연도를 붙일 수 있는 기록이 없다. 그 사이에 정부의 수직 계층이 굳었고, 강남 대피소들은 서울 밖 기계가 두려워 문을 닫고 지냈다. 언제 그렇게 됐는지는 모른다. 자세한 내용은 [서울전국 연표](/wiki/Century-Annals/#기록이-남지-않은-시대)에 있다.
+대정전과 2112년 사이에는 연도를 붙일 수 있는 기록이 없다. 그 사이에 정부의 수직 계층이 굳었고, 강남 대피소들은 서울 밖 기계가 두려워 문을 닫고 지냈다. 언제 그렇게 됐는지는 모른다. 자세한 내용은 [서울 메트로 다이노시티 연표](/wiki/Century-Annals/#기록이-남지-않은-시대)에 있다.
 
 <a id="20262126-연도별-진입"></a>
 
@@ -76,4 +76,4 @@ section_checkpoint: v4-remaining todo 3, rewritten by hand to CANON-BIBLE sectio
 
 ## 출처
 
-- [서울전국 연표](/wiki/Century-Annals/)
+- [서울 메트로 다이노시티 연표](/wiki/Century-Annals/)

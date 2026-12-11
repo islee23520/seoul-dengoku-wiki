@@ -29,7 +29,7 @@ The right to live underground went first to the founding families of each factio
 
 A family that holds no station is a family of commoners. Among commoner families, the highest are those living on the ground floor, and the higher a family lives, the lower it stands.
 
-<a id="대한민국정부의-도심-지배와-분열"></a>
+<a id="도심을-다스리는-정부"></a>
 
 ## The Government That Rules the City Centre
 

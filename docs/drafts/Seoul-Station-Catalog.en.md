@@ -25,12 +25,13 @@ C. Territory by faction
 
 The Government holds 153 station strongholds in the 14 districts north of the Han, the Free City 130 in the 10 districts south of the Han, and the Arc 24 in Gangnam-gu. The stronghold count under each district below counts the 307 strongholds in [Station Strongholds](/wiki/strongholds/) by district; it differs from the number of table rows because of alias rows and map entries not counted as strongholds.
 
-## Gangnam-gu (24)
+## Gangnam-gu (25)
 
-Faction: Arc · 23 station strongholds
+Faction: Arc · 24 station strongholds
 
 | Name | English | Latitude | Longitude | Network |
 |---|---|---|---|---|
+| Gangnam | Gangnam | 37.49795 | 127.02756 | Seoul Metropolitan Subway |
 | Gangnam-gucheong | Gangnam-gu Office | 37.51718 | 127.04129 | Seoul Metropolitan Subway |
 | Gaepo-dong | Gaepo-dong | 37.48910 | 127.06604 | Seoul Metropolitan Subway |
 | Guryong | Guryong | 37.48693 | 127.05946 | Seoul Metropolitan Subway |
@@ -293,14 +294,13 @@ Faction: Government · 7 station strongholds
 | Chungjeongno | Chungjeongno | 37.55937 | 126.96291 | Seoul Metropolitan Subway |
 | Chungjeongno(Gyeonggidaeipgu) | Chungjeongno(Kyonggi University) | 37.55933 | 126.96370 | Seoul Metro |
 | Hongje | Hongje | 37.58869 | 126.94425 | Seoul Metropolitan Subway |
-
+## Seocho-gu (20)
 ## Seocho-gu (21)
-
+Faction: Free City · 17 station strongholds
 Faction: Free City · 18 station strongholds
 
 | Name | English | Latitude | Longitude | Network |
 |---|---|---|---|---|
-| Gangnam | Gangnam | 37.49795 | 127.02756 | Seoul Metropolitan Subway |
 | Gosokteomineol | Express Bus Terminal | 37.50504 | 127.00492 | Seoul Metropolitan Subway |
 | Gyodae | Seoul Nat'l Univ. of Education | 37.49366 | 127.01370 | Seoul Metropolitan Subway |
 | Gyodae(Beobwon·Geomchalcheong) | Seoul Nat'l Univ. of Education (Court & Public Prosecutors' Office) | 37.49288 | 127.01381 | Seoul Metropolitan Subway |

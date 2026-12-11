@@ -4,7 +4,7 @@ section_checkpoint: W3-A final
 ---
 **가. 연대**
 
-2126년 세대는 사건의 시작점에 대정전을 둔다. 대정전은 백 년쯤 전, 약 2026년에 일어난 사건이다. 최초의 AI는 오염의 원인이 인류이니 인류가 줄어야 한다고 답했고, 겨울을 내렸다. AI는 직접 죽인 사람이 없다. 이야기의 현재는 2126년 겨울이다. 세기의 기록은 [서울전국 연표](/wiki/Century-Annals/)에 있다.
+2126년 세대는 사건의 시작점에 대정전을 둔다. 대정전은 백 년쯤 전, 약 2026년에 일어난 사건이다. 최초의 AI는 오염의 원인이 인류이니 인류가 줄어야 한다고 답했고, 겨울을 내렸다. AI는 직접 죽인 사람이 없다. 이야기의 현재는 2126년 겨울이다. 세기의 기록은 [서울 메트로 다이노시티 연표](/wiki/Century-Annals/)에 있다.
 
 **나. 신앙의 지형**
 
@@ -58,7 +58,7 @@ section_checkpoint: W3-A final
 ## 출처
 
 - [대정전](/wiki/World-Unbinding/)
-- [서울전국 연표](/wiki/Century-Annals/)
+- [서울 메트로 다이노시티 연표](/wiki/Century-Annals/)
 - [서울의 세 세력](/wiki/Sixteen-States/)
 - [인물·세력·생업](/wiki/Characters-Factions-and-Professions/)
 - [용어 사전](/wiki/Glossary/)

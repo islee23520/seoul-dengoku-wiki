@@ -49,7 +49,7 @@ model: cpa/claude-opus-5-5
 
 ## 연표
 
-연대는 [서울전국 연표](/wiki/Century-Annals/)와 [시나리오 타임라인](/wiki/Scenario-Timeline/)에 있다. 큰 줄기는 다음과 같다.
+연대는 [서울 메트로 다이노시티 연표](/wiki/Century-Annals/)와 [시나리오 타임라인](/wiki/Scenario-Timeline/)에 있다. 큰 줄기는 다음과 같다.
 
 | 시기 | 일 |
 |---|---|
