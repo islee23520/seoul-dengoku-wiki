@@ -18,7 +18,7 @@ Arc is a faith community that split from the Free City and settled in Gangnam-gu
 
 **B. Baptism**
 
-Believers replace parts of their bodies with machines. This is baptism. In Arc, faith is counted by the number of implanted parts. Arc teaches machine implantation as the way to endure the winter. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor. In winter flesh freezes and steel does not, and a machine arm does not get frostbite.
+Believers replace their limbs with machines. This is baptism; with no doctors, internal organs are not replaced. In Arc, faith is counted by the number of implanted parts. Arc teaches machine implantation as the way to endure the winter. The mechanical limbs the Arc fits take only simple commands read from shoulder, muscle, and cartilage movement. A direct neural link, moved by thought, has to be performed by a Free City doctor. In winter flesh freezes and steel does not, and a machine arm does not get frostbite.
 
 **C. Ranks and Ordination**
 
@@ -28,7 +28,7 @@ Arc's arms are held by the Eastern Command, Arc's hereditary rifle guard. Its Co
 
 **D. The roll and the people beside it**
 
-Arc enters baptised believers in a roll. People outside the roll also work at Arc's side. Ji Yeon-hui has been Go Ye-jin's bodyguard since 2120 and is now her aide. She carries no machines in her body. A bodyguard does not need to be devout.
+Arc enters baptised believers in a roll. People outside the roll also work at Arc's side. Ji Yeon-hui has been Go Ye-jin's attendant since 2120 and is now her aide. She carries no machines in her body. An attendant does not need to be devout.
 
 ## The Arc Timeline
 
@@ -53,7 +53,7 @@ Higher-ranking houses retain humanoids for ledger checks, communication, escort 
 
 A heterosexual male head prefers female humanoid attendants, and a heterosexual female head prefers male attendants. Other orientations do not fix attendants to one gender. This preference concerns household admission, not a romantic or familial relationship. Duties, limits on obedience and refusal, custody, and maintenance responsibility are specified separately for each appointment.
 
-Go Ye-jin keeps no humanoid at her side. To command something better than oneself struck her as a contradiction. That is why her bodyguard is a person.
+Go Ye-jin keeps no humanoid at her side. To command something better than oneself as an underling struck her as a contradiction. That is why her attendant is a person.
 
 ## Sources
 

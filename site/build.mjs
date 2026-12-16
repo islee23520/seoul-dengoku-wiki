@@ -74,8 +74,8 @@ const FACTION_STRUCTURE = {
     ko: '한강 이남 10개 구. 지배를 거부하는 것을 자유로 여기며 이사회 하나로만 이어진 도시들이다. 계급은 역장, 본부장, 조합장(5~9명), 이사(10명 이상, 이사회가 임명)다. 이씨 가문도 계급으로는 이사이지만, 사람들이 그들이 이끌어 주길 바라 대대로 이사회장을 맡는다. 지금은 이일섭이다. 의사와 신경 연결 의술, 기초군사훈련을 받은 징집병, 수방사 장비가 있지만 장교가 없다.',
   },
   arc: {
-    en: 'Gangnam-gu. Led by the Hierophant Go Ye-jin. Ranks: stationmaster, division chief, bishop (5 to 9) and cardinal (10 or more, ordained by the Hierophant). Followers replace body parts with machines that take simple commands. The Arc holds the ancient datacenter software but has no factories, heavy weapons or hospitals; its weapon is switching other factions\' hardware on and off.',
-    ko: '강남구. 교주 고예진이 이끈다. 계급은 역장, 본부장, 주교(5~9명), 추기경(10명 이상, 교주가 서품)이다. 신도는 단순한 명령을 받는 기계로 몸을 바꾼다. 고대 데이터센터 소프트웨어를 쥐었지만 공장·중화기·병원이 없다. 아크의 무기는 남의 하드웨어를 켜고 끄는 힘이다.',
+    en: 'Gangnam-gu. Led by the Hierophant Go Ye-jin. Ranks: stationmaster, division chief, bishop (5 to 9) and cardinal (10 or more, ordained by the Hierophant). Followers replace limbs with machines that take simple commands. The Arc holds the ancient datacenter software but has no factories, heavy weapons or hospitals; its weapon is switching other factions\' hardware on and off.',
+    ko: '강남구. 교주 고예진이 이끈다. 계급은 역장, 본부장, 주교(5~9명), 추기경(10명 이상, 교주가 서품)이다. 신도는 단순한 명령을 받는 기계로 팔다리를 바꾼다. 고대 데이터센터 소프트웨어를 쥐었지만 공장·중화기·병원이 없다. 아크의 무기는 남의 하드웨어를 켜고 끄는 힘이다.',
   },
 };
 const UI = {

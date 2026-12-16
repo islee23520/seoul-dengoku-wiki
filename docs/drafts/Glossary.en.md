@@ -60,7 +60,7 @@ The three factions share one frame. A person's step is set by the number of Stat
 
 ## Terms of the Faith
 
-- **baptism**: the replacement of a body part with a machine. In Arc, faith is counted by the number of implanted parts. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor.
+- **baptism**: the replacement of limbs with machines; with no doctors, internal organs are not replaced. In Arc, faith is counted by the number of implanted parts. The mechanical limbs the Arc fits take only simple commands read from shoulder, muscle, and cartilage movement. A direct neural link, moved by thought, has to be performed by a Free City doctor.
 - **Eastern Command**: the Arc's hereditary rifle guard. Its Commander is Bae Ujin.
 
 <a id="glossary-s6"></a>
@@ -71,7 +71,7 @@ The three factions share one frame. A person's step is set by the number of Stat
 - **I Ilseop**: heir of a medical house of neural-link medicine. Chair of the Board of the Free Cities.
 - **Go Ye-jin**: Hierophant of Arc, a former engineer. The believers call her the Messiah. She comes from the Free City.
 - **Min Ung-gi**: aide to I Ilseop.
-- **Ji Yeon-hui**: aide to Go Ye-jin. She has been Go Ye-jin's bodyguard since 2120.
+- **Ji Yeon-hui**: aide to Go Ye-jin. She has been Go Ye-jin's attendant since 2120.
 - **Bae Ujin**: Commander of the Arc's Eastern Command.
 - **Sin Jong-mok**: uses the callsign Baekya.
 - **Sin Jun**: Sin Jong-mok's son.

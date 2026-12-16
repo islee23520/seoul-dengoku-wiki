@@ -601,7 +601,7 @@ The Free City is not a single power. Each city stands on its own, and they hold 
 
 **C. Arc**
 
-Arc is a faith community that split from the Free City and settled in Gangnam-gu. Its Hierophant is Go Ye-jin, a former engineer, and the believers call her the Messiah. Her aide is Ji Yeon-hui, and the Commander of the Eastern Command, the hereditary rifle guard, is Bae Ujin. Believers receive baptism, the replacement of body parts with machines. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor. The culture of the faith is treated separately in [Faith and Culture](/wiki/Faith-Culture-Schism/).
+Arc is a faith community that split from the Free City and settled in Gangnam-gu. Its Hierophant is Go Ye-jin, a former engineer, and the believers call her the Messiah. Her aide is Ji Yeon-hui, and the Commander of the Eastern Command, the hereditary rifle guard, is Bae Ujin. Believers receive baptism, the replacement of limbs with machines. With no doctors, internal organs are not replaced, and the mechanical limbs the Arc fits take only simple commands read from shoulder, muscle, and cartilage movement. A direct neural link, moved by thought, has to be performed by a Free City doctor. The culture of the faith is treated separately in [Faith and Culture](/wiki/Faith-Culture-Schism/).
 
 <a id="세습-생업"></a>
 
@@ -693,7 +693,7 @@ The people known by name at the opening are listed below. English spellings foll
 | Go Ye-jin | Hierophant of Arc, a former engineer. The believers call her the Messiah. She comes from the Free City. She has no cover occupation. |
 | I Ilseop | Heir of a medical house of neural-link medicine. Chair of the Board of the Free City. |
 | Min Ung-gi | Aide to I Ilseop. |
-| Ji Yeon-hui | Aide to Go Ye-jin. She has been Go Ye-jin''s bodyguard since 2120. |
+| Ji Yeon-hui | Aide to Go Ye-jin. She has been Go Ye-jin''s attendant since 2120. |
 | Bae Ujin | Commander of the Arc''s Eastern Command, the Arc''s hereditary rifle guard. |
 | Sin Jong-mok | Callsign Baekya, linking Seonjeongneung and Suseo. |
 | Sin Jun | Sin Jong-mok''s son. |
@@ -726,7 +726,7 @@ The people known by name at the opening are listed below. English spellings foll
 
 **다. 아크**
 
-아크는 자유도시에서 갈라져 나와 강남구에 자리 잡은 신앙 공동체다. 교주는 엔지니어 출신 고예진(Go Ye-jin)이며, 신도들은 그를 메시아(Messiah)라고 부른다. 고예진의 측근은 지연희(Ji Yeon-hui)이고, 세습 소총 근위대 동방사의 사령관은 배우진(Bae Ujin)이다. 신도는 몸의 부위를 기계로 바꾸는 세례(baptism)를 받는다. 아크가 붙이는 기계 몸은 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다. 신앙의 문화는 [신앙과 문화](/wiki/Faith-Culture-Schism/)에서 따로 다룬다.
+아크는 자유도시에서 갈라져 나와 강남구에 자리 잡은 신앙 공동체다. 교주는 엔지니어 출신 고예진(Go Ye-jin)이며, 신도들은 그를 메시아(Messiah)라고 부른다. 고예진의 측근은 지연희(Ji Yeon-hui)이고, 세습 소총 근위대 동방사의 사령관은 배우진(Bae Ujin)이다. 신도는 팔다리를 기계로 바꾸는 세례(baptism)를 받는다. 의사가 없어 내장은 바꾸지 못하며, 아크가 붙이는 기계 사지는 어깨나 남은 근육·연골 움직임을 읽는 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다. 신앙의 문화는 [신앙과 문화](/wiki/Faith-Culture-Schism/)에서 따로 다룬다.
 
 <a id="세습-생업"></a>
 
@@ -818,7 +818,7 @@ The people known by name at the opening are listed below. English spellings foll
 | 고예진 | Go Ye-jin | 엔지니어 출신 아크 교주. 신도들은 메시아라고 부른다. 자유도시 출신이다. 위장 직업은 없다. |
 | 이일섭 | I Ilseop | 신경 연결 의술 의료 가문의 후계자. 자유도시 이사회장. |
 | 민웅기 | Min Ung-gi | 이일섭의 측근. |
-| 지연희 | Ji Yeon-hui | 고예진의 측근. 2120년부터 고예진의 경호원이다. |
+| 지연희 | Ji Yeon-hui | 고예진의 측근. 2120년부터 고예진의 수행원이다. |
 | 배우진 | Bae Ujin | 아크 동방사 사령관. 동방사는 아크의 세습 소총 근위대다. |
 | 신종목 | Sin Jong-mok | 호출부호는 백야. 선정릉과 수서를 잇는다. |
 | 신준 | Sin Jun | 신종목의 아들. |
@@ -1474,7 +1474,7 @@ Arc is a faith community that split from the Free City and settled in Gangnam-gu
 
 **B. Baptism**
 
-Believers replace parts of their bodies with machines. This is baptism. In Arc, faith is counted by the number of implanted parts. Arc teaches machine implantation as the way to endure the winter. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor. In winter flesh freezes and steel does not, and a machine arm does not get frostbite.
+Believers replace their limbs with machines. This is baptism; with no doctors, internal organs are not replaced. In Arc, faith is counted by the number of implanted parts. Arc teaches machine implantation as the way to endure the winter. The mechanical limbs the Arc fits take only simple commands read from shoulder, muscle, and cartilage movement. A direct neural link, moved by thought, has to be performed by a Free City doctor. In winter flesh freezes and steel does not, and a machine arm does not get frostbite.
 
 **C. Ranks and Ordination**
 
@@ -1484,7 +1484,7 @@ Arc''s arms are held by the Eastern Command, Arc''s hereditary rifle guard. Its 
 
 **D. The roll and the people beside it**
 
-Arc enters baptised believers in a roll. People outside the roll also work at Arc''s side. Ji Yeon-hui has been Go Ye-jin''s bodyguard since 2120 and is now her aide. She carries no machines in her body. A bodyguard does not need to be devout.
+Arc enters baptised believers in a roll. People outside the roll also work at Arc''s side. Ji Yeon-hui has been Go Ye-jin''s attendant since 2120 and is now her aide. She carries no machines in her body. An attendant does not need to be devout.
 
 ## The Arc Timeline
 
@@ -1509,7 +1509,7 @@ Higher-ranking houses retain humanoids for ledger checks, communication, escort 
 
 A heterosexual male head prefers female humanoid attendants, and a heterosexual female head prefers male attendants. Other orientations do not fix attendants to one gender. This preference concerns household admission, not a romantic or familial relationship. Duties, limits on obedience and refusal, custody, and maintenance responsibility are specified separately for each appointment.
 
-Go Ye-jin keeps no humanoid at her side. To command something better than oneself struck her as a contradiction. That is why her bodyguard is a person.
+Go Ye-jin keeps no humanoid at her side. To command something better than oneself as an underling struck her as a contradiction. That is why her attendant is a person.
 
 ## Sources
 
@@ -1534,7 +1534,7 @@ Go Ye-jin keeps no humanoid at her side. To command something better than onesel
 
 **나. 세례**
 
-신도는 몸의 부위를 기계로 바꾼다. 이것이 세례(baptism)다. 아크에서는 신앙을 이식한 부위 수로 센다. 아크는 기계 이식을 겨울을 견디는 방법으로 가르친다. 아크가 붙이는 기계 몸은 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다. 겨울에 살은 얼어도 쇠는 얼지 않고, 기계 팔은 동상에 걸리지 않는다.
+신도는 팔다리를 기계로 바꾼다. 이것이 세례(baptism)다. 의사가 없어 내장은 바꾸지 못하며, 아크에서는 신앙의 깊이를 이식한 부위 수로 센다. 아크는 기계 이식을 겨울을 견디는 방법으로 가르친다. 아크가 붙이는 기계 사지는 어깨나 남은 근육·연골 움직임을 읽는 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다. 겨울에 살은 얼어도 쇠는 얼지 않고, 기계 팔은 동상에 걸리지 않는다.
 
 **다. 계급과 서품**
 
@@ -1544,7 +1544,7 @@ Go Ye-jin keeps no humanoid at her side. To command something better than onesel
 
 **라. 명부와 곁의 사람**
 
-아크는 세례받은 신도를 명부에 적는다. 명부 밖의 사람도 아크의 곁에서 일한다. 지연희(Ji Yeon-hui)는 2120년부터 고예진의 경호원이고, 지금은 고예진의 측근이다. 몸에 기계가 없다. 경호원이 신앙까지 깊을 필요는 없다.
+아크는 세례받은 신도를 명부에 적는다. 명부 밖의 사람도 아크의 곁에서 일한다. 지연희(Ji Yeon-hui)는 2120년부터 고예진의 수행원이고, 지금은 고예진의 측근이다. 몸에 기계가 없다. 수행원이 신앙까지 깊을 필요는 없다.
 
 ## 아크의 연표
 
@@ -1569,7 +1569,7 @@ Go Ye-jin keeps no humanoid at her side. To command something better than onesel
 
 이성을 선호하는 남성 주인은 여성 휴머노이드를, 여성 주인은 남성 휴머노이드를 선호한다. 이성 선호가 아닌 주인의 수행원 성별은 한 방향으로 고정되지 않는다. 이 선호는 누구를 가문에 들일지에 관한 선택이며, 수행원과 주인의 연애 관계나 가족 관계를 뜻하지 않는다. 맡는 직무, 복종과 거부의 경계, 보관과 정비 책임은 각 관계에서 따로 정한다.
 
-고예진은 휴머노이드를 곁에 두지 않는다. 자기보다 나은 것을 부하로 부리는 것은 앞뒤가 맞지 않는다고 보기 때문이다. 그래서 고예진의 경호원은 사람이다.
+고예진은 휴머노이드를 곁에 두지 않는다. 자기보다 나은 것을 아랫사람처럼 부리는 것은 앞뒤가 맞지 않는다고 보기 때문이다. 그래서 고예진의 수행원은 사람이다.
 
 ## 출처
 
@@ -1763,7 +1763,7 @@ The three factions share one frame. A person''s step is set by the number of Sta
 
 ## Terms of the Faith
 
-- **baptism**: the replacement of a body part with a machine. In Arc, faith is counted by the number of implanted parts. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor.
+- **baptism**: the replacement of limbs with machines; with no doctors, internal organs are not replaced. In Arc, faith is counted by the number of implanted parts. The mechanical limbs the Arc fits take only simple commands read from shoulder, muscle, and cartilage movement. A direct neural link, moved by thought, has to be performed by a Free City doctor.
 - **Eastern Command**: the Arc''s hereditary rifle guard. Its Commander is Bae Ujin.
 
 <a id="glossary-s6"></a>
@@ -1774,7 +1774,7 @@ The three factions share one frame. A person''s step is set by the number of Sta
 - **I Ilseop**: heir of a medical house of neural-link medicine. Chair of the Board of the Free Cities.
 - **Go Ye-jin**: Hierophant of Arc, a former engineer. The believers call her the Messiah. She comes from the Free City.
 - **Min Ung-gi**: aide to I Ilseop.
-- **Ji Yeon-hui**: aide to Go Ye-jin. She has been Go Ye-jin''s bodyguard since 2120.
+- **Ji Yeon-hui**: aide to Go Ye-jin. She has been Go Ye-jin''s attendant since 2120.
 - **Bae Ujin**: Commander of the Arc''s Eastern Command.
 - **Sin Jong-mok**: uses the callsign Baekya.
 - **Sin Jun**: Sin Jong-mok''s son.
@@ -1892,7 +1892,7 @@ District names stay as names of the land, and the unit of rule is the station. T
 
 ## 신앙 용어
 
-- **세례**(baptism): 몸의 부위를 기계로 바꾸는 일. 아크에서는 신앙을 이식한 부위 수로 센다. 아크가 붙이는 기계 몸은 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다.
+- **세례**(baptism): 팔다리를 기계로 바꾸는 일. 의사가 없어 내장은 바꾸지 못한다. 아크에서는 신앙의 깊이를 이식한 부위 수로 센다. 아크가 붙이는 기계 사지는 어깨나 남은 근육·연골 움직임을 읽는 단순한 명령만 받는다. 생각으로 움직이는 신경 직결은 자유도시 의사가 시술해야 한다.
 - **동방사**(Eastern Command): 아크의 세습 소총 근위대. 사령관은 배우진이다.
 
 <a id="glossary-s6"></a>
@@ -1903,7 +1903,7 @@ District names stay as names of the land, and the unit of rule is the station. T
 - **이일섭**(I Ilseop): 신경 연결 의술 의료 가문의 후계자. 자유도시 이사회장.
 - **고예진**(Go Ye-jin): 엔지니어 출신 아크 교주. 신도들은 메시아라고 부른다. 자유도시 출신.
 - **민웅기**(Min Ung-gi): 이일섭의 측근.
-- **지연희**(Ji Yeon-hui): 고예진의 측근. 2120년부터 고예진의 경호원이다.
+- **지연희**(Ji Yeon-hui): 고예진의 측근. 2120년부터 고예진의 수행원이다.
 - **배우진**(Bae Ujin): 아크 동방사 사령관.
 - **신종목**(Sin Jong-mok): 호출부호 백야를 쓴다.
 - **신준**(Sin Jun): 신종목의 아들.
@@ -20527,7 +20527,7 @@ Scarcity made people pass their work on to their children, and that''s how rigid
 | 2112 | While repairing the Free City''s power grid, Go Ye-jin follows a dead cable and finds a station that isn''t on any map. |
 | 2112 to 2117 | She spends five years reading the manuals left there. |
 | Around 2117 | The first baptism. Twelve people. |
-| 2120 | At a negotiation with shelters near the Tancheon, Ji Yeon-hui becomes Go Ye-jin''s bodyguard. |
+| 2120 | At a negotiation with shelters near the Tancheon, Ji Yeon-hui becomes Go Ye-jin''s attendant. |
 | Around 2122 | The Gangnam shelters are joined under the name of the Arc. |
 | Winter 2126 | The present. Converts begin to disappear. |
 
@@ -20537,7 +20537,7 @@ When Go Ye-jin stopped the machines outside Seoul, people from the Gangnam shelt
 
 ## Winter 2126: The One Who Crosses the River
 
-Over two months, seven converts vanished from the Cheongdam and Samseong strongholds. All seven had been baptized less than a year before. The machine arm of one of them turned up on the Line 7 track under Cheongdam Station, its nerve terminals undone cleanly and in order. Someone had undone the baptism.
+Over two months, seven converts vanished from the Cheongdam and Samseong strongholds. All seven had been baptized less than a year before. The machine arm of one of them turned up on the Line 7 track under Cheongdam Station, its drive terminals undone cleanly and in order. Someone had undone the baptism.
 
 The Suseo radio room picked up the same call sign, "Baekya", on an old military frequency. The signal moved between Seonjeongneung and Suseo. Transmissions were caught on eleven nights, and people vanished on eleven nights. The last known positions run from Cheongdam Station to the Cheongdam Bridge and on to Jayang. The Cheongdam Bridge is where the old Line 7 crossed the Han, and from Jayang on it''s the north bank. On each of those nights, one unfamiliar man was seen at the south end of the bridge.
 
@@ -20589,7 +20589,7 @@ AI가 직접 죽인 사람은 없다. 사람들은 추위를 피해 지하철역
 | 2112 | 고예진이 자유도시 전력망을 고치다 죽은 케이블을 따라가 지도에 없는 역을 찾는다. |
 | 2112~2117 | 그곳에 남은 매뉴얼을 다섯 해 동안 읽는다. |
 | 2117 무렵 | 첫 세례. 열두 명이다. |
-| 2120 | 탄천 쪽 대피소 교섭 자리에서 지연희가 고예진의 경호원이 된다. |
+| 2120 | 탄천 쪽 대피소 교섭 자리에서 지연희가 고예진의 수행원이 된다. |
 | 2122 무렵 | 강남 대피소들이 아크라는 이름으로 묶인다. |
 | 2126 겨울 | 현재. 개종자들이 사라지기 시작한다. |
 
@@ -20599,7 +20599,7 @@ AI가 직접 죽인 사람은 없다. 사람들은 추위를 피해 지하철역
 
 ## 2126년 겨울: 강을 건너는 사람
 
-두 달 동안 청담과 삼성 쪽 거점에서 개종자 일곱 명이 사라졌다. 일곱 명 모두 세례를 받은 지 일 년이 안 됐다. 그 가운데 한 사람의 기계 팔이 청담역 아래 7호선 선로에서 나왔는데, 신경 단자가 순서대로 깨끗하게 풀려 있었다. 누군가 세례를 풀어 준 것이다.
+두 달 동안 청담과 삼성 쪽 거점에서 개종자 일곱 명이 사라졌다. 일곱 명 모두 세례를 받은 지 일 년이 안 됐다. 그 가운데 한 사람의 기계 팔이 청담역 아래 7호선 선로에서 나왔는데, 구동 단자가 순서대로 깨끗하게 풀려 있었다. 누군가 세례를 풀어 준 것이다.
 
 수서 통신실은 옛 군용 주파수에서 같은 호출부호 "백야"를 잡았다. 신호는 선정릉과 수서 사이를 오갔다. 교신이 잡힌 밤은 열한 번이었고, 사람이 사라진 밤도 열한 번이었다. 마지막 위치들은 청담역, 청담대교, 자양으로 이어진다. 청담대교는 옛 7호선이 한강을 건너던 다리이며, 자양부터는 강북이다. 다리 남단에서는 같은 밤마다 처음 보는 남자 한 명이 목격됐다.
 
@@ -20675,9 +20675,9 @@ Arc holds Gangnam-gu and split off from the Free City. Go Ye-jin, raised in a Fr
 
 The story opens in winter 2126.
 
-The same day, her bodyguard Ji Yeon-hui reported missing converts. Over two months, seven people had disappeared from the outposts around Cheongdam and Samseong, and more if unregistered people were counted. In winter, people vanish as a matter of course, freezing to death, caught in tunnel collapses, or taken by the drones drifting outside Seoul, so at first Go Ye-jin considered the number ordinary for the season. But when it emerged that all seven had been baptized less than a year earlier, she ordered Ji Yeon-hui to bring evidence.
+The same day, her attendant Ji Yeon-hui reported missing converts. Over two months, seven people had disappeared from the outposts around Cheongdam and Samseong, and more if unregistered people were counted. In winter, people vanish as a matter of course, freezing to death, caught in tunnel collapses, or taken by the drones drifting outside Seoul, so at first Go Ye-jin considered the number ordinary for the season. But when it emerged that all seven had been baptized less than a year earlier, she ordered Ji Yeon-hui to bring evidence.
 
-Nine days later, Ji Yeon-hui returned with a mechanical arm found on the Line 7 tracks beneath Cheongdam Station, near the exit toward the Han River. It ran from the elbow to the fingertips and bore the Arc''s mark and a baptism number, confirming it belonged to one of the seven missing. The nerve terminals had not been torn out; someone who knew the terminal sequence had undone them one by one with tools. Go Ye-jin revised her hypothesis: someone was undoing baptisms and leading the faithful across the river. Beyond Cheongdam Station lies Cheongdam Bridge, where the old Line 7 crossed the Han River, and from Jayang at its northern end, it is the north bank.
+Nine days later, Ji Yeon-hui returned with a mechanical arm found on the Line 7 tracks beneath Cheongdam Station, near the exit toward the Han River. It ran from the elbow to the fingertips and bore the Arc''s mark and a baptism number, confirming it belonged to one of the seven missing. The drive terminals had not been torn out; someone who knew the terminal sequence had undone them one by one with tools. Go Ye-jin revised her hypothesis: someone was undoing baptisms and leading the faithful across the river. Beyond Cheongdam Station lies Cheongdam Bridge, where the old Line 7 crossed the Han River, and from Jayang at its northern end, it is the north bank.
 
 In her third report, Ji Yeon-hui presented radio recordings, entry logs from the Cheongdam checkpoint, and a map. The Suseo communications room had intercepted the same call sign, "Baekya," on an old military frequency, with the signal moving between Seonjeongneung and Suseo. Transmissions had been picked up on eleven nights, and converts and unregistered people had vanished on eleven nights, with every date matching. The last known locations of the missing formed a single line: Cheongdam Station, Cheongdam Bridge, Jayang. On each of those nights, an unfamiliar man was seen at the southern end of the bridge. There was no sign that the people whose baptisms had been reversed were taken by force. Go Ye-jin ordered Ji Yeon-hui to bring that person back alive, even if it meant going all the way to the north bank, so that she could see for herself why people were following him.
 
@@ -20748,9 +20748,9 @@ In her third report, Ji Yeon-hui presented radio recordings, entry logs from the
 
 개막 시점은 2126년 겨울이다.
 
-같은 날 경호원 지연희가 개종자 실종을 보고했다. 두 달 동안 청담과 삼성 쪽 거점에서 일곱 명이 사라졌고, 명부 밖 사람까지 치면 더 많았다. 겨울에는 얼어 죽거나 터널이 무너지거나 서울 밖을 떠도는 드론에 걸려 원래 사람이 없어지므로, 고예진은 처음에 이 숫자를 평년 수준으로 보았다. 그러나 일곱 명 모두 세례를 받은 지 일 년이 되지 않았다는 점이 드러나자 증거를 가져오라고 지시했다.
+같은 날 수행원 지연희가 개종자 실종을 보고했다. 두 달 동안 청담과 삼성 쪽 거점에서 일곱 명이 사라졌고, 명부 밖 사람까지 치면 더 많았다. 겨울에는 얼어 죽거나 터널이 무너지거나 서울 밖을 떠도는 드론에 걸려 원래 사람이 없어지므로, 고예진은 처음에 이 숫자를 평년 수준으로 보았다. 그러나 일곱 명 모두 세례를 받은 지 일 년이 되지 않았다는 점이 드러나자 증거를 가져오라고 지시했다.
 
-아흐레 뒤 지연희는 청담역 아래 7호선 선로, 한강 쪽 출구 근처에서 기계 팔 하나를 찾아왔다. 팔꿈치부터 손끝까지였고 아크 각인과 세례 번호가 찍혀 있어 사라진 일곱 명 중 한 사람의 것으로 확인되었다. 신경 단자는 뜯긴 것이 아니라 단자 순서를 아는 사람이 공구로 하나씩 푼 것이었다. 고예진은 누군가 세례를 풀어 신도를 데리고 강을 건넌다고 가설을 고쳤다. 청담역 너머는 옛 7호선이 한강을 건너던 청담대교이고, 북쪽 끝 자양부터는 강북이다.
+9일 뒤 지연희는 청담역 아래 7호선 선로, 한강 쪽 출구 근처에서 기계 팔 하나를 찾아왔다. 팔꿈치부터 손끝까지였고 아크 각인과 세례 번호가 찍혀 있어 사라진 일곱 명 중 한 사람의 것으로 확인되었다. 구동 단자는 뜯긴 것이 아니라 단자 순서를 아는 사람이 공구로 하나씩 푼 것이었다. 고예진은 누군가 세례를 풀어 신도를 데리고 강을 건넌다고 가설을 고쳤다. 청담역 너머는 옛 7호선이 한강을 건너던 청담대교이고, 북쪽 끝 자양부터는 강북이다.
 
 세 번째 보고에서 지연희는 무전 녹음, 청담 검문소 출입 기록, 지도를 내놓았다. 수서 통신실이 옛 군용 주파수에서 "백야"라는 같은 호출부호를 감청했고, 신호는 선정릉과 수서 사이를 오갔다. 교신이 잡힌 밤은 열한 번이었고, 개종자와 명부 밖 사람이 사라진 밤도 열한 번으로 날짜가 모두 겹쳤다. 사라진 사람들의 마지막 위치는 청담역, 청담대교, 자양으로 한 줄을 이루었고, 같은 밤마다 다리 남단에서 처음 보는 남자 한 명이 목격되었다. 세례를 되돌린 사람들에게 끌려간 흔적은 없었다. 고예진은 지연희에게 그 사람을 강북까지 가서라도 살려서 잡아 오라고 명령했다. 사람들이 왜 따라가는지 직접 확인하기 위해서였다.
 

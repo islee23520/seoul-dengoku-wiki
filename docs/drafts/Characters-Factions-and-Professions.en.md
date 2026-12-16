@@ -18,7 +18,7 @@ The Free City is not a single power. Each city stands on its own, and they hold 
 
 **C. Arc**
 
-Arc is a faith community that split from the Free City and settled in Gangnam-gu. Its Hierophant is Go Ye-jin, a former engineer, and the believers call her the Messiah. Her aide is Ji Yeon-hui, and the Commander of the Eastern Command, the hereditary rifle guard, is Bae Ujin. Believers receive baptism, the replacement of body parts with machines. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor. The culture of the faith is treated separately in [Faith and Culture](/wiki/Faith-Culture-Schism/).
+Arc is a faith community that split from the Free City and settled in Gangnam-gu. Its Hierophant is Go Ye-jin, a former engineer, and the believers call her the Messiah. Her aide is Ji Yeon-hui, and the Commander of the Eastern Command, the hereditary rifle guard, is Bae Ujin. Believers receive baptism, the replacement of limbs with machines. With no doctors, internal organs are not replaced, and the mechanical limbs the Arc fits take only simple commands read from shoulder, muscle, and cartilage movement. A direct neural link, moved by thought, has to be performed by a Free City doctor. The culture of the faith is treated separately in [Faith and Culture](/wiki/Faith-Culture-Schism/).
 
 <a id="세습-생업"></a>
 
@@ -110,7 +110,7 @@ The people known by name at the opening are listed below. English spellings foll
 | Go Ye-jin | Hierophant of Arc, a former engineer. The believers call her the Messiah. She comes from the Free City. She has no cover occupation. |
 | I Ilseop | Heir of a medical house of neural-link medicine. Chair of the Board of the Free City. |
 | Min Ung-gi | Aide to I Ilseop. |
-| Ji Yeon-hui | Aide to Go Ye-jin. She has been Go Ye-jin's bodyguard since 2120. |
+| Ji Yeon-hui | Aide to Go Ye-jin. She has been Go Ye-jin's attendant since 2120. |
 | Bae Ujin | Commander of the Arc's Eastern Command, the Arc's hereditary rifle guard. |
 | Sin Jong-mok | Callsign Baekya, linking Seonjeongneung and Suseo. |
 | Sin Jun | Sin Jong-mok's son. |

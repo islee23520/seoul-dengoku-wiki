@@ -43,7 +43,7 @@ Scarcity made people pass their work on to their children, and that's how rigid 
 | 2112 | While repairing the Free City's power grid, Go Ye-jin follows a dead cable and finds a station that isn't on any map. |
 | 2112 to 2117 | She spends five years reading the manuals left there. |
 | Around 2117 | The first baptism. Twelve people. |
-| 2120 | At a negotiation with shelters near the Tancheon, Ji Yeon-hui becomes Go Ye-jin's bodyguard. |
+| 2120 | At a negotiation with shelters near the Tancheon, Ji Yeon-hui becomes Go Ye-jin's attendant. |
 | Around 2122 | The Gangnam shelters are joined under the name of the Arc. |
 | Winter 2126 | The present. Converts begin to disappear. |
 
@@ -53,7 +53,7 @@ When Go Ye-jin stopped the machines outside Seoul, people from the Gangnam shelt
 
 ## Winter 2126: The One Who Crosses the River
 
-Over two months, seven converts vanished from the Cheongdam and Samseong strongholds. All seven had been baptized less than a year before. The machine arm of one of them turned up on the Line 7 track under Cheongdam Station, its nerve terminals undone cleanly and in order. Someone had undone the baptism.
+Over two months, seven converts vanished from the Cheongdam and Samseong strongholds. All seven had been baptized less than a year before. The machine arm of one of them turned up on the Line 7 track under Cheongdam Station, its drive terminals undone cleanly and in order. Someone had undone the baptism.
 
 The Suseo radio room picked up the same call sign, "Baekya", on an old military frequency. The signal moved between Seonjeongneung and Suseo. Transmissions were caught on eleven nights, and people vanished on eleven nights. The last known positions run from Cheongdam Station to the Cheongdam Bridge and on to Jayang. The Cheongdam Bridge is where the old Line 7 crossed the Han, and from Jayang on it's the north bank. On each of those nights, one unfamiliar man was seen at the south end of the bridge.
 
