@@ -104,7 +104,7 @@ Apart from station rank, bodies that carry out particular work have their own ra
 | Officer corps | Government | Military ranks. The officer class exists only in the Government |
 | White Cross Corps | Government | Head of corps, first-aid worker, transport worker. A first-aid and transport body with no doctors |
 | Dongbangsa | Arc | The Arc's hereditary rifle guard. Its commander is Bae Ujin |
-| Arc officiants | Arc | Who they are is undecided |
+| Arc opening hierarchy | Arc | Alongside 3 Hierophant direct stations: Cardinal Yi Hong-won (10 NW), Bishops Jeong Yura (6 SE) and O Gyeongjae (5 NE), Daechi Division Chief Jeong Hojun; Eastern Command (Bae Ujin) separated |
 
 Why doctors and officers are found in only one faction each is undecided.
 

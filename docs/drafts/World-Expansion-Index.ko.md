@@ -6,7 +6,7 @@ model: cpa/claude-opus-5-5
 이 색인은 위키의 문서와 진입점을 분류별로 모은다. 세계 구조를 차례대로 읽으려면 [세계 서사 총람](/wiki/World-Narrative-Atlas/)에서 시작하고, 낱말 뜻은 [용어 사전](/wiki/Glossary/)에서 찾는다.
 
 - 진입점: [세계 서사 총람](/wiki/World-Narrative-Atlas/) · [서울의 세 세력](/wiki/Sixteen-States/) · [세력](/wiki/factions/) · [인물](/wiki/people/) · [서울 영토 지도](/wiki/map/) · [갱신 이력](/wiki/updates/)
-- 문서 59개 · 생태 집단 도감 26개(G01~G26) · 운영 조직 22개 · 합성 인격 48개 · 서울 밖 전구 5개
+- 문서 57개 · 생태 집단 도감 20개(G01~G18, G25~G26) · 3세력 역 거점 307곳 · 공개 기록 합성 휴머노이드 1인(이연) · 서울 밖 봉쇄선 단일 문서
 
 ## 분류별 문서
 

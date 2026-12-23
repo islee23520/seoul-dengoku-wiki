@@ -6,7 +6,7 @@ model: cpa/claude-opus-5-5
 This index gathers the wiki's articles and entry points by category. To read the world's structure in order, start with the [World Narrative Atlas](/wiki/World-Narrative-Atlas/); look up word meanings in the [Glossary](/wiki/Glossary/).
 
 - Entry points: [World Narrative Atlas](/wiki/World-Narrative-Atlas/) · [The Three Factions of Seoul](/wiki/Sixteen-States/) · [Factions](/wiki/factions/) · [People](/wiki/people/) · [Territory Map](/wiki/map/) · [Update History](/wiki/updates/)
-- 59 articles · 26 ecology group dossiers (G01 to G26) · 22 operating organizations · 48 synthetic personas · 5 theaters outside Seoul
+- 57 articles · 20 ecology group dossiers (G01 to G18, G25 to G26) · 307 faction station strongholds · 1 publicly recorded synthetic humanoid (I Yeon) · single Outside Seoul cordon article
 
 ## Articles by Category
 

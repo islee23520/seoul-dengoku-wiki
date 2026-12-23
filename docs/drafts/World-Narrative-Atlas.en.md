@@ -70,7 +70,7 @@ Daily life is covered in [Food Culture](/wiki/Food-Culture/). Residents receive 
 
 ## Ecology Compendium
 
-The [Seoul Ecology and Variant Bestiary](/wiki/Hostile-Ecology-Index/) leads to twenty-six group dossiers, G01 to G26. They fall into four classes.
+The [Seoul Ecology and Variant Bestiary](/wiki/Hostile-Ecology-Index/) leads to twenty group dossiers (G01 to G18 and G25 to G26, excluding retired numbers G19 to G24). They fall into four classes.
 
 | Class | Groups |
 |---|---|
@@ -88,7 +88,7 @@ How people and machines settled together inside the stations is in [People and M
 
 ## Geography and the Map
 
-[The Structure of the World Map](/wiki/World-Map-Construction/) builds on Seoul's 25 districts and 315 stations reconciled from 334 observed name rows. The station list is in the [Rail Station Catalog Connected to Seoul](/wiki/Seoul-Station-Catalog/), and surface holdings and station depth are in [World Map](/wiki/World-and-Subway-Layers/). The areas inside a station are covered in [Entering the Station Interior](/wiki/Station-Interior-Construction/), stations, tunnels, and the waterfront in [The Structures Compendium](/wiki/Structures/), and the uses of buildings in [River, Gu, and Dong Building Reuse](/wiki/Building-Reuse-Geography/). The land outside Seoul is covered in [Outside Seoul](/wiki/External-Theaters/).
+[The Structure of the World Map](/wiki/World-Map-Construction/) builds on Seoul's 25 districts and 307 faction station strongholds (312 physical station nodes). The station list is in the [Rail Station Catalog Connected to Seoul](/wiki/Seoul-Station-Catalog/), and surface holdings and station depth are in [World Map](/wiki/World-and-Subway-Layers/). The areas inside a station are covered in [Entering the Station Interior](/wiki/Station-Interior-Construction/), stations, tunnels, and the waterfront in [The Structures Compendium](/wiki/Structures/), and the uses of buildings in [River, Gu, and Dong Building Reuse](/wiki/Building-Reuse-Geography/). The land outside Seoul is covered in [Outside Seoul](/wiki/External-Theaters/).
 
 The interactive map is on the [Territory Map](/wiki/map/) page.
 

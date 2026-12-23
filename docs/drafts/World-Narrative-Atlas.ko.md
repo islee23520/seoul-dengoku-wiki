@@ -70,7 +70,7 @@ model: cpa/claude-opus-5-5
 
 ## 생태 도감
 
-[서울 생태·변이 도감](/wiki/Hostile-Ecology-Index/)은 G01부터 G26까지 스물여섯 집단 도감으로 이어진다. 분류는 넷이다.
+[서울 생태·변이 도감](/wiki/Hostile-Ecology-Index/)은 폐기된 감염자 번호(G19~G24)를 제외한 스무 개 집단 도감(G01~G18, G25~G26)으로 이어진다. 분류는 넷이다.
 
 | 분류 | 집단 |
 |---|---|
@@ -88,7 +88,7 @@ model: cpa/claude-opus-5-5
 
 ## 지리와 지도
 
-[세계 지도의 구성](/wiki/World-Map-Construction/)은 서울의 25개 자치구와 관측 명칭 334행을 대조한 역 315곳을 뼈대로 삼는다. 역 목록은 [서울 연결 철도 역 카탈로그](/wiki/Seoul-Station-Catalog/)에, 지상 점유와 역의 깊이는 [세계 지도](/wiki/World-and-Subway-Layers/)에 있다. 역 안의 구역은 [역 내부에 들어가면](/wiki/Station-Interior-Construction/)이, 역과 터널과 수변은 [구조물 총람](/wiki/Structures/)이, 건물의 쓰임은 [강·구·동 건물 재사용](/wiki/Building-Reuse-Geography/)이 다룬다. 서울 밖은 [서울 밖](/wiki/External-Theaters/)이 다룬다.
+[세계 지도의 구성](/wiki/World-Map-Construction/)은 서울의 25개 자치구와 3세력 역 거점 307곳(물리 역 노드 312행)을 뼈대로 삼는다. 역 목록은 [서울 연결 철도 역 카탈로그](/wiki/Seoul-Station-Catalog/)에, 지상 점유와 역의 깊이는 [세계 지도](/wiki/World-and-Subway-Layers/)에 있다. 역 안의 구역은 [역 내부에 들어가면](/wiki/Station-Interior-Construction/)이, 역과 터널과 수변은 [구조물 총람](/wiki/Structures/)이, 건물의 쓰임은 [강·구·동 건물 재사용](/wiki/Building-Reuse-Geography/)이 다룬다. 서울 밖은 [서울 밖](/wiki/External-Theaters/)이 다룬다.
 
 인터랙티브 지도는 [서울 영토 지도](/wiki/map/)에서 볼 수 있다.
 

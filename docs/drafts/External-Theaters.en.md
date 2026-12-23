@@ -53,4 +53,4 @@ The outside is a closed door for all three factions. So it isn't where stories s
 - Above-ground sites close to the outside (greenhouses, maintenance sheds, surface entrances) are exposed first.
 - People who claim to have been outside are rare, and their word is recorded only with evidence.
 
-Whether the winter is seasonal or permanent, and how long the outside machines will last, hasn't been decided.
+The winter persists as a permanent freeze without physical thaw (seasonal words follow the calendar and solar terms), while how long the outside machines will last has not been decided.

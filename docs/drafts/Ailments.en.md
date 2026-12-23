@@ -30,7 +30,7 @@ Station tanks raised carp, crucian carp and catfish (hereafter "tank fish"). The
 
 **E. The first summer**
 
-In 2124, a box of counterfeit medicine appeared at a Seoul Station auction. Ryu Eunbi cut off all White Cross transactions at that auction. Jeong Hojun, life safety research lead at the Magok research facility, opened the seal of a sample in the Yangjae archive.
+In 2124, a box of counterfeit medicine appeared at a Seoul Station auction. Ryu Eunbi cut off all White Cross transactions at that auction. Jeong Hojun, Division Chief of the Arc's Daechi Life-Safety Research Institute, opened the seal of a sample in the Daechi research archive.
 
 **F. The Flood-Mold Breath Cluster**
 
@@ -52,7 +52,7 @@ The medical officer checked the sealing tape before dosing. Discolored tablets a
 
 **D. Symptoms by case**
 
-Medics screen out medicine with damaged seals or poor storage conditions before administering it. In 2124, Jeong Hojun opened the seal of a counterfeit medicine sample in the Yangjae archive.
+Medics screen out medicine with damaged seals or poor storage conditions before administering it. In 2124, Jeong Hojun opened the seal of a counterfeit medicine sample in the Daechi research archive.
 
 E. The 2124 counterfeit medicine auction
 
