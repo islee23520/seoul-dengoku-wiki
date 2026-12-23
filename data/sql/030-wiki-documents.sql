@@ -30,7 +30,7 @@ Station tanks raised carp, crucian carp and catfish (hereafter "tank fish"). The
 
 **E. The first summer**
 
-In 2124, a box of counterfeit medicine appeared at a Seoul Station auction. Ryu Eunbi cut off all White Cross transactions at that auction. Jeong Hojun, life safety research lead at the Magok research facility, opened the seal of a sample in the Yangjae archive.
+In 2124, a box of counterfeit medicine appeared at a Seoul Station auction. Ryu Eunbi cut off all White Cross transactions at that auction. Jeong Hojun, Division Chief of the Arc''s Daechi Life-Safety Research Institute, opened the seal of a sample in the Daechi research archive.
 
 **F. The Flood-Mold Breath Cluster**
 
@@ -52,7 +52,7 @@ The medical officer checked the sealing tape before dosing. Discolored tablets a
 
 **D. Symptoms by case**
 
-Medics screen out medicine with damaged seals or poor storage conditions before administering it. In 2124, Jeong Hojun opened the seal of a counterfeit medicine sample in the Yangjae archive.
+Medics screen out medicine with damaged seals or poor storage conditions before administering it. In 2124, Jeong Hojun opened the seal of a counterfeit medicine sample in the Daechi research archive.
 
 E. The 2124 counterfeit medicine auction
 
@@ -125,7 +125,7 @@ First floors in the flood zones south of the Han and along the tributaries were 
 
 **마. 첫해 여름**
 
-2124년 가짜 약 상자가 서울역 경매에 올랐다. 흰십자단 단장 류은비는 해당 경매 거래를 모두 끊었다. 마곡 연구시설 생명안전 연구책임자 정호준은 양재 서고에 들어온 표본의 봉인을 열었다.
+2124년 가짜 약 상자가 서울역 경매에 올랐다. 흰십자단 단장 류은비는 해당 경매 거래를 모두 끊었다. 아크 대치 생명안전 연구소 본부장 정호준은 연구소 서고에 들어온 표본의 봉인을 열었다.
 
 **바. 침수곰팡이호흡단**
 
@@ -147,7 +147,7 @@ First floors in the flood zones south of the Han and along the tributaries were 
 
 **라. 복용 사례별 증상**
 
-의무원은 봉인이 훼손되거나 보관 상태가 나쁜 약을 투약 전에 가려낸다. 2124년 정호준은 양재 서고에 들어온 가짜 약 표본의 봉인을 열었다.
+의무원은 봉인이 훼손되거나 보관 상태가 나쁜 약을 투약 전에 가려낸다. 2124년 정호준은 대치 연구소 서고에 들어온 가짜 약 표본의 봉인을 열었다.
 
 마. 2124년 가짜 약 경매
 
@@ -593,7 +593,7 @@ At the opening in 2126, Seoul is divided among three factions. The fourteen dist
 
 **A. The Government**
 
-On paper the Government keeps the ministries of the three branches of the Republic of Korea and a multiparty system. In practice there are only two parties: the ruling OMO Party, which holds the citizen ledger and to which the previous President belonged (led by Kim Yeongyu), and the opposition Claw Party (leader and members undetermined). At the top is the President, who serves for life. At the opening the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu, who inherited the leadership of the ruling OMO Party, is the sole and leading candidate. The Government recognizes as citizens only the people entered in its own registers. It regards the land across the river as where barbarians live.
+On paper the Government keeps the ministries of the three branches of the Republic of Korea and a multiparty system. In practice there are only two parties: the ruling OMO Party, which holds the citizen ledger and to which the previous President belonged (led by Kim Yeongyu), and the opposition Claw Party (led by Gang Ye-jun, with Jo I-rok as liaison). At the top is the President, who serves for life. At the opening the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu, who inherited the leadership of the ruling OMO Party, is the sole and leading candidate. The Government recognizes as citizens only the people entered in its own registers. It regards the land across the river as where barbarians live.
 
 **B. The Free City**
 
@@ -718,7 +718,7 @@ The people known by name at the opening are listed below. English spellings foll
 
 **가. 정부**
 
-정부는 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지한다. 실제로는 전임 대통령이 속했던 장부를 쥔 집권당 OMO당(OMO Party, 당수 김연규)과 야당 클로당(Claw Party, 당수·당원 미정) 두 당뿐이다. 최상단은 대통령(President)이며 종신이다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 집권 OMO당의 당수 자리를 이어받은 김연규(Kim Yeongyu)가 단독이자 유력 후보다. 정부는 자기 장부에 기록된 사람만 국민으로 인정한다. 강 건너는 야만인들 사는 데라고 생각한다.
+정부는 서류상으로는 대한민국의 삼권을 대표하는 부처와 다당제를 유지한다. 실제로는 전임 대통령이 속했던 장부를 쥔 집권당 OMO당(OMO Party, 당수 김연규)과 야당 클로당(Claw Party, 당수 강예준·연락관 조이록) 두 당뿐이다. 최상단은 대통령(President)이며 종신이다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 집권 OMO당의 당수 자리를 이어받은 김연규(Kim Yeongyu)가 단독이자 유력 후보다. 정부는 자기 장부에 기록된 사람만 국민으로 인정한다. 강 건너는 야만인들 사는 데라고 생각한다.
 
 **나. 자유도시**
 
@@ -1406,7 +1406,7 @@ The outside is a closed door for all three factions. So it isn''t where stories 
 - Above-ground sites close to the outside (greenhouses, maintenance sheds, surface entrances) are exposed first.
 - People who claim to have been outside are rare, and their word is recorded only with evidence.
 
-Whether the winter is seasonal or permanent, and how long the outside machines will last, hasn''t been decided.
+The winter persists as a permanent freeze without physical thaw (seasonal words follow the calendar and solar terms), while how long the outside machines will last has not been decided.
 ', '<a id="External-Theaters-heading-0001"></a>
 
 서울 밖은 대정전 때 쓰던 전쟁 기계들이 마지막 명령을 따라 아직도 돌아다니는 땅이다. 서울 사람들은 그 땅을 거의 모른다. 이 문서는 서울에서 보이는 바깥만 적는다.
@@ -1456,7 +1456,7 @@ AI는 서울의 공동 적이 아니다. 바깥 기계는 AI가 보낸 군대가
 - 바깥에 가까운 지상 시설(온실, 정비고, 지상 출입구)이 가장 먼저 노출된다.
 - 바깥을 다녀왔다는 사람은 드물고, 그 말은 증거가 있을 때만 기록한다.
 
-겨울이 계절인지 영구인지, 바깥 기계가 언제까지 버틸지는 정해지지 않았다.
+겨울은 물리적 해빙이 없는 영구 한겨울로 이어지며(계절 표현은 달력과 절기에 따른 관념적 용법이다), 바깥 기계가 언제까지 버틸지는 정해지지 않았다.
 ');
 INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, body_ko_md) VALUES ('Faith-Culture-Schism', 'The Faith-and-Culture Schism', '신앙과 문화의 분열', 'culture', 2, '**A. The Era**
 
@@ -1478,7 +1478,7 @@ Believers replace their limbs with machines. This is baptism; with no doctors, i
 
 **C. Ranks and Ordination**
 
-Arc''s ranks are Stationmaster, Division Chief, Bishop and Cardinal, and the top is the Hierophant. A person holding one station is a Stationmaster, one leading two to four Stationmasters is a Division Chief, one leading five to nine is a Bishop, and one with ten or more Stationmasters under them in total is a Cardinal. Cardinals are ordained by the Hierophant. Those who qualify but are not ordained become a source of conflict inside Arc. Who will lead Arc''s rites is undecided.
+Arc''s ranks are Stationmaster, Division Chief, Bishop and Cardinal, and the top is the Hierophant. A person holding one station is a Stationmaster, one leading two to four Stationmasters is a Division Chief, one leading five to nine is a Bishop, and one with ten or more Stationmasters under them in total is a Cardinal. Cardinals are ordained by the Hierophant. Those who qualify but are not ordained become a source of conflict inside Arc. At the opening, Cardinal Yi Hong-won (ten northwestern stations) and Bishops Jeong Yura (six southeastern stations) and O Gyeongjae (five northeastern stations) oversee their sectors beneath Hierophant Go Ye-jin''s three direct stations, while the Eastern Command (Commander Bae Ujin) is separated as a military chain.
 
 Arc''s arms are held by the Eastern Command, Arc''s hereditary rifle guard. Its Commander is Bae Ujin.
 
@@ -1538,7 +1538,7 @@ Go Ye-jin keeps no humanoid at her side. To command something better than onesel
 
 **다. 계급과 서품**
 
-아크의 계급은 역장, 본부장, 주교, 추기경이고, 최상단은 교주다. 역 하나를 가진 사람이 역장, 역장 둘에서 넷을 거느린 사람이 본부장, 다섯에서 아홉을 거느린 사람이 주교, 산하 역장이 모두 열 명 이상인 사람이 추기경이다. 추기경은 교주가 서품한다. 자격을 갖추고도 서품받지 못한 사람은 아크 안의 갈등이 된다. 의례를 맡는 아크 사제를 누구로 둘지는 미정이다.
+아크의 계급은 역장, 본부장, 주교, 추기경이고, 최상단은 교주다. 역 하나를 가진 사람이 역장, 역장 둘에서 넷을 거느린 사람이 본부장, 다섯에서 아홉을 거느린 사람이 주교, 산하 역장이 모두 열 명 이상인 사람이 추기경이다. 추기경은 교주가 서품한다. 자격을 갖추고도 서품받지 못한 사람은 아크 안의 갈등이 된다. 개막 시점에는 교주 고예진 직할 3역 아래 추기경 이홍원(서북 10역)과 주교 정유라(남동 6역)·오경재(북동 5역)가 각 권역을 맡고, 동방사(사령관 배우진)는 군사 직제로 분리되어 있다.
 
 아크의 무장은 동방사가 맡는다. 동방사는 아크의 세습 소총 근위대이고, 사령관은 배우진이다.
 
@@ -1757,7 +1757,7 @@ The three factions share one frame. A person''s step is set by the number of Sta
 ## Parties
 
 - **OMO Party**: one of the Government''s two parties. It is the ruling party that holds the ledger, and the party to which the previous President belonged. The ledger is the register and records administration that decides who is recognized as a citizen. Its leader is Kim Yeongyu, and its members are Kim Yeongyu and Bak Seong-su. Kim Yeongyu inherited the leadership of this party, which is why, despite having no military command experience, he is the sole and leading candidate in the election for the vacant presidency.
-- **Claw Party**: the opposition party among the Government''s two parties. Its leader and members are not yet determined.
+- **Claw Party**: the opposition party among the Government''s two parties, led by Gang Ye-jun with Jo I-rok as liaison.
 
 <a id="glossary-s5"></a>
 
@@ -1886,7 +1886,7 @@ District names stay as names of the land, and the unit of rule is the station. T
 ## 정당
 
 - **OMO당**(OMO Party): 정부의 두 당 가운데 하나로, 전임 대통령이 속했던 장부를 쥔 집권당이다. 장부는 누가 국민으로 인정되는지 정하는 명부와 기록 행정이다. 당수는 김연규이고, 당원은 김연규와 박성수다. 김연규는 이 당의 당수 자리를 이어받았으며, 그래서 군 지휘 경력이 없는데도 대통령 공석 선거의 단독 후보이자 유력 후보다.
-- **클로당**(Claw Party): 정부의 두 당 가운데 하나인 야당이다. 당수와 당원은 미정이다.
+- **클로당**(Claw Party): 정부의 두 당 가운데 하나인 야당이다. 당수는 강예준이고 연락관은 조이록이다.
 
 <a id="glossary-s5"></a>
 
@@ -20034,7 +20034,7 @@ Apart from station rank, bodies that carry out particular work have their own ra
 | Officer corps | Government | Military ranks. The officer class exists only in the Government |
 | White Cross Corps | Government | Head of corps, first-aid worker, transport worker. A first-aid and transport body with no doctors |
 | Dongbangsa | Arc | The Arc''s hereditary rifle guard. Its commander is Bae Ujin |
-| Arc officiants | Arc | Who they are is undecided |
+| Arc opening hierarchy | Arc | Alongside 3 Hierophant direct stations: Cardinal Yi Hong-won (10 NW), Bishops Jeong Yura (6 SE) and O Gyeongjae (5 NE), Daechi Division Chief Jeong Hojun; Eastern Command (Bae Ujin) separated |
 
 Why doctors and officers are found in only one faction each is undecided.
 
@@ -20157,7 +20157,7 @@ The common body of the Free City is called the Board.
 | 장교단 | 정부 | 군 계급. 장교층은 정부에만 있다 |
 | 흰십자단 | 정부 | 단장, 응급처치원, 이송원. 의사가 없는 응급 처치·이송 조직이다 |
 | 동방사 | 아크 | 아크의 세습 소총 근위대. 사령관은 배우진이다 |
-| 아크 사제 | 아크 | 인선은 미정이다 |
+| 아크 개막 교직 | 아크 | 교주 직할 3역 외 추기경 이홍원(서북 10역), 주교 정유라(남동 6역)·오경재(북동 5역), 대치 본부장 정호준; 동방사(배우진)는 군사 직제 분리 |
 
 의사와 장교가 왜 한쪽 세력에만 있는지는 미정이다.
 
@@ -20208,7 +20208,7 @@ The fourteen districts north of the Han. Government stationmasters sit in a sing
 
 - **Yongsan Station, the Bak Tae-gyeom house.** Keeps and publishes the escort dispatch schedule. Lines meet at Yongsan, so escorts leave from here.
 - **Sinnae Station, the Jang Sehwa house.** Runs the station and its transport dispatch. Jang Sehwa works as the dispatch duty officer.
-- **Myeongdong Station, the Nam Yun-gyeong house.** Mediates the station''s goods auctions. Nam Yun-gyeong lives in Lotte World Tower, and the Arc faith is a personal faith.
+- **Myeongdong Station, the Nam Yun-gyeong house.** Mediates the station''s goods auctions. Coordinates Myeongdong auctions and emergency rationing; the Arc faith is a personal faith.
 
 <a id="Operating-Houses-heading-0010"></a>
 
@@ -20219,7 +20219,7 @@ The ten districts south of the Han River. The Free Cities are independent cities
 - **Yeongdeungpo Waiting Hall, the Byeon Goun house.** Holds the waiting hall duty, receiving and sending off the people and loads that pass through.
 - **Guro Concourse, the Byeon Siram house.** Holds the same waiting hall duty and also does audit work.
 
-In the Free Cities, workshop and investment work is organized by guilds rather than stationmaster houses (Gang Minseo, Guild Master of the Workshop Production Guild; Choe Ji-u, Guild Master of the Yeouido Investment Guild).
+In the Free Cities, workshop and investment work is organized by guilds and the Board rather than stationmaster houses (Director Gang Minseo for the Guro–Geumcheon workshops; Director Choe Ji-u for Yeouido transmission and investment).
 
 <a id="Operating-Houses-heading-0016"></a>
 
@@ -20227,14 +20227,14 @@ In the Free Cities, workshop and investment work is organized by guilds rather t
 
 Gangnam-gu. Arc stationmasters sit under the Hierophant in the ladder of bishops and cardinals.
 
-- **Samseong Station, the O Gyeongjae house.** Holds the duty roster as stationmaster and keeps the original will.
-- **Gangnam Station, the Yongdubong house.** Checks maintenance and armament loading before the rail cavalry sorties.
+- **Samseong Station, the O Gyeongjae house.** As Northeast Gate (Cheongdam–Samseong) Bishop, holds the duty roster and keeps the original will.
+- **Gangnam Station, the Yongdubong house.** Checks maintenance and armament loading before rail patrol vehicles sortie.
 
 <a id="Operating-Houses-heading-0018"></a>
 
 ## What Isn''t Recorded
 
-Houses of stations not listed here aren''t in the public record yet. Who holds each faction''s bureau chief and commissioner, guild master and director, or bishop and cardinal posts hasn''t been decided.
+Houses of stations not listed here aren''t in the public record yet. At the opening, upper-tier officeholders — including Government Commissioners (Jang Sehwa, Bak Tae-gyeom, Ryu Eunbi), the five-member Free Cities Board (I Ilseop, Han Jae-mok, Gang Minseo, Choe Ji-u, Jeong Soyul), and the Arc''s Cardinal (Yi Hong-won) and Bishops (Jeong Yura, O Gyeongjae) — hold their posts along each faction''s station hierarchy.
 ', '<a id="Operating-Houses-heading-0001"></a>
 
 역장 집안은 역 하나를 쥐고 그 역의 일을 대대로 물려받는 집이다. 결핍 때문에 자식이 부모의 일을 이었고, 그렇게 역마다 한 집안이 자리를 잡았다. 역장 집안은 넷째 세력이 아니다. 모두 정부, 자유도시들, 아크 가운데 한 세력 안에 있다.
@@ -20257,7 +20257,7 @@ Houses of stations not listed here aren''t in the public record yet. Who holds e
 
 - **용산역, 박태겸 집안.** 호송 배차표를 관리하고 공개한다. 용산역은 노선이 모이는 역이라 호송이 이곳에서 출발한다.
 - **신내역, 장세화 집안.** 역 운영과 수송 배차를 맡는다. 장세화는 배차의무관으로 일한다.
-- **명동역, 남윤경 집안.** 역의 물자 경매를 조정한다. 남윤경은 롯데월드타워에 살고, 아크 신앙은 개인 신앙이다.
+- **명동역, 남윤경 집안.** 역의 물자 경매를 조정한다. 명동 경매와 비상배급을 조정하며, 아크 신앙은 개인 신앙이다.
 
 <a id="Operating-Houses-heading-0010"></a>
 
@@ -20268,7 +20268,7 @@ Houses of stations not listed here aren''t in the public record yet. Who holds e
 - **영등포 대합실, 변고운 집안.** 대합실 당직을 맡는다. 오가는 사람과 짐을 대합실에서 맞고 내보낸다.
 - **구로 대합실, 변시람 집안.** 같은 대합실 당직을 맡고, 감사 일을 겸한다.
 
-자유도시의 공방과 출자 일은 역장 집안이 아니라 조합이 묶는다(공방 제작 조합 조합장 강민서, 여의도 출자 조합 조합장 최지우).
+자유도시의 공방과 출자 일은 역장 집안이 아니라 조합과 이사회가 묶는다(구로·금천 공방을 맡는 이사 강민서, 여의도 송신·출자를 맡는 이사 최지우).
 
 <a id="Operating-Houses-heading-0016"></a>
 
@@ -20276,14 +20276,14 @@ Houses of stations not listed here aren''t in the public record yet. Who holds e
 
 강남구다. 아크의 역장은 교주 아래 주교·추기경 위계에 든다.
 
-- **삼성역, 오경재 집안.** 역장으로서 당직 명부를 맡고 유언 원본을 관리한다.
-- **강남역, 용두봉 집안.** 궤도기병이 출격하기 전 정비와 무장 탑재를 확인한다.
+- **삼성역, 오경재 집안.** 북동 관문(청담·삼성) 주교로서 당직 명부를 맡고 유언 원본을 관리한다.
+- **강남역, 용두봉 집안.** 선로 기동 차량이 출격하기 전 정비와 무장 탑재를 확인한다.
 
 <a id="Operating-Houses-heading-0018"></a>
 
 ## 기록되지 않은 것
 
-이 문서에 없는 역의 집안은 아직 공개 기록에 없다. 각 세력의 국장·청장, 조합장·이사, 주교·추기경을 누가 맡는지는 정해지지 않았다.
+이 문서에 없는 역의 집안은 아직 공개 기록에 없다. 개막 기준 정부 청장(장세화·박태겸·류은비), 자유도시 이사회 5인(이일섭·한재목·강민서·최지우·정소율), 아크 추기경(이홍원)·주교(정유라·오경재) 등 상위 직위자는 세력별 역 거점 위계에 따라 자리한다.
 ');
 INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, body_ko_md) VALUES ('Oral-Stories', 'The Stories', '이야기', 'culture', 3, '<a id="약-2026년-대정전"></a>
 
@@ -20675,7 +20675,7 @@ Arc holds Gangnam-gu and split off from the Free City. Go Ye-jin, raised in a Fr
 
 The story opens in winter 2126.
 
-The same day, her attendant Ji Yeon-hui reported missing converts. Over two months, seven people had disappeared from the outposts around Cheongdam and Samseong, and more if unregistered people were counted. In winter, people vanish as a matter of course, freezing to death, caught in tunnel collapses, or taken by the drones drifting outside Seoul, so at first Go Ye-jin considered the number ordinary for the season. But when it emerged that all seven had been baptized less than a year earlier, she ordered Ji Yeon-hui to bring evidence.
+In mid-December 2126, ahead of the opening day, her attendant Ji Yeon-hui reported missing converts. Over two months, seven people had disappeared from the outposts around Cheongdam and Samseong, and more if unregistered people were counted. In winter, people vanish as a matter of course, freezing to death, caught in tunnel collapses, or taken by the drones drifting outside Seoul, so at first Go Ye-jin considered the number ordinary for the season. But when it emerged that all seven had been baptized less than a year earlier, she ordered Ji Yeon-hui to bring evidence.
 
 Nine days later, Ji Yeon-hui returned with a mechanical arm found on the Line 7 tracks beneath Cheongdam Station, near the exit toward the Han River. It ran from the elbow to the fingertips and bore the Arc''s mark and a baptism number, confirming it belonged to one of the seven missing. The drive terminals had not been torn out; someone who knew the terminal sequence had undone them one by one with tools. Go Ye-jin revised her hypothesis: someone was undoing baptisms and leading the faithful across the river. Beyond Cheongdam Station lies Cheongdam Bridge, where the old Line 7 crossed the Han River, and from Jayang at its northern end, it is the north bank.
 
@@ -20748,7 +20748,7 @@ In her third report, Ji Yeon-hui presented radio recordings, entry logs from the
 
 개막 시점은 2126년 겨울이다.
 
-같은 날 수행원 지연희가 개종자 실종을 보고했다. 두 달 동안 청담과 삼성 쪽 거점에서 일곱 명이 사라졌고, 명부 밖 사람까지 치면 더 많았다. 겨울에는 얼어 죽거나 터널이 무너지거나 서울 밖을 떠도는 드론에 걸려 원래 사람이 없어지므로, 고예진은 처음에 이 숫자를 평년 수준으로 보았다. 그러나 일곱 명 모두 세례를 받은 지 일 년이 되지 않았다는 점이 드러나자 증거를 가져오라고 지시했다.
+개막에 앞선 2126년 12월 중순, 수행원 지연희가 개종자 실종을 보고했다. 두 달 동안 청담과 삼성 쪽 거점에서 일곱 명이 사라졌고, 명부 밖 사람까지 치면 더 많았다. 겨울에는 얼어 죽거나 터널이 무너지거나 서울 밖을 떠도는 드론에 걸려 원래 사람이 없어지므로, 고예진은 처음에 이 숫자를 평년 수준으로 보았다. 그러나 일곱 명 모두 세례를 받은 지 일 년이 되지 않았다는 점이 드러나자 증거를 가져오라고 지시했다.
 
 9일 뒤 지연희는 청담역 아래 7호선 선로, 한강 쪽 출구 근처에서 기계 팔 하나를 찾아왔다. 팔꿈치부터 손끝까지였고 아크 각인과 세례 번호가 찍혀 있어 사라진 일곱 명 중 한 사람의 것으로 확인되었다. 구동 단자는 뜯긴 것이 아니라 단자 순서를 아는 사람이 공구로 하나씩 푼 것이었다. 고예진은 누군가 세례를 풀어 신도를 데리고 강을 건넌다고 가설을 고쳤다. 청담역 너머는 옛 7호선이 한강을 건너던 청담대교이고, 북쪽 끝 자양부터는 강북이다.
 
@@ -23423,7 +23423,7 @@ The rules for each title are covered in [Offices and Ranks](/wiki/Offices-and-Ra
 
 The Government holds the 14 districts north of the Han River and 153 stations. Of the three factions it has the most land and the most people. At the opening the presidency is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu (K1007) is the leading candidate. Below the President come commissioners, bureau chiefs, division chiefs, and stationmasters.
 
-- **A country on paper.** On paper, the Government keeps the ministries and multiparty elections of the Republic of Korea, though in practice there are only two parties: the OMO Party (the ruling party that holds the citizen register, to which the previous President belonged; led by Kim Yeongyu) and the Claw Party (the opposition party; leader and members undetermined). The northern Government still holds elections. Every time, the same answer comes out. The real order of rank is set not by the paperwork but by the number of stationmasters a person commands.
+- **A country on paper.** On paper, the Government keeps the ministries and multiparty elections of the Republic of Korea, though in practice there are only two parties: the OMO Party (the ruling party that holds the citizen register, to which the previous President belonged; led by Kim Yeongyu) and the Claw Party (the opposition party, led by Gang Ye-jun with Jo I-rok as liaison). The northern Government still holds elections. Every time, the same answer comes out. The real order of rank is set not by the paperwork but by the number of stationmasters a person commands.
 - **The register.** The Government recognizes as citizens only the people written in its own register. Scarcity made children take up their parents'' work, and that produced a hardened vertical hierarchy.
 - **The strongest in a fight.** The officer class, heavy weapons, and tanks are in the Government. That makes it the strongest in a head-on battle. The Government also holds the original seed stock.
 - **Wounded who never come back.** The Government holds several large university hospital buildings but has no medical technicians. It can only give first aid, so the badly wounded do not return to the line. The White Cross Corps is the first-aid and transport body left in the Government, and it has no doctors.
@@ -23435,7 +23435,7 @@ The Government Complex Seoul (209 Sejong-daero, Jongno-gu) and Cheong Wa Dae (1 
 
 The Free City is a set of cities spread over 10 districts and 130 stations south of the Han River. Most residents are technicians who live by their hands. Almost all of Seoul''s doctors and neural-link surgeons are in the Free City. The Free City''s weapons are people and food, and because it has doctors, it holds out a long time.
 
-- **The Board.** The one common body that joins the cities is the Board. A person who commands ten or more stationmasters is a director, and directors are appointed by the Board. There is no separate name for the Free City as a group.
+- **The Board.** The one common body that joins the cities is the Board. A person who commands ten or more stationmasters is a director, and directors are appointed by the Board (at the opening, the five-member Board consists of Chair I Ilseop alongside Han Jae-mok, Gang Minseo, Choe Ji-u, and Jeong Soyul). When acclaimed from below to represent all ten districts, the representative''s formal title is **President of the Citizens'' General Assembly**, while the Free Cities still carry no state name as a group.
 - **The Chair of the Board.** The Chair of the Board is I Ilseop. The I family is a medical family that has handed down neural-link medicine for generations, and I Ilseop is its heir. The family''s home ground is Gwanak. I Ilseop''s close aide is Min Ung-gi.
 - **The limits of its army.** Capital Defense Command equipment remains in its territory (the old Capital Defense Command site beyond Namtaeryeong in Gwanak), but the officer class is on the Government side. Basic military training from the old conscription system lets the Free City handle rifles and maintenance, but it is limited in commanding tank and heavy-weapons battles and in strategy and tactics.
 - **What lies in other hands.** Medical robots move only with Arc software, and original seed stock has to come from the Government.
@@ -23456,7 +23456,7 @@ The Arc holds Gangnam-gu and 24 stations. It originally split off from the Free 
 - **The power of software.** The Arc holds a monopoly on ancient data-center software. It has no material base such as factories, heavy weapons, or hospitals, and it is armed only at the rifle level. The Arc''s weapon is the power to switch other people''s hardware on and off. Every time it uses that power, the other side suspects a backdoor.
 - **The Dongbangsa.** The Dongbangsa is the Arc''s hereditary rifle guard. Its commander is Bae Ujin.
 - **Close aide.** Go Ye-jin''s close aide is Ji Yeon-hui (K1017).
-- **Officiants.** Who the Arc''s officiants are is undecided.
+- **Hierarchy across the 24 stations of Gangnam-gu.** Beneath Hierophant Go Ye-jin''s three direct stations (Suseo, Gangnam, Hangnyeoul) stand Cardinal Yi Hong-won (ten northwestern stations), Bishops Jeong Yura (six southeastern audit stations) and O Gyeongjae (five northeastern river-gate stations), and Daechi Life-Safety Research Division Chief Jeong Hojun, while the hereditary rifle guard Eastern Command (Commander Bae Ujin) operates as a separate military chain.
 
 The Arc does not draw a fortified line above ground. It defends itself by sealing its deep levels. Suseo (three lines) is the Arc station with the most lines.
 
@@ -23505,8 +23505,8 @@ Doctors, officers, and technicians are resources that cannot simply cross a fact
 | 19 | Geumcheon-gu | Free City | 3 |
 | 20 | Dongjak-gu | Free City | 14 |
 | 21 | Gwanak-gu | Free City | 8 |
-| 22 | Seocho-gu | Free City | 18 |
-| 23 | Gangnam-gu | Arc | 23 |
+| 22 | Seocho-gu | Free City | 17 |
+| 23 | Gangnam-gu | Arc | 24 |
 | 24 | Songpa-gu | Free City | 23 |
 | 25 | Gangdong-gu | Free City | 13 |
 
@@ -23530,7 +23530,7 @@ Stations remain the places people live even after the Great Blackout. Undergroun
 | East | Guui | Gwangjin-gu | Government |
 | Northeast | Sinnae | Jungnang-gu | Government |
 | South | Samseong | Gangnam-gu | Arc |
-| South | Gangnam | Seocho-gu | Free City |
+| South | Gangnam | Gangnam-gu | Arc |
 | South | Yangjae | Seocho-gu | Free City |
 | South | Noksapyeong | Yongsan-gu | Government |
 
@@ -23609,7 +23609,7 @@ The strength of the three factions is not settled. How many stations each holds,
 
 정부는 한강 북쪽 14구와 153개 역을 쥔다. 세 세력 가운데 땅과 사람이 가장 많다. 개막 시점에 대통령직은 공석이다. 개막 첫날 대통령 윤서린이 죽어 공석이 되었고, 김연규(K1007)가 유력 후보다. 대통령 아래로 청장, 국장, 본부장, 역장이 이어진다.
 
-- **서류 위의 나라.** 정부는 서류상 대한민국의 부처와 다당제 선거를 그대로 유지하지만 실제로는 OMO당(전임 대통령이 속했던 장부를 쥔 집권당, 당수 김연규)과 클로당(야당, 당수·당원 미정) 두 당뿐이다. 강북 정부는 지금도 선거를 한다. 매번 같은 답이 나온다. 실제 서열은 장부가 아니라 거느린 역장의 수로 정해진다.
+- **서류 위의 나라.** 정부는 서류상 대한민국의 부처와 다당제 선거를 그대로 유지하지만 실제로는 OMO당(전임 대통령이 속했던 장부를 쥔 집권당, 당수 김연규)과 클로당(야당, 당수 강예준·연락관 조이록) 두 당뿐이다. 강북 정부는 지금도 선거를 한다. 매번 같은 답이 나온다. 실제 서열은 장부가 아니라 거느린 역장의 수로 정해진다.
 - **명부.** 정부는 자기 명부에 오른 사람만 국민으로 인정한다. 결핍 때문에 자식이 부모의 일을 이어 하게 됐고, 그래서 굳은 수직 계층이 생겼다.
 - **싸움에 강한 세력.** 장교층과 중화기와 전차가 정부에 있다. 그래서 정면 전투에 가장 강하다. 원종 씨앗도 정부가 쥔다.
 - **돌아오지 못하는 부상병.** 정부는 대형 대학병원 건물을 여러 곳 쥐고 있지만 의료기술자가 없다. 응급 처치까지만 하므로 중상자는 돌아오지 못한다. 흰십자단은 정부에 남은 응급 처치·이송 조직이고, 의사가 없다.
@@ -23621,7 +23621,7 @@ The strength of the three factions is not settled. How many stations each holds,
 
 자유도시들은 한강 이남 10구와 130개 역에 흩어진 도시들이다. 주민 대부분은 손으로 먹고사는 기술자다. 서울의 의사와 신경 연결 시술자는 거의 모두 자유도시에 있다. 자유도시의 무기는 사람과 식량이고, 의사가 있어 오래 버틴다.
 
-- **이사회.** 도시들을 잇는 공동 기구는 이사회 하나다. 역장 10명 이상을 거느린 사람이 이사이고, 이사는 이사회가 임명한다. 자유도시들을 묶어 부르는 이름은 따로 없다.
+- **이사회.** 도시들을 잇는 공동 기구는 이사회 하나다. 역장 10명 이상을 거느린 사람이 이사이고, 이사는 이사회가 임명한다(개막 이사회 5인은 의장 이일섭과 한재목·강민서·최지우·정소율이다). 아래로부터의 시민 추대로 열 개 구를 대표할 때의 정식 칭호는 **시민총회장**이며, 자유도시들을 묶어 부르는 국호는 따로 없다.
 - **이사회장.** 이사회장은 이일섭이다. 이씨 가문은 신경 연결 의술을 대대로 이어 온 의료 가문이고, 이일섭은 그 후계자다. 가문의 근거지는 관악이다. 이일섭의 측근은 민웅기다.
 - **군사의 한계.** 영토(관악 남태령 너머 옛 수방사 자리)에 수방사 장비가 남아 있지만 장교층은 정부 쪽에 있다. 징병제 기초군사훈련 덕에 소총과 정비는 되지만, 전차·중화기 전투 지휘와 전략·전술에는 한계가 있다.
 - **남의 손에 달린 것.** 의료로봇은 아크 소프트웨어가 있어야 움직이고, 원종 씨앗은 정부에서 얻어야 한다.
@@ -23642,7 +23642,7 @@ The strength of the three factions is not settled. How many stations each holds,
 - **소프트웨어의 힘.** 아크는 고대 데이터센터 소프트웨어를 독점한다. 공장, 중화기, 병원 같은 물적 기반은 없고 무장은 소총 수준이다. 아크의 무기는 남의 하드웨어를 켜고 끄는 힘이다. 그 힘을 쓸 때마다 상대는 백도어를 의심한다.
 - **동방사.** 동방사는 아크의 세습 소총 근위대다. 사령관은 배우진이다.
 - **측근.** 고예진의 측근은 지연희(K1017)다.
-- **사제.** 아크 사제의 인선은 미정이다.
+- **강남구 24역 위계.** 교주 고예진 직할 3역(수서·강남·학여울) 아래 서북 전산 10역을 맡는 추기경 이홍원, 남동 계약·감사 6역의 주교 정유라와 북동 관문 5역의 주교 오경재, 대치 생명안전 연구소 본부장 정호준이 자리하며, 세습 소총 근위대 동방사(사령관 배우진)는 군사 직제로 분리된다.
 
 아크는 지상에 성곽선을 두르지 않고 깊은 층을 봉쇄해 지킨다. 수서(3개 노선)가 아크에서 노선이 가장 많은 역이다.
 
@@ -23691,8 +23691,8 @@ AI는 공동의 적이 아니다. 드론과 감시 장비는 세력이 나중에
 | 19 | 금천구 Geumcheon-gu | 자유도시들 | 3 |
 | 20 | 동작구 Dongjak-gu | 자유도시들 | 14 |
 | 21 | 관악구 Gwanak-gu | 자유도시들 | 8 |
-| 22 | 서초구 Seocho-gu | 자유도시들 | 18 |
-| 23 | 강남구 Gangnam-gu | 아크 | 23 |
+| 22 | 서초구 Seocho-gu | 자유도시들 | 17 |
+| 23 | 강남구 Gangnam-gu | 아크 | 24 |
 | 24 | 송파구 Songpa-gu | 자유도시들 | 23 |
 | 25 | 강동구 Gangdong-gu | 자유도시들 | 13 |
 
@@ -23716,7 +23716,7 @@ AI는 공동의 적이 아니다. 드론과 감시 장비는 세력이 나중에
 | 동부 | 구의 | 광진구 | 정부 Government |
 | 동북 | 신내 | 중랑구 | 정부 Government |
 | 남부 | 삼성 | 강남구 | 아크 Arc |
-| 남부 | 강남 | 서초구 | 자유도시들 Free City |
+| 남부 | 강남 | 강남구 | 아크 Arc |
 | 남부 | 양재 | 서초구 | 자유도시들 Free City |
 | 남부 | 녹사평 | 용산구 | 정부 Government |
 
@@ -26730,7 +26730,7 @@ INSERT INTO wiki_document (slug, title, title_ko, category_id, sort, body_md, bo
 This index gathers the wiki''s articles and entry points by category. To read the world''s structure in order, start with the [World Narrative Atlas](/wiki/World-Narrative-Atlas/); look up word meanings in the [Glossary](/wiki/Glossary/).
 
 - Entry points: [World Narrative Atlas](/wiki/World-Narrative-Atlas/) · [The Three Factions of Seoul](/wiki/Sixteen-States/) · [Factions](/wiki/factions/) · [People](/wiki/people/) · [Territory Map](/wiki/map/) · [Update History](/wiki/updates/)
-- 59 articles · 26 ecology group dossiers (G01 to G26) · 22 operating organizations · 48 synthetic personas · 5 theaters outside Seoul
+- 57 articles · 20 ecology group dossiers (G01 to G18, G25 to G26) · 307 faction station strongholds · 1 publicly recorded synthetic humanoid (I Yeon) · single Outside Seoul cordon article
 
 ## Articles by Category
 
@@ -27362,7 +27362,7 @@ The table below links character IDs to people pages. Every character can be foun
 이 색인은 위키의 문서와 진입점을 분류별로 모은다. 세계 구조를 차례대로 읽으려면 [세계 서사 총람](/wiki/World-Narrative-Atlas/)에서 시작하고, 낱말 뜻은 [용어 사전](/wiki/Glossary/)에서 찾는다.
 
 - 진입점: [세계 서사 총람](/wiki/World-Narrative-Atlas/) · [서울의 세 세력](/wiki/Sixteen-States/) · [세력](/wiki/factions/) · [인물](/wiki/people/) · [서울 영토 지도](/wiki/map/) · [갱신 이력](/wiki/updates/)
-- 문서 59개 · 생태 집단 도감 26개(G01~G26) · 운영 조직 22개 · 합성 인격 48개 · 서울 밖 전구 5개
+- 문서 57개 · 생태 집단 도감 20개(G01~G18, G25~G26) · 3세력 역 거점 307곳 · 공개 기록 합성 휴머노이드 1인(이연) · 서울 밖 봉쇄선 단일 문서
 
 ## 분류별 문서
 
@@ -28324,7 +28324,7 @@ Daily life is covered in [Food Culture](/wiki/Food-Culture/). Residents receive 
 
 ## Ecology Compendium
 
-The [Seoul Ecology and Variant Bestiary](/wiki/Hostile-Ecology-Index/) leads to twenty-six group dossiers, G01 to G26. They fall into four classes.
+The [Seoul Ecology and Variant Bestiary](/wiki/Hostile-Ecology-Index/) leads to twenty group dossiers (G01 to G18 and G25 to G26, excluding retired numbers G19 to G24). They fall into four classes.
 
 | Class | Groups |
 |---|---|
@@ -28342,7 +28342,7 @@ How people and machines settled together inside the stations is in [People and M
 
 ## Geography and the Map
 
-[The Structure of the World Map](/wiki/World-Map-Construction/) builds on Seoul''s 25 districts and 315 stations reconciled from 334 observed name rows. The station list is in the [Rail Station Catalog Connected to Seoul](/wiki/Seoul-Station-Catalog/), and surface holdings and station depth are in [World Map](/wiki/World-and-Subway-Layers/). The areas inside a station are covered in [Entering the Station Interior](/wiki/Station-Interior-Construction/), stations, tunnels, and the waterfront in [The Structures Compendium](/wiki/Structures/), and the uses of buildings in [River, Gu, and Dong Building Reuse](/wiki/Building-Reuse-Geography/). The land outside Seoul is covered in [Outside Seoul](/wiki/External-Theaters/).
+[The Structure of the World Map](/wiki/World-Map-Construction/) builds on Seoul''s 25 districts and 307 faction station strongholds (312 physical station nodes). The station list is in the [Rail Station Catalog Connected to Seoul](/wiki/Seoul-Station-Catalog/), and surface holdings and station depth are in [World Map](/wiki/World-and-Subway-Layers/). The areas inside a station are covered in [Entering the Station Interior](/wiki/Station-Interior-Construction/), stations, tunnels, and the waterfront in [The Structures Compendium](/wiki/Structures/), and the uses of buildings in [River, Gu, and Dong Building Reuse](/wiki/Building-Reuse-Geography/). The land outside Seoul is covered in [Outside Seoul](/wiki/External-Theaters/).
 
 The interactive map is on the [Territory Map](/wiki/map/) page.
 
@@ -28421,7 +28421,7 @@ Look up characters on the [People](/wiki/people/) page. The additional people ta
 
 ## 생태 도감
 
-[서울 생태·변이 도감](/wiki/Hostile-Ecology-Index/)은 G01부터 G26까지 스물여섯 집단 도감으로 이어진다. 분류는 넷이다.
+[서울 생태·변이 도감](/wiki/Hostile-Ecology-Index/)은 폐기된 감염자 번호(G19~G24)를 제외한 스무 개 집단 도감(G01~G18, G25~G26)으로 이어진다. 분류는 넷이다.
 
 | 분류 | 집단 |
 |---|---|
@@ -28439,7 +28439,7 @@ Look up characters on the [People](/wiki/people/) page. The additional people ta
 
 ## 지리와 지도
 
-[세계 지도의 구성](/wiki/World-Map-Construction/)은 서울의 25개 자치구와 관측 명칭 334행을 대조한 역 315곳을 뼈대로 삼는다. 역 목록은 [서울 연결 철도 역 카탈로그](/wiki/Seoul-Station-Catalog/)에, 지상 점유와 역의 깊이는 [세계 지도](/wiki/World-and-Subway-Layers/)에 있다. 역 안의 구역은 [역 내부에 들어가면](/wiki/Station-Interior-Construction/)이, 역과 터널과 수변은 [구조물 총람](/wiki/Structures/)이, 건물의 쓰임은 [강·구·동 건물 재사용](/wiki/Building-Reuse-Geography/)이 다룬다. 서울 밖은 [서울 밖](/wiki/External-Theaters/)이 다룬다.
+[세계 지도의 구성](/wiki/World-Map-Construction/)은 서울의 25개 자치구와 3세력 역 거점 307곳(물리 역 노드 312행)을 뼈대로 삼는다. 역 목록은 [서울 연결 철도 역 카탈로그](/wiki/Seoul-Station-Catalog/)에, 지상 점유와 역의 깊이는 [세계 지도](/wiki/World-and-Subway-Layers/)에 있다. 역 안의 구역은 [역 내부에 들어가면](/wiki/Station-Interior-Construction/)이, 역과 터널과 수변은 [구조물 총람](/wiki/Structures/)이, 건물의 쓰임은 [강·구·동 건물 재사용](/wiki/Building-Reuse-Geography/)이 다룬다. 서울 밖은 [서울 밖](/wiki/External-Theaters/)이 다룬다.
 
 인터랙티브 지도는 [서울 영토 지도](/wiki/map/)에서 볼 수 있다.
 

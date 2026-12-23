@@ -26,7 +26,7 @@ The fourteen districts north of the Han. Government stationmasters sit in a sing
 
 - **Yongsan Station, the Bak Tae-gyeom house.** Keeps and publishes the escort dispatch schedule. Lines meet at Yongsan, so escorts leave from here.
 - **Sinnae Station, the Jang Sehwa house.** Runs the station and its transport dispatch. Jang Sehwa works as the dispatch duty officer.
-- **Myeongdong Station, the Nam Yun-gyeong house.** Mediates the station's goods auctions. Nam Yun-gyeong lives in Lotte World Tower, and the Arc faith is a personal faith.
+- **Myeongdong Station, the Nam Yun-gyeong house.** Mediates the station's goods auctions. Coordinates Myeongdong auctions and emergency rationing; the Arc faith is a personal faith.
 
 <a id="Operating-Houses-heading-0010"></a>
 
@@ -37,7 +37,7 @@ The ten districts south of the Han River. The Free Cities are independent cities
 - **Yeongdeungpo Waiting Hall, the Byeon Goun house.** Holds the waiting hall duty, receiving and sending off the people and loads that pass through.
 - **Guro Concourse, the Byeon Siram house.** Holds the same waiting hall duty and also does audit work.
 
-In the Free Cities, workshop and investment work is organized by guilds rather than stationmaster houses (Gang Minseo, Guild Master of the Workshop Production Guild; Choe Ji-u, Guild Master of the Yeouido Investment Guild).
+In the Free Cities, workshop and investment work is organized by guilds and the Board rather than stationmaster houses (Director Gang Minseo for the Guro–Geumcheon workshops; Director Choe Ji-u for Yeouido transmission and investment).
 
 <a id="Operating-Houses-heading-0016"></a>
 
@@ -45,11 +45,11 @@ In the Free Cities, workshop and investment work is organized by guilds rather t
 
 Gangnam-gu. Arc stationmasters sit under the Hierophant in the ladder of bishops and cardinals.
 
-- **Samseong Station, the O Gyeongjae house.** Holds the duty roster as stationmaster and keeps the original will.
-- **Gangnam Station, the Yongdubong house.** Checks maintenance and armament loading before the rail cavalry sorties.
+- **Samseong Station, the O Gyeongjae house.** As Northeast Gate (Cheongdam–Samseong) Bishop, holds the duty roster and keeps the original will.
+- **Gangnam Station, the Yongdubong house.** Checks maintenance and armament loading before rail patrol vehicles sortie.
 
 <a id="Operating-Houses-heading-0018"></a>
 
 ## What Isn't Recorded
 
-Houses of stations not listed here aren't in the public record yet. Who holds each faction's bureau chief and commissioner, guild master and director, or bishop and cardinal posts hasn't been decided.
+Houses of stations not listed here aren't in the public record yet. At the opening, upper-tier officeholders — including Government Commissioners (Jang Sehwa, Bak Tae-gyeom, Ryu Eunbi), the five-member Free Cities Board (I Ilseop, Han Jae-mok, Gang Minseo, Choe Ji-u, Jeong Soyul), and the Arc's Cardinal (Yi Hong-won) and Bishops (Jeong Yura, O Gyeongjae) — hold their posts along each faction's station hierarchy.

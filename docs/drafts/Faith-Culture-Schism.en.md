@@ -22,7 +22,7 @@ Believers replace their limbs with machines. This is baptism; with no doctors, i
 
 **C. Ranks and Ordination**
 
-Arc's ranks are Stationmaster, Division Chief, Bishop and Cardinal, and the top is the Hierophant. A person holding one station is a Stationmaster, one leading two to four Stationmasters is a Division Chief, one leading five to nine is a Bishop, and one with ten or more Stationmasters under them in total is a Cardinal. Cardinals are ordained by the Hierophant. Those who qualify but are not ordained become a source of conflict inside Arc. Who will lead Arc's rites is undecided.
+Arc's ranks are Stationmaster, Division Chief, Bishop and Cardinal, and the top is the Hierophant. A person holding one station is a Stationmaster, one leading two to four Stationmasters is a Division Chief, one leading five to nine is a Bishop, and one with ten or more Stationmasters under them in total is a Cardinal. Cardinals are ordained by the Hierophant. Those who qualify but are not ordained become a source of conflict inside Arc. At the opening, Cardinal Yi Hong-won (ten northwestern stations) and Bishops Jeong Yura (six southeastern stations) and O Gyeongjae (five northeastern stations) oversee their sectors beneath Hierophant Go Ye-jin's three direct stations, while the Eastern Command (Commander Bae Ujin) is separated as a military chain.
 
 Arc's arms are held by the Eastern Command, Arc's hereditary rifle guard. Its Commander is Bae Ujin.
 

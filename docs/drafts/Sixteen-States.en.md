@@ -43,7 +43,7 @@ The rules for each title are covered in [Offices and Ranks](/wiki/Offices-and-Ra
 
 The Government holds the 14 districts north of the Han River and 153 stations. Of the three factions it has the most land and the most people. At the opening the presidency is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu (K1007) is the leading candidate. Below the President come commissioners, bureau chiefs, division chiefs, and stationmasters.
 
-- **A country on paper.** On paper, the Government keeps the ministries and multiparty elections of the Republic of Korea, though in practice there are only two parties: the OMO Party (the ruling party that holds the citizen register, to which the previous President belonged; led by Kim Yeongyu) and the Claw Party (the opposition party; leader and members undetermined). The northern Government still holds elections. Every time, the same answer comes out. The real order of rank is set not by the paperwork but by the number of stationmasters a person commands.
+- **A country on paper.** On paper, the Government keeps the ministries and multiparty elections of the Republic of Korea, though in practice there are only two parties: the OMO Party (the ruling party that holds the citizen register, to which the previous President belonged; led by Kim Yeongyu) and the Claw Party (the opposition party, led by Gang Ye-jun with Jo I-rok as liaison). The northern Government still holds elections. Every time, the same answer comes out. The real order of rank is set not by the paperwork but by the number of stationmasters a person commands.
 - **The register.** The Government recognizes as citizens only the people written in its own register. Scarcity made children take up their parents' work, and that produced a hardened vertical hierarchy.
 - **The strongest in a fight.** The officer class, heavy weapons, and tanks are in the Government. That makes it the strongest in a head-on battle. The Government also holds the original seed stock.
 - **Wounded who never come back.** The Government holds several large university hospital buildings but has no medical technicians. It can only give first aid, so the badly wounded do not return to the line. The White Cross Corps is the first-aid and transport body left in the Government, and it has no doctors.
@@ -55,7 +55,7 @@ The Government Complex Seoul (209 Sejong-daero, Jongno-gu) and Cheong Wa Dae (1 
 
 The Free City is a set of cities spread over 10 districts and 130 stations south of the Han River. Most residents are technicians who live by their hands. Almost all of Seoul's doctors and neural-link surgeons are in the Free City. The Free City's weapons are people and food, and because it has doctors, it holds out a long time.
 
-- **The Board.** The one common body that joins the cities is the Board. A person who commands ten or more stationmasters is a director, and directors are appointed by the Board. There is no separate name for the Free City as a group.
+- **The Board.** The one common body that joins the cities is the Board. A person who commands ten or more stationmasters is a director, and directors are appointed by the Board (at the opening, the five-member Board consists of Chair I Ilseop alongside Han Jae-mok, Gang Minseo, Choe Ji-u, and Jeong Soyul). When acclaimed from below to represent all ten districts, the representative's formal title is **President of the Citizens' General Assembly**, while the Free Cities still carry no state name as a group.
 - **The Chair of the Board.** The Chair of the Board is I Ilseop. The I family is a medical family that has handed down neural-link medicine for generations, and I Ilseop is its heir. The family's home ground is Gwanak. I Ilseop's close aide is Min Ung-gi.
 - **The limits of its army.** Capital Defense Command equipment remains in its territory (the old Capital Defense Command site beyond Namtaeryeong in Gwanak), but the officer class is on the Government side. Basic military training from the old conscription system lets the Free City handle rifles and maintenance, but it is limited in commanding tank and heavy-weapons battles and in strategy and tactics.
 - **What lies in other hands.** Medical robots move only with Arc software, and original seed stock has to come from the Government.
@@ -76,7 +76,7 @@ The Arc holds Gangnam-gu and 24 stations. It originally split off from the Free 
 - **The power of software.** The Arc holds a monopoly on ancient data-center software. It has no material base such as factories, heavy weapons, or hospitals, and it is armed only at the rifle level. The Arc's weapon is the power to switch other people's hardware on and off. Every time it uses that power, the other side suspects a backdoor.
 - **The Dongbangsa.** The Dongbangsa is the Arc's hereditary rifle guard. Its commander is Bae Ujin.
 - **Close aide.** Go Ye-jin's close aide is Ji Yeon-hui (K1017).
-- **Officiants.** Who the Arc's officiants are is undecided.
+- **Hierarchy across the 24 stations of Gangnam-gu.** Beneath Hierophant Go Ye-jin's three direct stations (Suseo, Gangnam, Hangnyeoul) stand Cardinal Yi Hong-won (ten northwestern stations), Bishops Jeong Yura (six southeastern audit stations) and O Gyeongjae (five northeastern river-gate stations), and Daechi Life-Safety Research Division Chief Jeong Hojun, while the hereditary rifle guard Eastern Command (Commander Bae Ujin) operates as a separate military chain.
 
 The Arc does not draw a fortified line above ground. It defends itself by sealing its deep levels. Suseo (three lines) is the Arc station with the most lines.
 
@@ -125,8 +125,8 @@ Doctors, officers, and technicians are resources that cannot simply cross a fact
 | 19 | Geumcheon-gu | Free City | 3 |
 | 20 | Dongjak-gu | Free City | 14 |
 | 21 | Gwanak-gu | Free City | 8 |
-| 22 | Seocho-gu | Free City | 18 |
-| 23 | Gangnam-gu | Arc | 23 |
+| 22 | Seocho-gu | Free City | 17 |
+| 23 | Gangnam-gu | Arc | 24 |
 | 24 | Songpa-gu | Free City | 23 |
 | 25 | Gangdong-gu | Free City | 13 |
 
@@ -150,7 +150,7 @@ Stations remain the places people live even after the Great Blackout. Undergroun
 | East | Guui | Gwangjin-gu | Government |
 | Northeast | Sinnae | Jungnang-gu | Government |
 | South | Samseong | Gangnam-gu | Arc |
-| South | Gangnam | Seocho-gu | Free City |
+| South | Gangnam | Gangnam-gu | Arc |
 | South | Yangjae | Seocho-gu | Free City |
 | South | Noksapyeong | Yongsan-gu | Government |
 
