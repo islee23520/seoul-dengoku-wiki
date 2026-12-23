@@ -27,3 +27,7 @@ CREATE TABLE clan (id TEXT PRIMARY KEY, sort INTEGER NOT NULL, surname TEXT NOT 
 CREATE TABLE clan_member (clan_id TEXT NOT NULL REFERENCES clan(id), sort INTEGER NOT NULL, person_id TEXT NOT NULL REFERENCES wiki_person(id), branch_id TEXT);
 CREATE TABLE nonkorean_family (id TEXT PRIMARY KEY, sort INTEGER NOT NULL, surname TEXT NOT NULL, surname_ko TEXT NOT NULL, basis TEXT NOT NULL, basis_ko TEXT NOT NULL, members TEXT NOT NULL);
 CREATE TABLE family_tree (clan_id TEXT PRIMARY KEY REFERENCES clan(id), json TEXT NOT NULL, json_ko TEXT NOT NULL);
+CREATE TABLE soul_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE soul_candidate (id TEXT PRIMARY KEY, sort INTEGER NOT NULL, name TEXT NOT NULL, period TEXT NOT NULL, source_kind TEXT NOT NULL, json TEXT NOT NULL);
+CREATE TABLE person_soul_assignment (person_id TEXT PRIMARY KEY REFERENCES wiki_person(id), legacy_k_id TEXT NOT NULL UNIQUE, name_ko TEXT NOT NULL, status TEXT NOT NULL, approval_ref TEXT, evidence_strength TEXT, narrative_rationale TEXT, counter_evidence_json TEXT, duplicate_rationale TEXT, evidence_json TEXT NOT NULL, historical_comparisons_json TEXT, historical_sources_json TEXT);
+CREATE TABLE person_soul (person_id TEXT NOT NULL REFERENCES person_soul_assignment(person_id), ordinal INTEGER NOT NULL CHECK(ordinal IN (0, 1)), soul_id TEXT NOT NULL, name TEXT NOT NULL, period TEXT NOT NULL, source_kind TEXT NOT NULL, interpretation TEXT, PRIMARY KEY (person_id, ordinal), UNIQUE (person_id, soul_id));

@@ -18,6 +18,7 @@ Current writing follows [docs/WORK-POLICY.md](docs/WORK-POLICY.md), [docs/CANON-
 | `lore/authoring*.schema.json` (logical DB schema identifiers), `lore/AUTHORING-JSON.md` (guide) | Typed document/envelope contracts and editorial procedures. Schema identifiers do not imply physical JSON source files to restore. |
 | `lore/editorial/` | Editorial guidance; private source data is not published. |
 | `data/sql/` | Public-site canon (wiki documents, factions, people, map, GDD). Edit in a pull request. |
+| `data/sql/095-soul-canon.sql` | Canonical SQL source for Soul assignments and candidates (validated by `scripts/validate-soul-canon.mjs`; not rendered onto public HTML pages). |
 | `site/` | VitePress build and checks (`site/build.mjs`, `site/check-site.mjs`). |
 | `scripts/` | Retired PostgreSQL/SQLite authoring and migration tooling, plus the one-time Pages exporter. Not the current public-site pipeline. |
 | `src/` | Retired React wiki application. Not the public site. |
