@@ -7,13 +7,13 @@ This atlas gathers the structure of the wiki's world in one place and walks thro
 
 ## The World and the Three Factions
 
-The setting is Seoul in the winter of 2126. About a hundred years ago, around 2026, the [Great Blackout](/wiki/World-Unbinding/) took place. The First AI answered that humanity was the cause of the pollution and must therefore be reduced, and it brought down the winter. The AI killed no one directly. People went down into the subway stations, and only as many survived as the stations could hold. Outside Seoul, the war machines of the Great Blackout still roam, carrying out their last orders.
+The setting is Seoul in the winter of 2126. About a hundred years ago, around 2026, the [Great Blackout](/wiki/World-Unbinding/) took place. The First AI answered that humanity was the cause of the pollution and must therefore be reduced, and it brought down the winter. The AI killed no one directly. People went down into the subway stations, and only as many survived as the stations could hold. The winter continues as a permanent midwinter with no physical thaw (only seasonal shifts in day and night length from the Earth's 23.5-degree tilt remain, and seasonal words follow the calendar, 24 solar terms, and indoor shade-cloth farming conceptually), while outside Seoul the war machines of the Great Blackout still roam, carrying out their last orders.
 
 Seoul has only three political powers. The details are in [The Three Factions of Seoul](/wiki/Sixteen-States/) and [Characters, Factions, and Trades](/wiki/Characters-Factions-and-Professions/).
 
-- **Government**: the 14 districts north of the Han River. On paper it keeps the ministries of the three branches and a multi-party system, but in practice there are only two parties: the ruling OMO Party, which holds the citizen ledger and to which the previous President belonged, and the opposition Claw Party. The Government recognizes as citizens only the people recorded in its own ledgers. At the opening its presidency is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu, leader of the ruling OMO Party, is the sole and leading candidate.
-- **Free City**: the 10 districts south of the Han River. Independent cities standing on their own, holding that refusing to be ruled is freedom. There is no name for them taken together. The Chair of the Board is I Ilseop. Most residents are skilled hands who live by their work. Nearly all of Seoul's doctors and neural-link surgeons are in the Free City. The Free City's weapons are people and food, and its doctors let it hold out longest.
-- **Arc**: Gangnam-gu. It split off from the Free City and is led by the Hierophant, Go Ye-jin, a former engineer.
+- **Government**: the 14 districts north of the Han River (153 station strongholds). On paper it keeps the ministries of the three branches and a multi-party system, but in practice there are only two parties: the ruling OMO Party, which holds the citizen ledger and to which the previous President belonged (led by Kim Yeongyu), and the opposition Claw Party (led by Gang Ye-jun, with Jo I-rok as liaison). The Government recognizes as citizens only the people recorded in its own ledgers. At the opening its presidency is vacant (President Yun Seo-rin died at 04:17 on 31 December 2126), and Kim Yeongyu, leader of the ruling OMO Party, is the sole and leading candidate.
+- **Free City**: the 10 districts south of the Han River (130 station strongholds). Independent cities standing on their own, holding that refusing to be ruled is freedom. There is no state name for them taken together. The Chair of the Board is I Ilseop. Most residents are skilled hands who live by their work. Nearly all of Seoul's doctors and neural-link surgeons are in the Free City. The Free City's weapons are people and food, and its doctors let it hold out longest.
+- **Arc**: Gangnam-gu (24 station strongholds). It split off from the Free City and is led by the Hierophant, Go Ye-jin, a former engineer.
 
 How families hold their places inside the three factions is covered in [Families and the Three Factions](/wiki/Chaebol-Houses-and-Century-Factions/). Scarcity made children take over their parents' work, and that is how a vertical class structure hardened.
 
@@ -41,7 +41,7 @@ How deep a person lives shows their class. Underground, deeper means higher, bec
 
 - Government: Commissioners are appointed by the President. The President serves for life.
 - Arc: Cardinals are ordained by the Hierophant. Believers call Go Ye-jin the Messiah.
-- Free City: Directors are appointed by the Board. By rank I Ilseop's house is a Director like any other, but because people want them to lead, the house has held the Chair of the Board for generations.
+- Free City: Directors are appointed by the Board. By rank I Ilseop's house is a Director like any other, but because people want them to lead, the house has held the Chair of the Board for generations. When acclaimed from below to represent all ten districts, the representative's formal title is **President of the Citizens' General Assembly**, and a Declaration of Citizens' General Will requires approval from at least 66 of the 130 Free City stations.
 
 A person who moves to another faction loses their assets and territory and becomes one of the lowest class, whatever their rank at home. So people move between factions mostly through abduction and capture.
 
@@ -64,13 +64,13 @@ The strands of the story are in [Regional and Physical AI Arcs](/wiki/Regional-P
 
 ## Culture and Faith
 
-According to [The Faith-and-Culture Schism](/wiki/Faith-Culture-Schism/), the only organized religion in Seoul in 2126 is the Arc. The Arc replaced every earlier religion. Believers replace parts of their bodies with machines, and this is called baptism. In the Arc, faith is counted by the number of implanted parts. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor.
+According to [The Faith-and-Culture Schism](/wiki/Faith-Culture-Schism/), the only organized religion in Seoul in 2126 is the Arc. The Arc replaced every earlier religion. Because the Arc has no surgeons or neurosurgeons, baptism leaves internal organs untouched and replaces only up to the four limbs with machinery. In the Arc, faith is counted by the number of implanted limbs. The mechanical limbs the Arc fits use socket sensors reading shoulder, residual muscle, and cartilage movement as simple command inputs (drive terminals). A direct neural link, moved by thought, has to be performed by a Free City doctor.
 
 Daily life is covered in [Food Culture](/wiki/Food-Culture/). Residents receive rations at the station windows, and the habit of taking porridge first to warm oneself and rice after remains. Illness and medicine are in [Ailments and Symptoms](/wiki/Ailments/), and the five corridors of immigrant life inside Seoul are in [Diaspora Corridors](/wiki/Diaspora-Corridors/).
 
 ## Ecology Compendium
 
-The [Seoul Ecology and Variant Bestiary](/wiki/Hostile-Ecology-Index/) leads to twenty group dossiers (G01 to G18 and G25 to G26, excluding retired numbers G19 to G24). They fall into four classes.
+The [Seoul Ecology and Variant Bestiary](/wiki/Hostile-Ecology-Index/) leads to twenty group dossiers (G01 to G18 and G25 to G26, excluding retired numbers G19 to G24). They fall into three classes.
 
 | Class | Groups |
 |---|---|

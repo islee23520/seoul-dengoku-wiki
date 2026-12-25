@@ -1,8 +1,8 @@
 ---
 title: Station-Master Families
 title_ko: 역장 집안
-model: agent-authored by the v4-remaining todo 4 writer (Claude); 0 completion calls; replaces the earlier draft
-section_checkpoint: v4 stationmaster houses (todo 4)
+model: agent-authored by the v4-remaining todo 4 writer (Claude); 0 completion calls; replaces the earlier draft; 2026-12-25 canon sync (gemini-4-neon-xhigh)
+section_checkpoint: v4 stationmaster houses (2026-12-25 canon sync)
 ---
 <a id="Operating-Houses-heading-0001"></a>
 
@@ -24,9 +24,10 @@ A stationmaster house is a family that holds one station and passes its work dow
 
 The fourteen districts north of the Han. Government stationmasters sit in a single chain of command under the President.
 
-- **Yongsan Station, the Bak Tae-gyeom house.** Keeps and publishes the escort dispatch schedule. Lines meet at Yongsan, so escorts leave from here.
-- **Sinnae Station, the Jang Sehwa house.** Runs the station and its transport dispatch. Jang Sehwa works as the dispatch duty officer.
-- **Myeongdong Station, the Nam Yun-gyeong house.** Mediates the station's goods auctions. Coordinates Myeongdong auctions and emergency rationing; the Arc faith is a personal faith.
+- **Yongsan Station, the Bak Tae-gyeom house.** As Yongsan Railway Commissioner, keeps and publishes the escort dispatch schedule. Lines meet at Yongsan, so escorts leave from here.
+- **Sinnae Station, the Jang Sehwa house.** As Northern Line Commissioner (Sinnae and twelve northern stations), runs the station and its transport dispatch. Jang Sehwa works as the dispatch duty officer.
+- **Myeongdong Station, the Nam Yun-gyeong house.** As Myeongdong Auction and Rationing Bureau Chief, mediates the station's goods auctions and emergency rationing; the Arc faith is a personal faith.
+- **Seoul Station Stacks, Ji Hansol.** As Seoul Station Stacks Bureau Chief, supervises stacks vault temperature and key rotation, and sits among the six Bureau Chief electors in the opening presidential vacancy election.
 
 <a id="Operating-Houses-heading-0010"></a>
 
@@ -52,4 +53,4 @@ Gangnam-gu. Arc stationmasters sit under the Hierophant in the ladder of bishops
 
 ## What Isn't Recorded
 
-Houses of stations not listed here aren't in the public record yet. At the opening, upper-tier officeholders — including Government Commissioners (Jang Sehwa, Bak Tae-gyeom, Ryu Eunbi), the five-member Free Cities Board (I Ilseop, Han Jae-mok, Gang Minseo, Choe Ji-u, Jeong Soyul), and the Arc's Cardinal (Yi Hong-won) and Bishops (Jeong Yura, O Gyeongjae) — hold their posts along each faction's station hierarchy.
+Houses of stations not listed here aren't in the public record yet. At the opening, upper-tier officeholders — including the three Government Commissioners (Jang Sehwa, Bak Tae-gyeom, Ryu Eunbi) and six Bureau Chiefs (Nam Yun-gyeong, Alexander Miller, Baek On, Gang Ye-jun, Won Da-gyeol, and Ji Hansol, while Go Seojun retains his non-voting Division Chief post of the Guui Ridge Garrison), the five-member Free Cities Board (I Ilseop, Han Jae-mok, Gang Minseo, Choe Ji-u, Jeong Soyul), and the Arc's Cardinal (Yi Hong-won) and Bishops (Jeong Yura, O Gyeongjae) — hold their posts along each faction's station hierarchy.

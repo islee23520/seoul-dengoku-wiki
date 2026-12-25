@@ -1,8 +1,8 @@
 ---
 title: Offices and Ranks
 title_ko: 관직
-model: claude-opus-5-5 (v4 wiki overhaul, factions worker; rewritten by hand from owner directive 07, 2026-11-16)
-section_checkpoint: v4 overhaul pass 1
+model: claude-opus-5-5 (v4 wiki overhaul, factions worker; rewritten by hand from owner directive 07, 2026-11-16); 2026-12-25 canon sync (gemini-4-neon-xhigh)
+section_checkpoint: v4 overhaul pass 2 (2026-12-25 canon sync)
 ---
 ## Origins of the Titles
 
@@ -71,6 +71,11 @@ The master of a surface station is the lowest of all stationmasters. A surface s
 
 On paper, the Government keeps the ministries and elections of the Republic of Korea. The northern Government still holds elections. Every time, the same answer comes out. The President serves for life. The real order of rank follows the table above, by the number of stationmasters commanded.
 
+At the opening on December 31, 2126, the presidential vacancy election is a fifteen-day, two-stage indirect yes-or-no ratification with Kim Yeongyu as the sole and leading candidate. In the first stage, at least two-thirds (four or more votes) of the six Bureau Chiefs must approve; in the second stage, a majority (two or more votes) of the three Commissioners must ratify. Division Chiefs hold no vote (for instance, Go Seojun, Division Chief of the Government Ridge Garrison around Guui Station, retains his non-voting Division Chief post).
+
+- **Opening Commissioners (3):** Jang Sehwa (Northern Line Commissioner, Sinnae Station and twelve northern stations), Bak Tae-gyeom (Yongsan Railway Commissioner), and Ryu Eunbi (Leader of the Government Relief Corps / White Cross and Commissioner, Jegi-dong Station).
+- **Opening Bureau Chiefs (6):** Nam Yun-gyeong (Myeongdong Auction and Rationing Bureau Chief), Alexander Miller (Government Railway Bureau Chief), Baek On (Roster Transcription Bureau Chief), Gang Ye-jun (Claw Party Leader and Ratification Review Bureau Chief), Won Da-gyeol (Guui Gate Market Bureau Chief), and Ji Hansol (Seoul Station Stacks Bureau Chief).
+
 ## Arc Titles
 
 | Title | Stationmasters below | How it is reached |
@@ -81,7 +86,7 @@ On paper, the Government keeps the ministries and elections of the Republic of K
 | Cardinal | 10 or more | Ordained by the Hierophant |
 | Hierophant | Head | Go Ye-jin |
 
-The faithful call the Hierophant the Messiah. In the Arc, faith is counted by the number of implanted parts. Rank, however, is set by the number of stationmasters commanded, not by the number of parts.
+The faithful call the Hierophant the Messiah. Having no surgeons or neurosurgeons, the Arc never replaces internal organs and limits baptism to the four limbs. The mechanical limbs the Arc fits use socket sensors that read shoulder, muscle, and cartilage movement as simple command inputs (drive terminals); a direct neural link moved by thought must be performed by a Free City doctor. In the Arc, the depth of faith is counted by the number of implanted parts. Rank, however, is set by the number of stationmasters commanded, not by the number of parts.
 
 ## Free City Titles
 
@@ -93,7 +98,9 @@ The faithful call the Hierophant the Messiah. In the Arc, faith is counted by th
 | Director | 10 or more | Appointed by the Board |
 | Chair of the Board | Head | I Ilseop. The I family holds it from generation to generation |
 
-The people of the Free City hold that refusing to be ruled is freedom. So by rank, I Ilseop and his family are directors like any other. But because people want the I family to lead them, and because the I family does in fact act as their leader, the I family holds the office of Chair of the Board generation after generation. Details are in "The Contradiction of the Free City" in [The Three Factions of Seoul](/wiki/Sixteen-States/).
+The people of the Free City hold that refusing to be ruled is freedom. So by rank, I Ilseop and his family are directors like any other. But because people want the I family to lead them, and because the I family does in fact act as their leader, the I family holds the office of Chair of the Board generation after generation. At the opening, the five-member Board consists of Chair I Ilseop alongside Han Jae-mok (Director of the Free Cities, depot workshop parts inventory verification and allocation), Gang Minseo (Guro–Geumcheon workshops), Choe Ji-u (Yeouido transmission and investment), and Jeong Soyul (Songpa–Gangdong machine inspection).
+
+When acclaimed from below to represent all ten districts of the Free Cities, the formal title is **President of the Citizens' General Assembly**. Support from a majority of citizens in six or more of the ten districts (provisional) opens a Board ratification vote, and eight or more districts (provisional) overrides a Board veto. Once acclaimed and holding both the Independent Station Compact and Trade Order slots on the Charter, calling a **Declaration of the Citizens' Consensus** requires approval from station-level citizens' assemblies in **at least 66 of the 130 Free City stations**. Details are in "The Contradiction of the Free City" in [The Three Factions of Seoul](/wiki/Sixteen-States/).
 
 ## Ranks in Functional Bodies
 
@@ -102,7 +109,7 @@ Apart from station rank, bodies that carry out particular work have their own ra
 | Body | Faction | Ranks |
 |---|---|---|
 | Officer corps | Government | Military ranks. The officer class exists only in the Government |
-| White Cross Corps | Government | Head of corps, first-aid worker, transport worker. A first-aid and transport body with no doctors |
+| White Cross Corps | Government | Head of corps (Ryu Eunbi), first-aid worker, transport worker. A first-aid and transport body with no doctors |
 | Dongbangsa | Arc | The Arc's hereditary rifle guard. Its commander is Bae Ujin |
 | Arc opening hierarchy | Arc | Alongside 3 Hierophant direct stations: Cardinal Yi Hong-won (10 NW), Bishops Jeong Yura (6 SE) and O Gyeongjae (5 NE), Daechi Division Chief Jeong Hojun; Eastern Command (Bae Ujin) separated |
 
@@ -125,5 +132,6 @@ Rank holds only inside its own faction. Whatever rank a person held at home, goi
 | 5 to 9 | Bureau Chief | Bishop | Guild Master |
 | 10 or more | Commissioner | Cardinal | Director |
 | Head | President | Hierophant | Chair of the Board |
+| Acclaimed representative | — | — | President of the Citizens' General Assembly |
 
 The common body of the Free City is called the Board.

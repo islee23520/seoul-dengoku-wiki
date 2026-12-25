@@ -51,11 +51,18 @@ Even with ration rice, once the cooking fuel ran out the porridge could not be b
 
 Garak Market has no power of its own to run its freezer cells, so once an auction ends the stock is hurried over to the windows. Cooking light above ground draws outside machines, so surface kitchens cover their flues and burn fuel only by day. Each of the three factions opens its ration windows from the cooking area beside its stations, saving fuel where it can.
 
+**C. Indoor winter barley cultivation and seed degeneration under permanent midwinter**
+
+Seoul's climate in 2126 is a permanent midwinter with no physical thaw. Because the Earth's 23.5-degree axial tilt still shifts day and night length and the Republic of Korea calendar, the 24 solar terms, and indoor growing cycles continue, everyday phrases like "spring" and "spring sowing" serve as conceptual terms for the calendar and indoor crop rotations rather than an outdoor thaw.
+
+Because escaping light and heat draw outside machines ("if they see it, they come"), Free City winter barley cultivation takes place inside retrofitted semi-basement depots wrapped in heavy **double shade cloths**, such as the First Branch Workshop test plot inside the old Sillim Line semi-basement depot at Seoul Nat'l Univ. Venture Town Station in Gwanak-gu. A century of replanting self-saved seed underground has caused severe **seed degeneration**, leaving sprouts unable to survive below −4°C and capping yields and supply reserves. The pre-Blackout **heirloom seeds** needed to break that degeneration lie frozen inside the deep vault of the Government Complex in Sajik-dong, while the Government itself lacks the indoor farming practice to turn those seeds into immediate winter harvests, locking the two factions' food constraints across the river.
+
 | Window | 2026 starting point | The rice that remained at the opening |
 |---|---|---|
 | Station ration | Concourses, community centers, school kitchens | Porridge, soup, ration rice; the split of reserved and sale portions |
 | Tank aquaculture | Carp, crucian carp, and catfish of the Han; station tanks | Protein that got through a day without power. Rearing cells kept apart from the cooking pots |
 | Market | Garak wholesale, Noryangjin fisheries | The price ledger and frozen credit. No power of its own |
+| Indoor test plots and seed | Semi-basement depots; complex vault seed stocks | Winter barley grown under double shade cloths; century-old self-saved seed degeneration split from Government vault heirloom seeds |
 
 ## Sources
 

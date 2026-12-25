@@ -45,6 +45,8 @@ The Great Blackout took place around 2026, about a hundred years before 2126. Th
 
 When the winter came, people went down into the subway stations to escape the cold. Only as many survived as the stations could hold. Once the survivors reached that number, the winter grew no worse.
 
+A century later, this winter still persists as a permanent midwinter with no physical thaw. Because the artificial winter did not alter the Earth's 23.5-degree axial tilt, seasonal shifts in day and night length remain. People still keep the Republic of Korea calendar and the 24 solar terms and cultivate crops indoors or in semi-basements under double shade cloths, so everyday words like "spring" and "spring sowing" serve as conceptual calendar terms rather than describing an outdoor thaw.
+
 Even inside the stations, people were not safe. No one knew what the AI intended, and no one could tell what would come next. Gripped by a fear they could not explain, people killed one another.
 
 Beyond Seoul, the war machines used during the Great Blackout still remain. These machines roam about carrying out the last orders they received. The programmers who built them are all dead.
@@ -55,7 +57,7 @@ Beyond Seoul, the war machines used during the Great Blackout still remain. Thes
 | Cause | The winter brought down by the First AI |
 | Refuge | Seoul's subway stations |
 | Scale of survival | As many as the stations could hold |
-| Change in the winter | Grew no worse once survivors reached that number |
+| Change in the winter | Grew no worse once survivors reached that number; continues as a permanent midwinter with no physical thaw (only day-night length varies with the 23.5-degree axial tilt; seasonal words are conceptual calendar and indoor-farming usage) |
 | Conflict among people | Not knowing the AI's intentions, people killed one another |
 | Beyond Seoul | War machines from the Great Blackout roam, carrying out their last orders |
 | Builders of the machines | All dead |
@@ -98,15 +100,15 @@ In 2126, about a hundred years after the Great Blackout, three factions remain i
 
 **A. The Government**
 
-The Government rules the 14 districts north of the Han River. On paper it maintains ministries representing the three branches of the Republic of Korea and a multiparty system, but in reality only two parties remain. The presidency is for life; at the opening it is vacant (President Yun Seo-rin died on opening day), and Kim Yeongyu is the leading candidate. Below the President are the Stationmasters, Division Chiefs, Bureau Chiefs and Commissioners, and the Commissioners are appointed by the President. The Government recognizes as citizens only those recorded in its ledgers, and these people are effectively serfs. Scarcity made children inherit their parents' work, and the hierarchy hardened as a result. The Government regards the land across the river as a place inhabited by barbarians.
+The Government rules the 14 districts north of the Han River (153 station strongholds). On paper it maintains ministries representing the three branches of the Republic of Korea and a multiparty system, but in reality only two parties remain: the ruling OMO Party (led by Kim Yeongyu) and the opposition Claw Party (led by Gang Ye-jun, with Jo I-rok as liaison). The presidency is for life; at the opening it is vacant (President Yun Seo-rin died at 04:17 on 31 December 2126), and Kim Yeongyu is the sole and leading candidate. Below the President are the Stationmasters, Division Chiefs, Bureau Chiefs and Commissioners, and the Commissioners are appointed by the President. The Government recognizes as citizens only those recorded in its ledgers, and these people are effectively serfs. Scarcity made children inherit their parents' work, and the hierarchy hardened as a result. The Government regards the land across the river as a place inhabited by barbarians.
 
 **B. The Free City**
 
-The Free City consists of the 10 districts south of the Han River. Rather than a single power, it is a collection of independent cities standing on their own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul's doctors and neural-link surgeons are in the Free City. The Free City's weapons are people and food, and its doctors let it hold out longest. Its ranks are Stationmaster, Division Chief, Guild Master and Director, and Directors are appointed by the Board. At the top is the Chair of the Board, I Ilseop. By rank his house is a Director like any other, but because people want them to lead and they do in fact act as leaders, the house has held the Chair of the Board for generations. Refusing to be ruled while leaning on one house is the contradiction of the Free City. There is no name for these cities taken together.
+The Free City consists of the 10 districts south of the Han River (130 station strongholds). Rather than a single power, it is a collection of independent cities standing on their own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul's doctors and neural-link surgeons are in the Free City. The Free City's weapons are people and food, and its doctors let it hold out longest. Its ranks are Stationmaster, Division Chief, Guild Master and Director, and Directors are appointed by the Board. At the top is the Chair of the Board, I Ilseop. By rank his house is a Director like any other, but because people want them to lead and they do in fact act as leaders, the house has held the Chair of the Board for generations. When acclaimed from below to represent all ten districts, the representative's formal title is President of the Citizens' General Assembly, and a Declaration of Citizens' General Will requires approval from at least 66 of the 130 Free City stations. Refusing to be ruled while leaning on one house is the contradiction of the Free City. There is no state name for these cities taken together.
 
 **C. The Arc**
 
-The Arc consists of Gangnam-gu. It split off from the Free City, and the Gangnam shelters were united under the name Arc around 2122. Go Ye-jin, a former engineer, is the Messiah and Hierophant. Its ranks are Stationmaster, Division Chief, Bishop and Cardinal, and Cardinals are ordained by the Hierophant. The Arc has replaced all earlier religions. Believers receive baptism, in which parts of the body are replaced with machinery, and in the Arc faith is counted by the number of implanted body parts.
+The Arc consists of Gangnam-gu (24 station strongholds). It split off from the Free City, and the Gangnam shelters were united under the name Arc around 2122. Go Ye-jin, a former engineer, is the Messiah and Hierophant. Its ranks are Stationmaster, Division Chief, Bishop and Cardinal, and Cardinals are ordained by the Hierophant. The Arc has replaced all earlier religions. Having no surgeons or neurosurgeons, the Arc leaves internal organs untouched and limits baptism to replacing up to the four limbs with machinery, and faith is counted by the number of implanted limbs.
 
 **D. Beyond Seoul**
 
@@ -124,14 +126,14 @@ Go Ye-jin grew up in the Free City. In 2112, while repairing the Free City's pow
 
 **B. Baptism**
 
-The Arc teaches that parts of the body should be replaced with machinery. This implantation is baptism. In the Arc, faith is counted by the number of implanted body parts. The machine bodies the Arc fits take only simple commands. A direct neural link, moved by thought, has to be performed by a Free City doctor.
+The Arc teaches that the four limbs should be replaced with machinery. This implantation is baptism. With no surgeons or neurosurgeons, internal organs are left untouched, and in the Arc faith is counted by the number of implanted limbs. While the first twelve baptized around 2117 received direct neural linking from a visiting Free City doctor, the mechanical limbs the Arc fits thereafter use socket sensors reading shoulder, residual muscle, and cartilage movement as simple command inputs (drive terminals, with roughly a 0.3-second response delay). A direct neural link, moved by thought, has to be performed by a Free City doctor.
 
 | Item | Details |
 |---|---|
 | Hierophant | Go Ye-jin |
 | Ranks | Stationmaster, Division Chief, Bishop, Cardinal, Hierophant |
-| Initiation | Baptism (machine implantation) |
-| Measure of faith | Number of implanted body parts |
+| Initiation | Baptism (limb-only machine implantation; internal organs untouched) |
+| Measure of faith | Number of implanted limbs (up to four) |
 
 **C. The Name "God"**
 

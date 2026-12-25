@@ -1,8 +1,8 @@
 ---
 title: The Cost Structure of the Three Factions
 title_ko: 세 세력의 비용 구조
-model: cpa/claude-opus-5-5 (agent-authored from .omo/handoff/v4/unit-roster and pd/04-unit-roster; tables generated from roster_data.py by .omo/handoff/v4/wiki-overhaul/_work/arms-tools/build_new_docs.py; 0 completion calls; not from a Gemini model)
-section_checkpoint: complete
+model: cpa/claude-opus-5-5 (agent-authored from .omo/handoff/v4/unit-roster and pd/04-unit-roster; tables generated from roster_data.py by .omo/handoff/v4/wiki-overhaul/_work/arms-tools/build_new_docs.py; 0 completion calls; not from a Gemini model); 2026-12-25 canon sync (gemini-4-neon-xhigh)
+section_checkpoint: complete; 2026-12-25 canon sync
 ---
 
 ## Cost Comes from the Map
@@ -34,15 +34,15 @@ Where people live follows the same principle. The upper classes live inside stat
 
 ### Government
 
-Kim Yeongyu's Government holds Gangbuk, the Blue House and the Ministry of National Defense. Its officer corps commands tanks and heavy weapons together, so it is the strongest in a straight fight. It also holds several large university hospital buildings, but has no medical technicians to use the operating rooms and imaging equipment, so it gives only first aid. The White Cross, too, is a first-aid and transport body without doctors. So every time the Government wins it loses wounded soldiers and its strength shrinks. Its precision weapons run fully only with Arc software, and because the Arc can switch them off, the Government hesitates before all-out war.
+Kim Yeongyu's Government (with the presidency vacant at the opening) holds Gangbuk, the Blue House and the Ministry of National Defense. Its field identification marker is an **ochre armband**. Its officer corps commands tanks and heavy weapons together, so it is the strongest in a straight fight. It also holds several large university hospital buildings, but has no medical technicians to use the operating rooms and imaging equipment, so it gives only first aid. The White Cross (led by Ryu Eunbi), too, is a first-aid and transport body without doctors. So every time the Government wins it loses wounded soldiers and its strength shrinks; in civilian life as well, death before forty from injury or illness is common, leaving active officials, duty officers, and electors predominantly in their twenties and thirties. Its precision weapons run fully only with Arc software, and because the Arc can switch them off, the Government hesitates before all-out war.
 
 ### Free Cities
 
-Chair of the Board I Ilseop is the heir of a medical family that has passed down neural-link medicine for generations. Nearly all of Seoul's doctors and neural-link practitioners are in the Free Cities, and Capital Defense Command (CDC) equipment remains on their ground. Under conscription most residents have had basic military training and can handle rifles and maintain weapons. But commanding tanks and heavy weapons together, and strategy and tactics, are the work of officers, and the officers are on the Government side. With doctors, the wounded come back, so the Free Cities last long. Medical robots run only with Arc software, and the original seed stock has to be obtained from the Government.
+Chair of the Board I Ilseop is the heir of a medical family that has passed down neural-link medicine for generations. Their field identification marker is a **faded navy armband**. Nearly all of Seoul's doctors and neural-link practitioners are in the Free Cities (including clinics such as the Guro 3-dong Dust Clinic under surgeon Je Munseok), and Capital Defense Command (CDC) equipment remains on their ground. Under conscription most residents have had basic military training and can handle rifles and maintain weapons. But commanding tanks and heavy weapons together, and strategy and tactics, are the work of officers, and the officers are on the Government side. With doctors, the wounded come back, so the Free Cities last long, and older generations in their fifties and sixties (such as Directors Han Jae-mok, age 57, and Gang Minseo, age 60) work alongside younger residents. Medical robots run only with Arc software, and the original seed stock has to be obtained from the Government.
 
 ### Arc
 
-Hierophant Go Ye-jin was an engineer. The Arc holds a monopoly on the software of an ancient data center, and that software goes into the Government's advanced weapons and the Free Cities' medical robots. But it has no material base such as factories, heavy weapons or hospitals, and its arms amount to a minimal rifle-level defense. The Eastern Command is the Arc's hereditary rifle guard and has no officer corps or heavy weapons. The mechanical bodies its believers wear take only simple commands. Making them move by thought needs neural-direct surgery by a Free City doctor. In a direct fight the Arc is weak.
+Hierophant Go Ye-jin was an engineer. Its field identification marker is an **off-white band with a thin teal stripe**. The Arc holds a monopoly on the software of an ancient data center, and that software goes into the Government's advanced weapons and the Free Cities' medical robots. But it has no material base such as factories, heavy weapons or hospitals, and its arms amount to a minimal rifle-level defense. The Eastern Command is the Arc's hereditary rifle guard and has no officer corps or heavy weapons. Having no surgeons or neurosurgeons, the Arc never touches internal organs and limits mechanical replacement to the four limbs, whose socket sensors read shoulder, muscle, and cartilage movement as simple command inputs (drive terminals). Making them move by thought needs neural-direct surgery by a Free City doctor. Limb-only alloy baptism prevents frostbite, but without internal-medicine doctors average lifespan remains short, leaving only rare older figures who escaped internal illness into their late fifties and beyond (such as Cardinal Yi Hong-won, age 59). In a direct fight the Arc is weak.
 
 ## The Power to Switch On and Off, and Backdoor Distrust
 
@@ -73,4 +73,5 @@ The AI is not a common enemy of the three factions. A roaming machine is a hazar
 - [The Three Factions of Seoul](/wiki/Sixteen-States/)
 - [The Arms and Technology of This Era](/wiki/Era-Arms-and-Tech-Level/)
 - [Lost Technology](/wiki/Lost-Technology-Lineage/)
+- [Ailments and Symptoms](/wiki/Ailments/)
 - [Ecology and variant bestiary](/wiki/Hostile-Ecology-Index/)

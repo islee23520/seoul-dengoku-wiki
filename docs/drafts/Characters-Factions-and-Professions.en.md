@@ -1,6 +1,6 @@
 ---
-model: cpa/glm-5.3; 0 completion calls; written by the agent by hand; not from a Gemini model
-section_checkpoint: W3-A final
+model: cpa/glm-5.3; 0 completion calls; written by the agent by hand; not from a Gemini model; 2026-12-25 canon sync (gemini-4-neon-xhigh)
+section_checkpoint: W3-A final; 2026-12-25 canon sync
 ---
 <a id="세-세력"></a>
 
@@ -10,15 +10,15 @@ At the opening in 2126, Seoul is divided among three factions. The fourteen dist
 
 **A. The Government**
 
-On paper the Government keeps the ministries of the three branches of the Republic of Korea and a multiparty system. In practice there are only two parties: the ruling OMO Party, which holds the citizen ledger and to which the previous President belonged (led by Kim Yeongyu), and the opposition Claw Party (led by Gang Ye-jun, with Jo I-rok as liaison). At the top is the President, who serves for life. At the opening the presidency is vacant: President Yun Seo-rin died on opening day, and Kim Yeongyu, who inherited the leadership of the ruling OMO Party, is the sole and leading candidate. The Government recognizes as citizens only the people entered in its own registers. It regards the land across the river as where barbarians live.
+On paper the Government keeps the ministries of the three branches of the Republic of Korea and a multiparty system. In practice there are only two parties: the ruling OMO Party, which holds the citizen ledger and to which the previous President belonged (led by Kim Yeongyu, with members Kim Yeongyu and Bak Seong-su), and the opposition Claw Party (led by Gang Ye-jun, with Jo I-rok as liaison, members Eo Taesan, O Seo-yul, and Pyeong Ye-jun, and floor caucus members Alexander Miller and Nam Yun-gyeong). At the top is the President, who serves for life. At the opening the presidency is vacant: President Yun Seo-rin died on opening day (December 31, 2126, at 04:17), and Kim Yeongyu, who inherited the leadership of the ruling OMO Party, is the sole and leading candidate in the fifteen-day, two-stage indirect ratification election (at least four of six Bureau Chiefs, then at least two of three Commissioners). The Government recognizes as citizens only the people entered in its own registers, and with no doctors, its active officials and duty officers are predominantly in their twenties and thirties. It regards the land across the river as where barbarians live.
 
 **B. The Free City**
 
-The Free City is not a single power. Each city stands on its own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul's doctors and neural-link surgeons are in the Free City. The Free City's weapons are people and food, and its doctors let it hold out longest. There is no name for them taken together. At the top is the Chair of the Board, held by I Ilseop, heir of a medical house of neural-link medicine. His aide is Min Ung-gi.
+The Free City is not a single power. Each city stands on its own, and they hold that refusing to be ruled is freedom. Most residents are skilled hands who live by their work. Nearly all of Seoul's doctors and neural-link surgeons are in the Free City, allowing older generations in their fifties and sixties to work alongside younger residents. The Free City's weapons are people and food, and its doctors let it hold out longest. There is no name for them taken together. At the top is the Chair of the Board, held by I Ilseop, heir of a medical house of neural-link medicine (the five-member opening Board consists of I Ilseop, Han Jae-mok, Gang Minseo, Choe Ji-u, and Jeong Soyul). When acclaimed from below to represent all ten districts, the formal title is **President of the Citizens' General Assembly**, and a **Declaration of the Citizens' Consensus** requires approval from station-level citizens' assemblies in at least 66 of the 130 Free City stations. I Ilseop's aide is Min Ung-gi.
 
 **C. Arc**
 
-Arc is a faith community that split from the Free City and settled in Gangnam-gu. Its Hierophant is Go Ye-jin, a former engineer, and the believers call her the Messiah. Her aide is Ji Yeon-hui, and the Commander of the Eastern Command, the hereditary rifle guard, is Bae Ujin. Believers receive baptism, the replacement of limbs with machines. With no doctors, internal organs are not replaced, and the mechanical limbs the Arc fits take only simple commands read from shoulder, muscle, and cartilage movement. A direct neural link, moved by thought, has to be performed by a Free City doctor. The culture of the faith is treated separately in [Faith and Culture](/wiki/Faith-Culture-Schism/).
+Arc is a faith community that split from the Free City and settled in Gangnam-gu. Its Hierophant is Go Ye-jin, a former engineer, and the believers call her the Messiah. Her aide is her attendant Ji Yeon-hui; beneath her three direct stations stand Cardinal Yi Hong-won, Bishops Jeong Yura and O Gyeongjae, and Daechi Life-Safety Research Division Chief Jeong Hojun, while the Commander of the Eastern Command, the hereditary rifle guard, is Bae Ujin. Believers receive baptism, the replacement of limbs with machines. With no doctors, internal organs are not replaced, and the mechanical limbs the Arc fits take only simple commands read from shoulder, muscle, and cartilage movement. A direct neural link, moved by thought, has to be performed by a Free City doctor. Limb-only alloy baptism prevents frostbite, but without internal-medicine doctors average lifespan remains short, leaving only rare older figures (such as Yi Hong-won). The culture of the faith is treated separately in [Faith and Culture](/wiki/Faith-Culture-Schism/).
 
 <a id="세습-생업"></a>
 
@@ -106,16 +106,39 @@ The people known by name at the opening are listed below. English spellings foll
 
 | Name | What is known |
 |---|---|
-| Kim Yeongyu | Leader of the Government, and the leading candidate for the vacant presidency at the opening. |
+| Kim Yeongyu | Leader of the Government, leader of the ruling OMO Party, and the sole and leading candidate for the vacant presidency at the opening. |
+| Yun Seo-rin | Former President. Died on opening day (December 31, 2126, at 04:17), leaving the presidency vacant. |
+| Bak Seong-su | Fixed aide to Kim Yeongyu and member of the OMO Party. Copy Keeper who aligns winter living-record copies and gathers revision requests. |
 | Go Ye-jin | Hierophant of Arc, a former engineer. The believers call her the Messiah. She comes from the Free City. She has no cover occupation. |
-| I Ilseop | Heir of a medical house of neural-link medicine. Chair of the Board of the Free City. |
-| Min Ung-gi | Aide to I Ilseop. |
-| Ji Yeon-hui | Aide to Go Ye-jin. She has been Go Ye-jin's attendant since 2120. |
+| I Ilseop | Heir of a medical house of neural-link medicine. Chair of the Board of the Free City, holding Gwanak-gu directly. |
+| Min Ung-gi | Fixed aide to I Ilseop (communications maintenance and distribution), stationed in duty quarters at Seoul National University Venture Town Station in Gwanak. |
+| Ji Yeon-hui | Fixed aide to Go Ye-jin. She has been Go Ye-jin's attendant since 2120 and is a non-believer with no mechanical implants. |
+| Han Seo-gyeong | Contract Review Officer under Go Ye-jin (primary archivist, secondary logistics merchant). Korean-speaking, unarmed, with no conscription record; defends Suseo ledgers and reviews external commercial contracts. |
 | Bae Ujin | Commander of the Arc's Eastern Command, the Arc's hereditary rifle guard. |
-| Sin Jong-mok | Callsign Baekya, linking Seonjeongneung and Suseo. |
+| Sin Jong-mok | Unaffiliated Return Network field contractor for the Government. Callsign Baekya, linking Seonjeongneung and Suseo. |
 | Sin Jun | Sin Jong-mok's son. |
-| Jo Jaepyo | A figure on the Free City side. |
-| Oh Hae-rin | Head of an institute. |
+| Jo Jaepyo | Leader of the Returning Party under I Ilseop on the Free City side. |
+| I Yeon | Jo Jaepyo's attendant herald. The sole synthetic humanoid in Seoul's public record who speaks and judges in her own right. |
+| Jang Sehwa | Government Northern Line Commissioner (Sinnae Station and twelve northern stations; dispatch duty officer). Commissioner elector in the opening vacancy election. |
+| Bak Tae-gyeom | Government Yongsan Railway Commissioner (manages and publishes the escort dispatch schedule). Commissioner elector in the opening vacancy election. |
+| Ryu Eunbi | Leader of the Government Relief Corps (White Cross) and Commissioner (Jegi-dong Station). Commissioner elector in the opening vacancy election. |
+| Nam Yun-gyeong | Government Myeongdong Auction and Rationing Bureau Chief (Claw Party floor caucus; Arc faith is a personal faith). Bureau Chief elector in the opening vacancy election. |
+| Alexander Miller | Government Railway Bureau Chief (approves track blockades and controls switches; Claw Party floor caucus). Bureau Chief elector in the opening vacancy election. |
+| Baek On | Government Roster Transcription Bureau Chief (Anguk roster transcription). Bureau Chief elector in the opening vacancy election. |
+| Gang Ye-jun | Leader of the opposition Claw Party and Government Ratification Review Bureau Chief (Hoehyeon will handwriting comparison and ratification examination). Bureau Chief elector in the opening vacancy election. |
+| Won Da-gyeol | Government Guui Gate Market Bureau Chief (posts market prices and passage items and confirms shipments). Bureau Chief elector in the opening vacancy election. |
+| Ji Hansol | Government Seoul Station Stacks Bureau Chief (supervises stacks vault temperature and key rotation). Bureau Chief elector in the opening vacancy election. |
+| Go Seojun | Division Chief of the Government Ridge Garrison (defensive formation around Guui Station; retains non-voting Division Chief post). |
+| Jo I-rok | Opposition Claw Party liaison and Records Notarization Auditor. |
+| Han Jae-mok | Director of the Free Cities (five-member opening Board). Livelihood: depot workshop parts inventory verification and allocation. |
+| Gang Minseo | Director of the Free Cities (five-member opening Board; Guro–Geumcheon workshop production coordination). |
+| Choe Ji-u | Director of the Free Cities (five-member opening Board; Yeouido transmission duty and investment ledger preservation). |
+| Jeong Soyul | Director of the Free Cities (five-member opening Board; Songpa–Gangdong machine-body inspection and parts stock management). |
+| Yi Hong-won | Cardinal of the Arc (ten northwestern computing-sector stations in Gangnam-gu; computer room veteran). |
+| Jeong Yura | Bishop of the Arc (six southeastern contract and rationing audit stations in Gangnam-gu). |
+| O Gyeongjae | Bishop of the Arc (five northeastern Cheongdam–Samseong gate stations in Gangnam-gu). |
+| Jeong Hojun | Division Chief of the Arc's Daechi Life-Safety Research Institute. |
+| Oh Hae-rin | Records Ledger Director at Namsan Tower. |
 
 ## Sources
 

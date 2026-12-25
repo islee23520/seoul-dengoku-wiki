@@ -94,6 +94,14 @@ First floors in the flood zones south of the Han and along the tributaries were 
 | Stockpiled medicine | Essential-medicine remnants, Jegi-dong herbs, cryo-cell sorting | Efficacy-less doses, counterfeit medicine, preparations cut from refrigeration |
 | Hazardous environments | Asbestos ceilings, condensation and mold, chiller coolant | Respiratory irritation, damp quarters, cooling loops leaked into food stores |
 
+## Medical Access and Lifespan Across the Three Factions
+
+Differences in medical access among the three factions shape not only wounded recovery but also average lifespan and generational makeup. Why doctors are concentrated only in the Free Cities remains undecided.
+
+- **Government (14 districts north of the Han)**: Holds four large university hospital buildings but has zero doctors or medical technicians. Because the White Cross handles only first aid and transport, wounded recovery is lowest and death before forty from pneumonia, frostbite, or tunnel accidents is common. As a result, active officials, duty officers, and electors are predominantly in their twenties and thirties (such as Kim Yeongyu, Bak Seong-su, Ji Hansol, Jang Sehwa, Jo I-rok, Go Seojun, Baek On, and Nam Yun-gyeong).
+- **Free Cities (10 districts south of the Han)**: Holds nearly all of Seoul's doctors and neural-link surgeons. With surgical facilities active—from the I medical house's main clinic at Seoul Nat'l Univ. Station (where four tarpaulin-covered surgical assistant robots still await Arc software) to local surgical clinics such as the Guro 3-dong Dust Clinic staffed by surgeon Je Munseok—wounded recovery is highest, and veterans in their fifties and sixties (such as Han Jae-mok and Gang Minseo) coexist alongside younger generations.
+- **Arc (Gangnam-gu)**: Limb-only alloy baptism (up to the four limbs, with internal organs untouched) prevents limb frostbite, but the Arc has zero surgeons or internal-medicine doctors and cannot treat organ failure such as winter pneumonia. Average lifespan therefore stays short, though a small number of elders who have avoided fatal internal illness (such as Cardinal Yi Hong-won) still live into their late fifties and beyond.
+
 ## Sources
 
 - Economy, Production and Logistics Rules
