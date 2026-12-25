@@ -20380,7 +20380,7 @@ In the Free Cities, workshop and investment work is organized by guilds and the 
 
 Gangnam-gu. Arc stationmasters sit under the Hierophant in the ladder of bishops and cardinals.
 
-- **Samseong Station, the O Gyeongjae house.** As Northeast Gate (Cheongdam–Samseong) Bishop, holds the duty roster and keeps the original will.
+- **Samseong Station, the O Gyeongjae house.** As Northeast Gate (Cheongdam–Samseong, five stations) Bishop, oversees Han River crossing access control, night light-out discipline, shutter watch, and ration ledgers.
 - **Gangnam Station, the Yongdubong house.** Checks maintenance and armament loading before rail patrol vehicles sortie.
 
 <a id="Operating-Houses-heading-0018"></a>
@@ -20430,7 +20430,7 @@ Houses of stations not listed here aren''t in the public record yet. At the open
 
 강남구다. 아크의 역장은 교주 아래 주교·추기경 위계에 든다.
 
-- **삼성역, 오경재 집안.** 북동 관문(청담·삼성) 주교로서 당직 명부를 맡고 유언 원본을 관리한다.
+- **삼성역, 오경재 집안.** 북동 관문(청담·삼성·봉은사 5역) 주교로서 한강 도하선 출입 단속과 야간 소등·셔터 당직, 배급 장부를 맡는다.
 - **강남역, 용두봉 집안.** 선로 기동 차량이 출격하기 전 정비와 무장 탑재를 확인한다.
 
 <a id="Operating-Houses-heading-0018"></a>

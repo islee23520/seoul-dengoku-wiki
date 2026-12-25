@@ -46,7 +46,7 @@ In the Free Cities, workshop and investment work is organized by guilds and the 
 
 Gangnam-gu. Arc stationmasters sit under the Hierophant in the ladder of bishops and cardinals.
 
-- **Samseong Station, the O Gyeongjae house.** As Northeast Gate (Cheongdam–Samseong) Bishop, holds the duty roster and keeps the original will.
+- **Samseong Station, the O Gyeongjae house.** As Northeast Gate (Cheongdam–Samseong, five stations) Bishop, oversees Han River crossing access control, night light-out discipline, shutter watch, and ration ledgers.
 - **Gangnam Station, the Yongdubong house.** Checks maintenance and armament loading before rail patrol vehicles sortie.
 
 <a id="Operating-Houses-heading-0018"></a>
