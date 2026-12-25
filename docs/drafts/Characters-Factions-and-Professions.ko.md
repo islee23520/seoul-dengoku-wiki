@@ -1,5 +1,5 @@
 ---
-model: cpa/glm-5.3; 0 completion calls; written by the agent by hand; not from a Gemini model; 2026-12-25 canon sync (gemini-4-neon-xhigh)
+model: cpa/glm-5.3; 0 completion calls; written by the agent by hand; not from a Gemini model; 2026-12-25 canon sync, agent-authored
 section_checkpoint: W3-A final; 2026-12-25 canon sync
 ---
 <a id="세-세력"></a>

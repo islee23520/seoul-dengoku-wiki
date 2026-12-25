@@ -41,7 +41,7 @@ How deep a person lives shows their class. Underground, deeper means higher, bec
 
 - Government: Commissioners are appointed by the President. The President serves for life.
 - Arc: Cardinals are ordained by the Hierophant. Believers call Go Ye-jin the Messiah.
-- Free City: Directors are appointed by the Board. By rank I Ilseop's house is a Director like any other, but because people want them to lead, the house has held the Chair of the Board for generations. When acclaimed from below to represent all ten districts, the representative's formal title is **President of the Citizens' General Assembly**, and a Declaration of Citizens' General Will requires approval from at least 66 of the 130 Free City stations.
+- Free City: Directors are appointed by the Board. By rank I Ilseop's house is a Director like any other, but because people want them to lead, the house has held the Chair of the Board for generations. When acclaimed from below to represent all ten districts, the representative's formal title is **President of the Citizens' General Assembly**, and a Declaration of the Citizens' Consensus requires approval from at least 66 of the 130 Free City stations.
 
 A person who moves to another faction loses their assets and territory and becomes one of the lowest class, whatever their rank at home. So people move between factions mostly through abduction and capture.
 

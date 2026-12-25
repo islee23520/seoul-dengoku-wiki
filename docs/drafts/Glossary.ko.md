@@ -1,5 +1,5 @@
 ---
-model: cpa/glm-5.3; 0 completion calls; written by the agent by hand; not from a Gemini model; KO fix by cpa/glm-5.3; v4 rewrite by the agent by hand (2026-11-16); 2026-12-25 canon sync (gemini-4-neon-xhigh)
+model: cpa/glm-5.3; 0 completion calls; written by the agent by hand; not from a Gemini model; KO fix by cpa/glm-5.3; v4 rewrite by the agent by hand (2026-11-16); 2026-12-25 canon sync, agent-authored
 section_checkpoint: W3-A final; v4 overhaul; 2026-12-25 canon sync
 ---
 이 문서는 위키에서 함께 쓰는 말을 모은다. 영문 표기는 각 항목에 함께 적는다.

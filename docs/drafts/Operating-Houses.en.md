@@ -1,7 +1,7 @@
 ---
 title: Station-Master Families
 title_ko: 역장 집안
-model: agent-authored by the v4-remaining todo 4 writer (Claude); 0 completion calls; replaces the earlier draft; 2026-12-25 canon sync (gemini-4-neon-xhigh)
+model: agent-authored by the v4-remaining todo 4 writer (Claude); 0 completion calls; replaces the earlier draft; 2026-12-25 canon sync, agent-authored
 section_checkpoint: v4 stationmaster houses (2026-12-25 canon sync)
 ---
 <a id="Operating-Houses-heading-0001"></a>

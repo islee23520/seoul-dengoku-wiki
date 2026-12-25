@@ -1,7 +1,7 @@
 ---
 title: The Cost Structure of the Three Factions
 title_ko: 세 세력의 비용 구조
-model: cpa/claude-opus-5-5 (agent-authored from .omo/handoff/v4/unit-roster and pd/04-unit-roster; tables generated from roster_data.py by .omo/handoff/v4/wiki-overhaul/_work/arms-tools/build_new_docs.py; 0 completion calls; not from a Gemini model); 2026-12-25 canon sync (gemini-4-neon-xhigh)
+model: cpa/claude-opus-5-5 (agent-authored from .omo/handoff/v4/unit-roster and pd/04-unit-roster; tables generated from roster_data.py by .omo/handoff/v4/wiki-overhaul/_work/arms-tools/build_new_docs.py; 0 completion calls; not from a Gemini model); 2026-12-25 canon sync, agent-authored
 section_checkpoint: complete; 2026-12-25 canon sync
 ---
 

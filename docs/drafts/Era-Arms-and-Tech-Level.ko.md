@@ -1,5 +1,5 @@
 ---
-model: cpa/glm-5.3 (original and script edits); one-sentence removal and table-note trimming by cpa/claude-sonnet-5-5 by hand; 0 completion calls; not from a Gemini model; 2026-12-25 canon sync (gemini-4-neon-xhigh)
+model: cpa/glm-5.3 (original and script edits); one-sentence removal and table-note trimming by cpa/claude-sonnet-5-5 by hand; 0 completion calls; not from a Gemini model; 2026-12-25 canon sync, agent-authored
 ---
 가. 장비 분류의 지위
 

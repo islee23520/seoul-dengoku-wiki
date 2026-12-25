@@ -1,7 +1,7 @@
 ---
 title: The Three Factions of Seoul
 title_ko: 서울의 세 세력
-model: claude-opus-5-5 (v4 wiki overhaul, factions worker; hand-written by the agent from owner directive 07, 2026-11-16); 2026-12-25 canon sync (gemini-4-neon-xhigh)
+model: claude-opus-5-5 (v4 wiki overhaul, factions worker; hand-written by the agent from owner directive 07, 2026-11-16); 2026-12-25 canon sync, agent-authored
 section_checkpoint: v4 overhaul pass 2 (2026-12-25 canon sync)
 ---
 In the winter of 2126, Seoul has only three political factions: **the Government**, **the Free City**, and **the Arc**. They were not separate countries from the start. They are pieces that broke away from one country that survived the winter. Place names, stations, lines, and terrain remain as they were before the Great Blackout, and what divides the factions is who holds which station.
