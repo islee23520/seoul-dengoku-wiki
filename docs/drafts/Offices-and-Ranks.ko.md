@@ -1,7 +1,7 @@
 ---
 title: Offices and Ranks
 title_ko: 관직
-model: claude-opus-5-5 (v4 wiki overhaul, factions worker; rewritten by hand from owner directive 07, 2026-11-16); 2026-12-25 canon sync (gemini-4-neon-xhigh)
+model: claude-opus-5-5 (v4 wiki overhaul, factions worker; rewritten by hand from owner directive 07, 2026-11-16); 2026-12-25 canon sync, agent-authored
 section_checkpoint: v4 개편 2차 (2026-12-25 정본 동기화)
 ---
 ## 직함의 기원

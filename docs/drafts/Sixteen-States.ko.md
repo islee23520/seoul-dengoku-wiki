@@ -1,7 +1,7 @@
 ---
 title: The Three Factions of Seoul
 title_ko: 서울의 세 세력
-model: claude-opus-5-5 (v4 wiki overhaul, factions worker; hand-written by the agent from owner directive 07, 2026-11-16); 2026-12-25 canon sync (gemini-4-neon-xhigh)
+model: claude-opus-5-5 (v4 wiki overhaul, factions worker; hand-written by the agent from owner directive 07, 2026-11-16); 2026-12-25 canon sync, agent-authored
 section_checkpoint: v4 개편 2차 (2026-12-25 정본 동기화)
 ---
 2126년 겨울, 서울의 정치 세력은 **정부**(Government), **자유도시들**(Free City), **아크**(Arc) 셋뿐이다. 셋은 처음부터 다른 나라가 아니었다. 겨울을 버틴 한 나라에서 갈라져 나온 조각이다. 지명과 역과 노선과 지형은 대정전 이전 그대로 남아 있고, 그 위에서 누가 어느 역을 쥐는지가 세력을 가른다.
