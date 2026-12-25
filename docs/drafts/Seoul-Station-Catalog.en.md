@@ -5,7 +5,7 @@ model: cpa/claude-opus-5-5; 0 completion calls; replacements written by the agen
 
 A. Structure of the table
 
-The table records 334 observed station names and locations across Seoul's 25 districts. Nineteen rows are official subtitles or spelling variants of the same station. The wiki map displays 315 stations. Seoul Station, Jonggak, Yeouido, Gangnam, and Jamsil are points along movement routes.
+The table records 334 observed station names and locations across Seoul's 25 districts. Nineteen rows are official subtitles or spelling variants of the same station. The current wiki map displays 312 physical station nodes and 307 faction station strongholds. Seoul Station, Jonggak, Yeouido, Gangnam, and Jamsil are points along movement routes.
 
 b. Examples from the roster
 
@@ -24,6 +24,12 @@ A station is worth more the more transfer lines meet in it and the deeper it goe
 C. Territory by faction
 
 The Government holds 153 station strongholds in the 14 districts north of the Han, the Free City 130 in the 10 districts south of the Han, and the Arc 24 in Gangnam-gu. The stronghold count under each district below counts the 307 strongholds in [Station Strongholds](/wiki/strongholds/) by district; it differs from the number of table rows because of alias rows and map entries not counted as strongholds.
+
+D. Notable opening facilities at key stations
+
+- **Government**: Seoul Station (Stage 4 hub; stacks vault overseen by Bureau Chief Ji Hansol), Guui Station (Ridge Defense Division Chief Go Seojun and Gate Market Bureau Chief Won Da-gyeol), Sinnae Station (Northern 12-station Commissioner Jang Sehwa), Yongsan Station (Railway Commissioner Bak Tae-gyeom; reserved freight warehouse of caravan master Mun Do-hyeon in Hangangno-dong), Jegi-dong Station (White Cross Relief Corps base under Commissioner Ryu Eunbi), and Gyeongbokgung / Sajik-dong Government Complex Seoul (records duty room and heirloom seed vault).
+- **Free Cities**: Seoul Nat'l Univ. Venture Town Station (I Ilseop's starting station; First Branch Workshop winter barley test plot in the retrofitted old Sillim Line semi-basement depot and Min Ung-gi's on-station duty quarters), Seoul Nat'l Univ. Station (I medical house main clinic and Board chamber), Namtaeryeong (former Capital Defense Command equipment depot beyond Namtaeryeong in Gwanak), the Guro area (Guro 3-dong Dust Clinic under surgeon Je Munseok), and Express Bus Terminal, Sindorim, and Sadang (Stage 4 transfer hubs).
+- **Arc**: Suseo Station (Hierophant direct holding; rail depot, communications room, archives, emergency generator facility Cheonneulsaem, plus outside-station negotiation rooms in Suseo-dong and attendant Ji Yeon-hui's individual residence), Gangnam Station (Hierophant direct holding; on-site Stationmaster Yongdubong), Daechi Station (Daechi Life-Safety Research Institute under Division Chief Jeong Hojun and Waiting Hall Stationmaster Byeon Taeon), and Cheongdam Station (Line 7 tracks and Cheongdam Bridge Han River crossing point).
 
 ## Gangnam-gu (25)
 
@@ -295,9 +301,8 @@ Faction: Government · 7 station strongholds
 | Chungjeongno(Gyeonggidaeipgu) | Chungjeongno(Kyonggi University) | 37.55933 | 126.96370 | Seoul Metro |
 | Hongje | Hongje | 37.58869 | 126.94425 | Seoul Metropolitan Subway |
 ## Seocho-gu (20)
-## Seocho-gu (21)
+
 Faction: Free City · 17 station strongholds
-Faction: Free City · 18 station strongholds
 
 | Name | English | Latitude | Longitude | Network |
 |---|---|---|---|---|

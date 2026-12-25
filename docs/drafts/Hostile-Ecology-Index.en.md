@@ -538,7 +538,7 @@ The Bogukmun group moves between Government ground (the Bukhansan Bogukmun shelt
 
 ## G11 · Gangnam Stray Humanoids
 
-The Gangnam Stray Humanoids are believers who left Arc ground (Gangnam). Baptism replaced much of their bodies with machinery, but the machine bodies Arc fits take only simple commands. Moving by thought, the direct neural link, must be done by a Free City doctor, and this band has no such doctor.
+The Gangnam Stray Humanoids are believers who left Arc ground (Gangnam). Because Arc has no surgeons or neurosurgeons, baptism leaves internal organs untouched and replaces only up to the four limbs, and the mechanical limbs Arc fits take only simple command inputs read from shoulder, residual muscle, and cartilage movement (drive terminals). Moving by thought, the direct neural link, must be done by a Free City doctor, and this band has no such doctor.
 
 - Dossier: [G11 · Gangnam Stray Humanoids](/wiki/Hostile-Group-G11/)
 

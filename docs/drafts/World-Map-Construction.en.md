@@ -5,7 +5,7 @@ model: cpa/claude-opus-5-5; 0 completion calls; replacements written by the agen
 
 A. Geographic skeleton
 
-An administrative map lays out Seoul from Jongno-gu to Gangdong-gu. The rail network has 315 stations reconciled from 334 observed name rows and the tunnels connecting them. Seoul Station, Sindorim, and Yeongdeungpo are major strongholds.
+An administrative map lays out Seoul from Jongno-gu to Gangdong-gu. The rail network has 312 physical station nodes (307 faction station strongholds) reconciled from 334 observed catalog rows, along with the tunnels connecting them. Seoul Station, Sindorim, and Yeongdeungpo are major strongholds.
 
 B. Post-collapse geography
 
@@ -31,11 +31,11 @@ These twenty-five remained the world map's core sectors. A district is a unit of
 
 A. Station names and counts
 
-The Seoul station catalog records 334 observed-name rows. The wiki map displays 315 stations after joining official subtitles and spelling variants. The outer metropolitan network extends beyond them. Names such as Seoul Station, City Hall, Gangnam, Jamsil, and Yeouido are still used for their strongholds.
+The Seoul station catalog records 334 observed-name rows (including 19 alias rows). The current wiki map displays 312 physical station nodes and 307 faction station strongholds. The outer metropolitan network extends beyond them. Names such as Seoul Station, City Hall, Gangnam, Jamsil, and Yeouido are still used for their strongholds.
 
 B. Density by district
 
-Among the 315 Seoul stations on the wiki map, Gangnam-gu and Songpa-gu each have 23, while Geumcheon-gu has four. Major movement routes cross around Yeongdeungpo, Sindorim, and Guro.
+Among the 307 faction station strongholds, Gangnam-gu has 24, Songpa-gu has 23, and Geumcheon-gu has 3 strongholds across 4 catalog rows. Major movement routes cross around Yeongdeungpo, Sindorim, and Guro.
 
 ## Surrounding Facilities
 
