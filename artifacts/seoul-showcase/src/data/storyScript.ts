@@ -19,8 +19,8 @@
  * are seen from the receiving leader's side, act I and the interlude are chronicle narration
  * outside any POV, the choice picks whose eyes to follow, and each ending belongs to that leader.
  *
- * Open items (why doctors and officers sit on one side only, whether winter is
- * permanent, who holds the upper ranks) are deliberately left unanswered.
+ * Open items (why doctors and officers sit on one side only, exact Great Blackout
+ * year) are deliberately left unanswered.
  */
 
 export type SpeakerId = "narrator" | "iyen" | "k1007" | "k1003" | "k1009" | "k1008" | "k998" | "k1018";
@@ -44,17 +44,17 @@ export const SPEAKERS: Record<SpeakerId, Speaker> = {
   narrator: { id: "narrator", personId: null, characterId: null, name: { ko: "연대기", en: "Chronicle" }, tint: "hsl(38 40% 78%)" },
   iyen: {
     id: "iyen", personId: "person-1004", characterId: "K1004", name: { ko: "이연", en: "Iyen" },
-    title: { ko: "수행 전령 · 조재표 일행", en: "Attendant courier, Jo Jaepyo's party" }, rank: "미등록", state: "무소속",
+    title: { ko: "수행 전령 · 조재표 일행", en: "Attendant courier, Jo Jaepyo's party" }, rank: "일반 시민", state: "자유도시들",
     portrait: "portraits/person-1004.webp", tint: "hsl(14 70% 62%)",
   },
   k1007: {
     id: "k1007", personId: "person-1007", characterId: "K1007", name: { ko: "김연규", en: "Kim Yeongyu" },
-    title: { ko: "정부 대통령", en: "President of the Government" }, clan: "경주 김씨", rank: "대통령", state: "정부",
+    title: { ko: "정부 대통령 공석 선거 유력 후보 · OMO당 당수", en: "Leading Candidate for the Vacant Presidency, OMO Party Leader" }, clan: "경주 김씨", rank: "유력 후보", state: "정부",
     portrait: "portraits/person-1007.webp", tint: "hsl(214 55% 66%)",
   },
   k1003: {
     id: "k1003", personId: "person-1003", characterId: "K1003", name: { ko: "조재표", en: "Jo Jaepyo" },
-    title: { ko: "귀환 일행 지휘자", en: "Leader of the return party" }, clan: "창녕 조씨", rank: "일반 시민", state: "무소속",
+    title: { ko: "귀환 일행 지휘자", en: "Leader of the return party" }, clan: "창녕 조씨", rank: "일반 시민", state: "자유도시들",
     portrait: "portraits/person-1003.webp", tint: "hsl(152 40% 58%)",
   },
   k1009: {
@@ -125,9 +125,9 @@ export const SCENES: StoryScene[] = [
     place: { ko: "역 계단", en: "Station stairs" }, year: "2126 겨울", bg: "tunnel",
     lines: [
       N("v6-pro-05", "그리고 백 년이 지났다. 2126년 겨울, 서울 사람들은 아직 역 안에서 산다.", "A hundred years have passed. In the winter of 2126, Seoul's people still live inside its stations."),
-      N("v6-pro-07", "이 겨울의 이야기는 세 사람의 눈으로 이어진다. 정부의 대통령 김연규, 자유도시들의 이사회장 이일섭, 아크의 교주 고예진이다.", "This winter's story is told through three pairs of eyes: Kim Yeongyu, President of the Government; I Ilseop, Chair of the Board of the Free Cities; and Go Ye-jin, Hierophant of the Arc.", { caption: { ko: "세 주인공 · 세 시점", en: "Three protagonists, three points of view" } }),
+      N("v6-pro-07", "이 겨울의 이야기는 세 사람의 눈으로 이어진다. 정부 공석 선거의 유력 후보 김연규, 자유도시들의 이사회장 이일섭, 아크의 교주 고예진이다.", "This winter's story is told through three pairs of eyes: Kim Yeongyu, leading candidate for the Government's vacant presidency; I Ilseop, Chair of the Board of the Free Cities; and Go Ye-jin, Hierophant of the Arc.", { caption: { ko: "세 주인공 · 세 시점", en: "Three protagonists, three points of view" } }),
       S("v4-pro-03", "iyen", "저는 이연이에요. 전령으로 일해요. 오늘 제 가방에는 전갈이 세 통 들었어요.", "I'm Iyen. I work as a courier. Today there are three messages in my bag.", { cast: ["iyen"], source: "profile" }),
-      S("v6-pro-06", "iyen", "대통령, 이사회장, 교주에게 한 통씩이에요. 조재표 대장 일행이 바깥에서 돌아오기 전에 다 전해야 해요.", "One each for the President, the Chair and the Hierophant. I have to deliver them all before Captain Jo Jaepyo's party gets back from outside.", { cast: ["iyen"], source: "profile" }),
+      S("v6-pro-06", "iyen", "정부의 김연규 후보님, 자유도시 이사회장님, 아크 교주님께 한 통씩이에요. 조재표 대장 일행이 바깥에서 돌아오기 전에 다 전해야 해요.", "One each for the Government's leading candidate Kim Yeongyu, the Chair and the Hierophant. I have to deliver them all before Captain Jo Jaepyo's party gets back from outside.", { cast: ["iyen"], source: "profile" }),
       S("v3-pro-04", "iyen", "장갑부터 끼자. 계단이 얼었어. 일단 아래로.", "Gloves first. The stairs are icy. Down we go.", { cast: ["iyen"] }),
     ],
   },
@@ -146,8 +146,8 @@ export const SCENES: StoryScene[] = [
     id: "government", act: { ko: "2막 · 정부 · 김연규의 시점", en: "Act II · The Government · Kim Yeongyu's POV" }, title: { ko: "전차는 있고 의사는 없다", en: "Tanks, but No Doctors" },
     place: { ko: "청와대 쪽 · 한강 북쪽", en: "Near the Blue House · north of the Han" }, year: "2126 겨울", bg: "archive",
     lines: [
-      N("v6-a2-01", "한강 북쪽 14구는 정부의 땅이다. 대통령은 김연규이고, 그 자리는 종신이다. 그 아래로 청장, 국장, 본부장, 역장이 이어진다.", "The fourteen districts north of the Han are the Government's land. The President is Kim Yeongyu, and the office is held for life. Below him run Commissioners, Bureau Chiefs, Division Chiefs and Stationmasters.", { source: "faction", caption: { ko: "정부 · 한강 북쪽 14구", en: "Government · fourteen districts north of the Han" } }),
-      S("v6-a2-02", "iyen", "대통령님, 전갈이에요. 강 건너에서 온 거예요.", "Mr. President, a message for you. It came from across the river.", { cast: ["iyen", "k1007"] }),
+      N("v6-a2-01", "한강 북쪽 14구는 정부의 땅이다. 개막 시점 대통령직은 공석이고, 집권 OMO당 당수 김연규가 유력 후보다. 그 아래로 청장, 국장, 본부장, 역장이 이어진다.", "The fourteen districts north of the Han are the Government's land. At the opening the presidency is vacant, and Kim Yeongyu, leader of the ruling OMO Party, is the leading candidate. Below the office run Commissioners, Bureau Chiefs, Division Chiefs and Stationmasters.", { source: "faction", caption: { ko: "정부 · 한강 북쪽 14구", en: "Government · fourteen districts north of the Han" } }),
+      S("v6-a2-02", "iyen", "김연규 후보님, 전갈이에요. 강 건너에서 온 거예요.", "Candidate Kim Yeongyu, a message for you. It came from across the river.", { cast: ["iyen", "k1007"] }),
       S("v6-a2-03", "k1007", "앉으세요. 정부는 장부에 기록된 사람만 국민으로 인정합니다. 보낸 사람이 우리 장부에 있는지부터 보겠습니다.", "Sit down. The Government recognizes as citizens only those written in its ledger. First I'll see whether the sender is in our ledger.", { cast: ["iyen", "k1007"], source: "profile" }),
       S("v6-a2-04", "k1007", "전차는 우리에게 있습니다. 장교도, 중화기도 있습니다. 정면으로 맞붙는 싸움이라면 우리가 강합니다.", "We have the tanks. We have the officers and the heavy weapons. In a head-on fight, we are the strong ones.", { cast: ["iyen", "k1007"], source: "faction" }),
       S("v6-a2-05", "k1007", "의사는 없습니다. 대학병원 건물은 여럿 쥐고 있지만, 응급 처치까지가 우리 한계입니다. 그래서 이긴 싸움에서도 사람이 돌아오지 않습니다.", "We have no doctors. We hold several university hospital buildings, but emergency first aid is our limit. So even after the battles we win, people don't come back.", { cast: ["iyen", "k1007"], source: "faction", caption: { ko: "중상자는 돌아오지 못한다", en: "The badly wounded do not come back" } }),
@@ -161,7 +161,7 @@ export const SCENES: StoryScene[] = [
     id: "free-cities", act: { ko: "3막 · 자유도시들 · 이일섭의 시점", en: "Act III · The Free Cities · I Ilseop's POV" }, title: { ko: "의사는 있고 장교는 없다", en: "Doctors, but No Officers" },
     place: { ko: "관악 · 남태령 너머", en: "Gwanak · beyond Namtaeryeong" }, year: "2126 겨울", bg: "granary",
     lines: [
-      N("v6-a3-01", "한강 남서쪽 7구는 자유도시들의 땅이다. 각자 선 독립 도시들이고, 묶어 부르는 이름은 없다. 그들은 지배를 거부하는 것이 자유라고 말한다.", "The seven districts southwest of the Han belong to the Free Cities. They are independent cities, each on its own, and there is no name that binds them. They say that refusing to be ruled is what freedom means.", { source: "faction", caption: { ko: "자유도시들 · 한강 남서쪽 7구", en: "Free Cities · seven districts southwest of the Han" } }),
+      N("v6-a3-01", "한강 이남 10구는 자유도시들의 땅이다. 각자 선 독립 도시들이고, 묶어 부르는 이름은 없다. 그들은 지배를 거부하는 것이 자유라고 말한다.", "The ten districts south of the Han belong to the Free Cities. They are independent cities, each on its own, and there is no name that binds them. They say that refusing to be ruled is what freedom means.", { source: "faction", caption: { ko: "자유도시들 · 한강 이남 10구", en: "Free Cities · ten districts south of the Han" } }),
       S("v6-a3-02", "iyen", "이사회장님, 전갈이요. 바쁘세요?", "Chair, a message for you. Are you busy?", { cast: ["iyen", "k998"] }),
       S("v6-a3-03", "k998", "고마워요, 이연. 다들 저를 이사회장이라고 부르지만, 저는 신경 연결 의술을 잇는 집안의 후계일 뿐이에요. 밭과 공방은 집안 부업이고요.", "Thank you, Iyen. Everyone calls me Chair of the Board, but I'm only the heir of a family that carries on neural-link medicine. The field and the workshop are our family's side work.", { cast: ["iyen", "k998"], source: "profile" }),
       S("v6-a3-04", "k998", "자유도시에는 의사가 있습니다. 서울의 의사와 신경 연결 시술자는 거의 다 이곳에 있어요. 사람과 식량이 있어서 오래 버팁니다.", "The Free Cities have doctors. Nearly all of Seoul's doctors and neural-link practitioners are here. We have people and food, so we can hold out for a long time.", { cast: ["iyen", "k998"], source: "faction" }),
@@ -175,13 +175,13 @@ export const SCENES: StoryScene[] = [
     id: "arc", act: { ko: "4막 · 아크 · 고예진의 시점", en: "Act IV · The Arc · Go Ye-jin's POV" }, title: { ko: "호출부호 백야", en: "Callsign Baekya" },
     place: { ko: "강남 · 선정릉에서 수서까지", en: "Gangnam · from Seonjeongneung to Suseo" }, year: "2126 겨울", bg: "suseo",
     lines: [
-      N("v6-a4-01", "한강 남쪽 강남 4구는 아크의 땅이다. 아크는 자유도시에서 갈라져 나왔고, 이전의 모든 종교를 대신한다. 최상단은 교주 고예진이다.", "The four Gangnam districts south of the Han belong to the Arc. It split off from the Free Cities and replaced every earlier religion. Its head is the Hierophant, Go Ye-jin.", { source: "faction", caption: { ko: "아크 · 강남 4구", en: "Arc · four Gangnam districts" } }),
-      N("v6-a4-02", "신도는 몸의 한 부분을 기계로 바꾼다. 그것을 세례라고 부른다. 아크는 고대 데이터센터 소프트웨어를 쥐고 있다.", "Believers replace a part of their body with a machine. This is called baptism. The Arc holds ancient data-center software.", { source: "faction" }),
+      N("v6-a4-01", "한강 이남 강남구는 아크의 땅이다. 아크는 자유도시에서 갈라져 나왔고, 이전의 모든 종교를 대신한다. 최상단은 교주 고예진이다.", "Gangnam-gu south of the Han belongs to the Arc. It split off from the Free Cities and replaced every earlier religion. Its head is the Hierophant, Go Ye-jin.", { source: "faction", caption: { ko: "아크 · 강남구", en: "Arc · Gangnam-gu" } }),
+      N("v6-a4-02", "신도는 내장을 건드리지 않고 팔다리 네 곳까지만 기계로 바꾼다. 그것을 세례라고 부른다. 아크는 고대 데이터센터 소프트웨어를 쥐고 있다.", "Without touching internal organs, believers replace up to four limbs with machines. This is called baptism. The Arc holds ancient data-center software.", { source: "faction" }),
       S("v6-a4-10", "iyen", "교주님, 전갈이에요. 선정릉 쪽 무전도 같이 들어오고 있어요.", "Hierophant, a message for you. The radio from Seonjeongneung is coming in too.", { cast: ["iyen", "k1018"] }),
       S("v6-a4-11", "k1018", "말하는 사람의 목소리와 내용이 맞는지부터 듣겠습니다. 손해와 이익은 그다음에 따지죠.", "First I'll listen for whether the voice matches the words. Gains and losses come after that.", { cast: ["iyen", "k1018"], source: "profile" }),
       S("v6-a4-04", "k1009", "백야, 백야. 선정릉에서 수서. 응답 바랍니다.", "Baekya, Baekya. Seonjeongneung calling Suseo. Please respond.", { cast: ["k1018", "k1009"], source: "profile" }),
       S("v6-a4-05", "k1009", "교주님, 신종목입니다. 호출부호는 백야고요. 호위와 탐사 계약 일을 하면서 이 구간 무전을 잡고 있습니다.", "Hierophant, this is Shin Jong-mok, callsign Baekya. I take escort and survey contracts, and I'm handling the radio on this stretch.", { cast: ["k1018", "k1009"], source: "profile" }),
-      S("v6-a4-06", "iyen", "아크 신도는 세례를 받으면 몸 한 부분이 기계가 된다던데, 맞아요?", "I heard that when Arc believers are baptized, part of their body becomes a machine. Is that right?", { cast: ["iyen", "k1009"] }),
+      S("v6-a4-06", "iyen", "아크 신도는 세례를 받으면 팔다리가 기계가 된다던데, 맞아요?", "I heard that when Arc believers are baptized, their limbs become machines. Is that right?", { cast: ["iyen", "k1009"] }),
       S("v6-a4-07", "k1009", "맞아요. 신도들은 고예진 교주를 메시아라고 불러요. 다만 아크가 붙이는 기계 몸은 단순한 명령만 받아요.", "That's right. The believers call the Hierophant, Go Ye-jin, the Messiah. But the machine bodies the Arc fits take only simple commands.", { cast: ["iyen", "k1009"], source: "faction" }),
       S("v6-a4-08", "iyen", "아크 소프트웨어는 남의 기계도 켜고 끈다면서요?", "I heard the Arc's software can switch other people's machines on and off.", { cast: ["iyen", "k1009"] }),
       S("v6-a4-09", "k1009", "정부의 드론이나 자유도시의 의료 로봇은 그게 있어야 제대로 돌아요. 그래서 아크가 그 힘을 쓸 때마다 다들 의심해요. 백도어가 있는 건 아닌가 하고요.", "The Government's drones and the Free Cities' medical robots need it to run properly. So every time the Arc uses that power, everyone gets suspicious. They wonder whether there's a backdoor.", { cast: ["iyen", "k1009"], source: "faction", caption: { ko: "켜고 끄는 힘 · 백도어 불신", en: "The power to switch on and off · distrust of a backdoor" } }),
@@ -207,9 +207,9 @@ export const CHOICE = {
   id: "crossroad",
   title: { ko: "누구의 눈으로 볼까", en: "Whose Eyes?" },
   place: { ko: "환승 통로", en: "Transfer corridor" }, year: "2126 겨울", bg: "tunnel" as BgId,
-  prompt: S("v6-cho-01", "iyen", "전갈은 다 전했어요. 정부, 자유도시들, 아크. 이 겨울을 누구의 눈으로 따라갈지 골라요. 대통령, 이사회장, 교주 가운데 한 사람이에요.", "All three messages are delivered. The Government, the Free Cities, the Arc: choose whose eyes you'll follow through this winter. The President, the Chair or the Hierophant.", { cast: ["iyen"] }),
+  prompt: S("v6-cho-01", "iyen", "전갈은 다 전했어요. 정부, 자유도시들, 아크. 이 겨울을 누구의 눈으로 따라갈지 골라요. 정부의 김연규 후보, 자유도시 이사회장, 아크 교주 가운데 한 사람이에요.", "All three messages are delivered. The Government, the Free Cities, the Arc: choose whose eyes you'll follow through this winter. The Government's leading candidate Kim Yeongyu, the Chair or the Hierophant.", { cast: ["iyen"] }),
   options: [
-    { id: "government" as ChoiceId, speaker: "k1007" as SpeakerId, label: { ko: "정부", en: "Government" }, line: { ko: "대통령 김연규의 눈으로, 전차와 장교를 가진 정부를 따라간다.", en: "Follow the Government, which has the tanks and officers, through President Kim Yeongyu's eyes." } },
+    { id: "government" as ChoiceId, speaker: "k1007" as SpeakerId, label: { ko: "정부", en: "Government" }, line: { ko: "공석 선거 유력 후보 김연규의 눈으로, 전차와 장교를 가진 정부를 따라간다.", en: "Follow the Government, which has the tanks and officers, through leading presidential candidate Kim Yeongyu's eyes." } },
     { id: "free" as ChoiceId, speaker: "k998" as SpeakerId, label: { ko: "자유도시들", en: "Free Cities" }, line: { ko: "이사회장 이일섭의 눈으로, 의사를 가진 자유도시들을 따라간다.", en: "Follow the Free Cities, which have the doctors, through Chair I Ilseop's eyes." } },
     { id: "arc" as ChoiceId, speaker: "k1018" as SpeakerId, label: { ko: "아크", en: "Arc" }, line: { ko: "교주 고예진의 눈으로, 남의 기계를 켜고 끄는 아크를 따라간다.", en: "Follow the Arc, which can switch other people's machines on and off, through Hierophant Go Ye-jin's eyes." } },
   ],
