@@ -13,16 +13,26 @@
   "artProposal": {
     "face": "Adult man with a calm, restrained expression, visible crow's feet and forehead lines",
     "hair": "short hair slicked back with a side part",
-    "upper": "rust brown wool cardigan over a collared shirt with sleeve garters",
-    "outfit": "rust brown wool cardigan over a collared shirt with sleeve garters",
+    "upper": "대한민국정부 영주 격식 다크슬레이트 테일러드 롱 오버코트(단정한 오프화이트 칼라 셔츠)",
+    "outfit": "다크슬레이트 정장 롱 오버코트·칼라 셔츠·정장 슬랙스·옥스포드 구두 (서대문구 영주 · 인준 기록관 투표 계층 정복)",
     "palette": [
-      "rust brown",
-      "charcoal"
+      "dark slate",
+      "charcoal",
+      "off-white"
     ],
     "carriedWeapons": "none depicted; no ownership inferred",
-    "lower": "charcoal high-waisted pleated trousers",
-    "footwear": "laced leather walking shoes",
-    "accessories": "brass key ring and a small ledger satchel"
+    "lower": "tailored dark-charcoal formal wool dress trousers",
+    "footwear": "matte black leather oxford dress shoes",
+    "accessories": "brass key ring and a small ledger satchel",
+    "dressCodeCanon": {
+      "faction": "S06",
+      "votingTier": "T3_DISTRICT_LORD_VOTER",
+      "sharedOutfitMeshId": "s06_statesman_overcoat_8h_v1",
+      "textureVariantId": "t3_lord_slate_charcoal_male",
+      "referenceLeader": "person-1007",
+      "proportionTarget": "8.0H",
+      "policyDate": "2026-12-28"
+    }
   },
   "style": {
     "styleId": "derived-cast-default-20261019",

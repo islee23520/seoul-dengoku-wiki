@@ -11,24 +11,33 @@
     "role": "대통령"
   },
   "artProposal": {
-    "description": "A man who presides over civil records; proposed silver at the temples, measured gaze, simple brown-grey modern civilian coat, no governmental badge.",
+    "description": "A poised 27-year-old Korean male sitting President of the ROK Government; clean jet-black parted hair (zero grey), sharp composed expression, tailored knee-length midnight-navy formal statesman wool overcoat over an ivory collared dress shirt, dark-charcoal buttoned waistcoat and charcoal silk tie, tailored dark-charcoal dress trousers, and matte black leather oxford shoes. No badges or medals.",
     "approvedAppearance": null,
     "approvedOutfit": null,
     "approvedEquipmentIds": [],
     "approvalNote": "Every visible appearance and clothing choice in this image is an unapproved art proposal, not WIKI canon. No equipment approval is inferred.",
-    "face": "신중하게 재는 시선",
-    "hair": "관자놀이에 은빛이 도는 머리",
-    "upper": "정부 배지 없는 갈회색 민간 외투",
-    "lower": "olive drab straight wool trousers",
-    "footwear": "polished leather knee boots",
-    "accessories": "plain brass pocket watch on a short chain",
-    "outfit": "정부 배지 없는 갈회색 민간 외투",
+    "face": "27세의 냉철하고 절제된 시선(미세한 피로감이 감도는 단정한 젊은 얼굴)",
+    "hair": "새치 없이 자연스럽게 가른 깔끔한 흑발",
+    "upper": "김연규 지도자 계통의 미드나잇 네이비 테일러드 롱 오버코트(아이보리 칼라 셔츠·다크차콜 정장 베스트·차콜 넥타이)",
+    "lower": "tailored dark-charcoal formal wool dress trousers",
+    "footwear": "matte black leather oxford dress shoes",
+    "accessories": "none (formal presidential attire without badges or pocket watch)",
+    "outfit": "미드나잇 네이비 정장 롱 오버코트·아이보리 셔츠·차콜 베스트·정장 슬랙스·블랙 옥스포드 구두",
     "palette": [
-      "burgundy",
-      "olive drab",
-      "forest green"
+      "midnight navy",
+      "ivory",
+      "dark charcoal"
     ],
-    "carriedWeapons": "none depicted; no ownership inferred"
+    "carriedWeapons": "none depicted; no ownership inferred",
+    "dressCodeCanon": {
+      "faction": "S06",
+      "votingTier": "T1_PRESIDENT",
+      "sharedOutfitMeshId": "s06_statesman_overcoat_8h_v1",
+      "textureVariantId": "t1_president_midnight_navy",
+      "referenceLeader": "person-1007",
+      "proportionTarget": "8.0H",
+      "policyDate": "2026-12-28"
+    }
   },
   "style": {
     "styleId": "owner-gender-reference-20261002",
@@ -72,7 +81,7 @@
   "slots": {
     "face": {
       "description": {
-        "value": "신중하게 재는 시선",
+        "value": "27세의 냉철하고 절제된 시선(미세한 피로감이 감도는 단정한 젊은 얼굴)",
         "status": "art-proposal",
         "source": "portrait-tokens/person-0145.json"
       },
@@ -119,7 +128,7 @@
     },
     "hair": {
       "description": {
-        "value": "관자놀이에 은빛이 도는 머리",
+        "value": "새치 없이 자연스럽게 가른 깔끔한 흑발",
         "status": "art-proposal",
         "source": "portrait-tokens/person-0145.json"
       },
@@ -211,7 +220,7 @@
     },
     "accessories": {
       "description": {
-        "value": "plain brass pocket watch on a short chain",
+        "value": "none (formal presidential attire without badges or pocket watch)",
         "status": "derived-proposal",
         "source": "derived-20261019:occupation(leader)",
         "derived": true
