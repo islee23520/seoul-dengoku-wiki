@@ -25,7 +25,7 @@ const sections: { title: string; items: SidebarItem[] }[] = [
   { title: '주요 표면', items: [
     { label: '등장인물 전체', to: wikiLinks.characters, spa: true },
     { label: '본관 가문', to: wikiLinks.families, spa: true },
-    { label: '서울 십육국', to: wikiLinks.states, spa: true },
+    { label: '국가와 영지', to: wikiLinks.states, spa: true },
     { label: '세계 지도', to: wikiLinks.subway, spa: true },
     { label: '갱신 이력', to: '/updates', spa: true },
   ]},
@@ -36,6 +36,7 @@ const sections: { title: string; items: SidebarItem[] }[] = [
 
 export default function SidebarNavigation() {
   const { pathname } = useLocation()
+  const currentItem = sections.flatMap(section => section.items).find(item => item.to === pathname)
   return (
     <>
       {sections.map((section) => (
@@ -44,7 +45,7 @@ export default function SidebarNavigation() {
           {section.items.map((item) => item.ext ? (
             <a key={item.label} href={item.to} rel="noreferrer">{item.label}</a>
           ) : (
-            <Link key={item.label} to={item.to}>{item.label}</Link>
+            <Link key={item.label} to={item.to} aria-current={item === currentItem ? 'page' : undefined}>{item.label}</Link>
           ))}
         </div>
       ))}

@@ -1,13 +1,12 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { retainerGraph } from '../generated/retainerGraph'
+import { stateCatalog } from '../generated/stateCatalog'
+import { factionColor } from '../factionColor'
 
-const NODE_COLORS: Record<string, string> = {
-  S01: '#4a9a5a', S02: '#daa06a', S03: '#a06ada', S04: '#da6a6a',
-  S05: '#6a8ada', S06: '#8ada6a', S07: '#da8aca', S08: '#6adada',
-  S09: '#daca6a', S10: '#8a6ada', S11: '#da6a8a', S12: '#6ada8a',
-  S13: '#ada6da', S14: '#daada6', S15: '#a6dada', S16: '#dada6a',
-}
+const stateColors = new Map<string, string>(
+  stateCatalog.map(state => [state.id, factionColor(state.currentHegemon.name)]),
+)
 
 export function layoutRetainerGraph(graph: typeof retainerGraph) {
   const ids = new Set(graph.nodes.map((node) => node.id))
@@ -101,14 +100,14 @@ export function RelationsGraphPage() {
           placeholder="이름 또는 인물 ID 검색..."
           value={searchQuery}
           onChange={(event) => setSearchQuery(event.target.value)}
-          style={{ padding: '0.5rem 0.8rem', border: '1px solid var(--wiki-line)', borderRadius: '4px', width: '300px', fontSize: '0.9rem' }}
+          style={{ padding: '0.5rem 0.8rem', border: '1px solid var(--wiki-line)', borderRadius: '4px', width: 'min(100%, 300px)', fontSize: '0.9rem' }}
         />
       </div>
       <svg
         role="img"
         aria-label="승인된 직속 가신 관계 그래프"
         viewBox={`${minX} ${minY} ${maxX - minX} ${maxY - minY}`}
-        style={{ width: '100%', height: 'auto', border: '1px solid var(--wiki-line)', borderRadius: '8px', background: 'var(--wiki-paper)' }}
+        style={{ width: '100%', height: 'auto', border: '1px solid var(--wiki-line)', borderRadius: 'var(--sui-radius-sm)', background: 'var(--wiki-paper)' }}
       >
         {retainerGraph.edges.map((edge) => {
           const from = nodesById.get(edge.fromPersonId)
@@ -129,12 +128,12 @@ export function RelationsGraphPage() {
           style={{ cursor: 'pointer' }}
         >
           <circle r={selectedNode === node.id ? 8 : 6}
-            fill={NODE_COLORS[node.state] || '#999'}
+            fill={stateColors.get(node.state) ?? factionColor('중립')}
             stroke={selectedNode === node.id ? 'var(--wiki-accent)' : 'none'} strokeWidth={2} />
           <text x={10} y={4} fontSize={11} fill="var(--wiki-text)">{node.name}</text>
         </g>)}
       </svg>
-      {selectedNodeData && <section aria-label="선택한 인물" style={{ marginTop: '1rem', padding: '1rem', background: 'var(--wiki-toc)', border: '1px solid var(--wiki-line)', borderRadius: '8px' }}>
+      {selectedNodeData && <section aria-label="선택한 인물" style={{ marginTop: '1rem', padding: '1rem', background: 'var(--wiki-toc)', border: '1px solid var(--wiki-line)', borderRadius: 'var(--sui-radius-sm)' }}>
         <h2>{selectedNodeData.name} · {selectedNodeData.id}</h2>
         {court && <p>궁정 {court.id}{liege && <> · 직속 주군 <Link to={liege.detailRoute}>{liege.name} ({liege.id})</Link>{ownerTerm ? ` (${ownerTerm})` : ''}</>}</p>}
         {!court && liege && <p>주군 관계{ownerTerm ? ` (${ownerTerm})` : ''} · 직속 <Link to={liege.detailRoute}>{liege.name} ({liege.id})</Link></p>}

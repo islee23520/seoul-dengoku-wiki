@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="서울전국 인물 시트와 초상 생성 영수증을 확인하는 작업대">
-  <title>이미지 작업대 | 서울전국</title>
+  <meta name="description" content="서울 지하철 왕조 인물 시트와 초상 생성 영수증을 확인하는 작업대">
+  <title>이미지 작업대 | 서울 지하철 왕조</title>
   <link rel="stylesheet" href="/tools/tokens.css">
   <link rel="stylesheet" href="/tools/portal.css">
   <script type="module" src="/tools/portal.mjs"></script>
@@ -12,7 +12,7 @@
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>
   <header class="app-header">
-    <div><span class="brand">서울전국</span><h1>이미지 작업대</h1></div>
+    <div><span class="brand">서울 지하철 왕조</span><h1>이미지 작업대</h1></div>
     <div class="header-controls">
       <label for="theme">화면 테마</label>
       <select id="theme"><option value="system">시스템</option><option value="light">밝게</option><option value="dark">어둡게</option></select>
@@ -28,7 +28,7 @@
       <p id="service-message" class="meta" role="status"></p>
       <div id="connection-panel" hidden>
         <section id="account-provider-panel" hidden aria-labelledby="account-provider-title">
-          <h3 id="account-provider-title">OpenAI 호환 (CLIProxy) 프로바이더 연결</h3>
+          <h2 id="account-provider-title">OpenAI 호환 (CLIProxy) 프로바이더 연결</h2>
           <p class="meta">이 계정에 OpenAI 호환 연결을 저장합니다. 기존 CLIProxy/CPA base URL과 API key, 선택한 GPT·Gemini·Grok 모델을 그대로 사용합니다. API key는 화면에 다시 표시하지 않습니다.</p>
           <form id="account-provider-form">
             <label for="account-provider-url">OpenAI 호환 base URL (CLIProxy)</label>
@@ -42,7 +42,7 @@
           <p id="account-provider-status" role="status" tabindex="-1"></p>
         </section>
         <section id="comfy-connection-panel" hidden aria-labelledby="comfy-connection-title">
-          <h3 id="comfy-connection-title">ComfyUI 연결 (별도 프로바이더)</h3>
+          <h2 id="comfy-connection-title">ComfyUI 연결 (별도 프로바이더)</h2>
           <p class="meta">서버가 지정한 ComfyUI 워크플로의 준비 상태만 확인합니다. URL·그래프·API key를 브라우저에서 입력하지 않으며, 연결 확인과 프로바이더 선택은 이미지를 생성하지 않습니다. OpenAI 호환 연결과 동시에 유지됩니다.</p>
           <label for="comfy-workflow">ComfyUI 워크플로</label>
           <select id="comfy-workflow"><option value="">서버 워크플로를 확인하세요</option></select>
@@ -53,13 +53,13 @@
           <div id="comfy-details" class="meta"></div>
         </section>
         <section id="native-connection-panel" aria-labelledby="native-connection-title">
-          <h3 id="native-connection-title">Native MOSS · recovery16 후보</h3>
+          <h2 id="native-connection-title">Native MOSS · recovery16 후보</h2>
           <p class="meta">연결 READY는 실행 기반 확인이며 그림체 승인이 아닙니다. 후보 이미지와 어댑터는 HOLD입니다. URL·키·경로를 입력하지 않습니다.</p>
           <div class="action-row"><button id="native-connect" type="button" disabled>Native 연결 확인</button><button id="native-disconnect" type="button" disabled>Native 연결 해제</button></div>
           <p id="native-status" role="status" tabindex="-1">NOT_READY · NATIVE_CAPABILITY_ABSENT</p>
           <p id="native-profile" class="meta" style="overflow-wrap:anywhere"></p>
         </section>
-        <h3 id="connection-title">내 provider 연결</h3>
+        <h2 id="connection-title">내 provider 연결</h2>
         <p id="connection-explanation" class="meta">내 컴퓨터에서 실행 중인 작업대에 명시적으로 연결합니다. 인증 정보는 브라우저 저장소에 보관하지 않습니다.</p>
         <form id="connection-form">
           <div id="local-provider-fields" hidden>

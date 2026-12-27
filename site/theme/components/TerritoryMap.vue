@@ -264,29 +264,30 @@ const stateLink = (id: string) => withBase(`/${props.prefix}wiki/factions/${stat
 .tm-lead { color: var(--vp-c-text-2); margin: 0 0 12px; }
 .tm-controls { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: end; margin-bottom: 12px; }
 .tm-controls label { display: grid; gap: 4px; font-size: 13px; color: var(--vp-c-text-2); }
-.tm-controls select { padding: 6px 8px; border: 1px solid var(--vp-c-divider); border-radius: 8px; background: var(--vp-c-bg-alt); color: var(--vp-c-text-1); font: inherit; max-width: 260px; }
-.tm-group { display: inline-flex; border: 1px solid var(--vp-c-divider); border-radius: 8px; overflow: hidden; }
+.tm-controls select { padding: 6px 8px; border: 1px solid var(--vp-c-divider); border-radius: 2px; background: var(--vp-c-bg-alt); color: var(--vp-c-text-1); font: inherit; max-width: 260px; }
+.tm-group { display: inline-flex; border: 1px solid var(--vp-c-divider); border-radius: 2px; overflow: hidden; }
 .tm-group button { padding: 6px 12px; border: 0; background: var(--vp-c-bg-alt); color: var(--vp-c-text-1); cursor: pointer; font: inherit; }
-.tm-group button[aria-pressed='true'] { background: var(--vp-c-brand-1); color: #fff; }
-.tm-check { display: flex !important; grid-auto-flow: column; align-items: center; gap: 6px; }
-.tm-check-group { border: 1px solid var(--vp-c-divider); border-radius: 8px; display: flex; gap: 12px; padding: 4px 10px; font-size: 13px; }
+.tm-group button[aria-pressed='true'] { background: var(--vp-c-brand-1); color: var(--vp-button-brand-text, #FFFFFF); font-weight: 600; }
+.tm-check { display: inline-flex !important; align-items: center; gap: 6px; min-height: 36px; white-space: nowrap; }
+.tm-check-group { border: 1px solid var(--vp-c-divider); border-radius: 2px; display: inline-flex; align-items: center; gap: 12px; min-height: 36px; padding: 2px 10px; font-size: 13px; }
+.tm-check-group label { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; cursor: pointer; }
 .tm-check-group legend { font-size: 12px; color: var(--vp-c-text-2); padding: 0 4px; }
-.tm-stage { position: relative; border: 1px solid var(--vp-c-divider); border-radius: 8px; background: var(--vp-c-bg-alt); overflow: hidden; }
+.tm-stage { position: relative; border: 1px solid var(--vp-c-divider); border-radius: 2px; background: var(--vp-c-bg-alt); overflow: hidden; }
 .tm-svg { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 980; max-height: 80vh; touch-action: none; cursor: grab; }
 .tm-svg:focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: -2px; }
-.tm-region { cursor: pointer; transition: fill-opacity 150ms ease-out; } .tm-region:hover { fill-opacity: 0.95; }
-.tm-selected { stroke: #fff !important; stroke-width: 2.6 !important; fill-opacity: 1 !important; }
+.tm-region { cursor: pointer; transition: fill-opacity 150ms cubic-bezier(0.22, 1, 0.36, 1); } .tm-region:hover { fill-opacity: 0.95; }
+.tm-selected { stroke: #EEF3F8 !important; stroke-width: 2.6 !important; fill-opacity: 1 !important; }
 .tm-state-label { font: 600 11px var(--vp-font-family-base); fill: var(--vp-c-text-1); paint-order: stroke; stroke: var(--vp-c-bg); stroke-width: 3px; cursor: pointer; }
 .tm-zoom { position: absolute; top: 8px; left: 8px; z-index: 2; display: flex; flex-wrap: wrap; gap: 4px; max-width: 70%; }
-.tm-zoom button { padding: 4px 9px; border: 1px solid var(--vp-c-divider); border-radius: 6px; background: var(--vp-c-bg); color: var(--vp-c-text-1); cursor: pointer; font: inherit; font-size: 13px; }
+.tm-zoom button { padding: 4px 9px; border: 1px solid var(--vp-c-divider); border-radius: 2px; background: var(--vp-c-bg); color: var(--vp-c-text-1); cursor: pointer; font: inherit; font-size: 13px; }
 .tm-segments { position: absolute; right: 8px; top: 8px; z-index: 2; display: grid; gap: 4px; max-width: 280px; }
-.tm-segments button { text-align: left; padding: 6px 10px; border: 1px solid var(--vp-c-divider); border-radius: 6px; background: var(--vp-c-bg); color: var(--vp-c-text-1); cursor: pointer; font: inherit; font-size: 13px; }
-.tm-detail-toggle { margin-top: 10px; padding: 6px 12px; border: 1px solid var(--vp-c-divider); border-radius: 8px; background: var(--vp-c-bg-soft); color: var(--vp-c-text-1); cursor: pointer; font: inherit; }
-.tm-detail { margin-top: 10px; padding: 12px 16px; border: 1px solid var(--vp-c-divider); border-radius: 8px; background: var(--vp-c-bg-alt); }
+.tm-segments button { text-align: left; padding: 6px 10px; border: 1px solid var(--vp-c-divider); border-radius: 2px; background: var(--vp-c-bg); color: var(--vp-c-text-1); cursor: pointer; font: inherit; font-size: 13px; }
+.tm-detail-toggle { margin-top: 10px; padding: 6px 12px; border: 1px solid var(--vp-c-divider); border-radius: 2px; background: var(--vp-c-bg-soft); color: var(--vp-c-text-1); cursor: pointer; font: inherit; }
+.tm-detail { margin-top: 10px; padding: 12px 16px; border: 1px solid var(--vp-c-divider); border-radius: 2px; background: var(--vp-c-bg-alt); font-variant-numeric: tabular-nums; }
 .tm-detail h3 { margin: 4px 0 8px; } .tm-kicker { margin: 0; font-size: 12px; color: var(--vp-c-text-2); text-transform: uppercase; letter-spacing: .04em; }
-.tm-detail-close { float: right; padding: 2px 10px; border: 1px solid var(--vp-c-divider); border-radius: 6px; background: var(--vp-c-bg); color: var(--vp-c-text-1); cursor: pointer; }
-.tm-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 10px 0; font-size: 13px; }
-.tm-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.tm-detail-close { float: right; padding: 2px 10px; border: 1px solid var(--vp-c-divider); border-radius: 2px; background: var(--vp-c-bg); color: var(--vp-c-text-1); cursor: pointer; }
+.tm-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 10px 0; font-size: 13px; font-variant-numeric: tabular-nums; }
+.tm-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 0; margin-right: 6px; vertical-align: -1px; }
 .tm-attribution { color: var(--vp-c-text-2); font-size: 12px; }
-.tm-status { padding: 12px 0; color: var(--vp-c-text-2); } .tm-error { color: var(--vp-c-danger-1, #b63c32); }
+.tm-status { padding: 12px 0; color: var(--vp-c-text-2); } .tm-error { color: var(--vp-c-danger-1, #A9504F); }
 </style>

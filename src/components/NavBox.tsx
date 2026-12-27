@@ -9,10 +9,11 @@ interface NavBoxProps {
 export default function NavBox({ title, groups }: NavBoxProps) {
   const [open, setOpen] = useState(true)
   return (
-    <div className="mt-6 overflow-hidden rounded border border-gray-300 bg-white">
+    <div className="mt-6 overflow-hidden rounded border border-line bg-surface">
       <button
+        aria-expanded={open}
         onClick={() => setOpen(!open)}
-        className="flex w-full items-center justify-between bg-infobox-header px-3.5 py-2 text-sm font-bold text-white"
+        className="flex w-full items-center justify-between bg-infobox-header px-3.5 py-2 text-sm font-bold text-sidebar-strong"
       >
         {title}
         <span className="text-xs opacity-70">{open ? '▼' : '▶'}</span>
@@ -27,7 +28,7 @@ export default function NavBox({ title, groups }: NavBoxProps) {
               <div className="flex flex-wrap gap-1">
                 {g.links.map(l => (
                   <Link key={l.label} to={l.to}
-                    className="rounded border border-gray-200 bg-table-alt px-2.5 py-1 text-xs text-gray-700 transition-colors hover:border-accent hover:bg-accent hover:text-white">
+                    className="rounded border border-line bg-table-alt px-2.5 py-1 text-xs text-secondary transition-colors hover:border-accent hover:bg-surface hover:underline">
                     {l.label}
                   </Link>
                 ))}

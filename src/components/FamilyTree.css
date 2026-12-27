@@ -1,4 +1,4 @@
-.family-tree-scroll { overflow-x: auto; border: 1px solid var(--wiki-line); background: var(--wiki-canvas); margin-block: 16px; }
+.family-tree-scroll { overflow-x: auto; border: 1px solid var(--wiki-line); background: var(--wiki-toc); margin-block: 16px; }
 .family-tree-canvas { position: relative; }
 .family-tree-canvas svg { position: absolute; inset: 0; }
 .family-tree-canvas text { font-size: 12px; fill: var(--wiki-muted); }
@@ -11,7 +11,8 @@
 .family-tree-neutral { font-size: 11px; line-height: 1.4; color: var(--wiki-muted); border: 1px solid var(--wiki-line); border-radius: 999px; padding: 0 8px; white-space: nowrap; }
 .family-tree-affiliation { font-size: 11px; line-height: 1.4; color: var(--wiki-muted); border: 1px solid var(--wiki-line); border-radius: 999px; padding: 0 8px; white-space: nowrap; }
 .family-tree-node small { display: block; color: var(--wiki-muted); font-size: 12px; margin-top: 4px; }
-.family-tree-current { border: 2px solid var(--wiki-accent); }
+.family-tree-current { border-color: var(--wiki-accent); }
+.family-tree-neutral { border-color: var(--sui-faction-neutral); }
 .family-tree-timeline { padding-left: 24px; }
 .family-tree-timeline li { margin-block: 8px; }
-.family-tree-timeline time { color: var(--wiki-muted); font-variant-numeric: tabular-nums; }
+.family-tree-timeline time { color: var(--wiki-muted); font-family: var(--sui-font-mono); font-variant-numeric: tabular-nums; }

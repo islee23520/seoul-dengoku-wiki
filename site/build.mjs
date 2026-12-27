@@ -377,7 +377,7 @@ const searchLocales = {
 };
 const config = {
   title: meta.title, description: meta.tagline, base: BASE, cleanUrls: false, srcDir: '.', outDir: OUT,
-  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: `${BASE}favicon.svg` }], ['meta', { name: 'theme-color', content: '#b63c32' }]],
+  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: `${BASE}favicon.svg` }], ['meta', { name: 'theme-color', content: '#0D1116' }]],
   lastUpdated: false,
   ignoreDeadLinks: [new RegExp(`^${BASE}${SHOWCASE_ROUTE}`).source ? /seoul-showcase/ : /seoul-showcase/],
   locales: localeConfigs,

@@ -11,7 +11,7 @@ export default function UpdatesPage() {
   return (
     <article className="wiki-article" data-wiki-shell="react-official">
       <nav aria-label="현재 위치" className="wiki-breadcrumbs"><Link to="/">대문</Link><span aria-hidden="true">›</span><strong>계약 이력</strong></nav>
-      <header className="wiki-article-header"><div><p className="wiki-domain-label">서울:전국 공식 위키 · 변경 원장</p><h1>전체 계약 이력</h1></div><span className="wiki-canon-badge">추적 원장</span></header>
+      <header className="wiki-article-header"><div><p className="wiki-domain-label">서울 지하철 왕조 공식 위키 · 변경 원장</p><h1>전체 계약 이력</h1></div><span className="wiki-canon-badge">추적 원장</span></header>
       <p>대문은 이 원장에서 최신 다섯 건만 보여 줍니다. 폐기되거나 다른 결정으로 대체된 계약도 삭제하지 않고 상태와 출처를 함께 보존합니다.</p>
       <ol className="timeline-overview-list contract-history-list">
         {wikiUpdateHistory.map((update) => (

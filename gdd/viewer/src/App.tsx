@@ -39,11 +39,31 @@ function useAnchorNavigation() {
 }
 
 function Shell({ children }: { children: React.ReactNode }) {
+  const [dark, setDark] = useState(() => {
+    try { return localStorage.getItem('smd-theme') === 'dark' }
+    catch { return false }
+  })
+  const theme = dark ? 'dark' : 'light'
+  useEffect(() => {
+    document.documentElement.dataset.suiTheme = theme
+  }, [theme])
+
+  const themeToggle = (
+    <button type="button" className="theme-toggle" aria-pressed={dark} onClick={() => {
+      setDark(!dark)
+      try { localStorage.setItem('smd-theme', dark ? 'light' : 'dark') }
+      catch { /* The toggle also works without browser storage. */ }
+    }}>
+      어두운 화면 <span aria-hidden="true">{dark ? '켜짐' : '꺼짐'}</span>
+    </button>
+  )
+
   const location = useLocation()
   const currentHref = `${location.pathname}${location.search}`
   const pageCurrent = (path: string) => (location.pathname === path ? 'page' : undefined)
   const navigation = (
     <>
+      {themeToggle}
       <div className="gdd-nav-pages">
         <a href={toPublicHref('/')} aria-current={pageCurrent('/')}>설계 대문</a>
         <a href={toPublicHref('/documents')} aria-current={pageCurrent('/documents')}>문서 전체</a>
@@ -56,8 +76,8 @@ function Shell({ children }: { children: React.ReactNode }) {
   return (
     <SiteShell
       site="gdd"
-      theme="light"
-      brand={<>서울:전국 <span>GDD</span></>}
+      theme={theme}
+      brand={<>서울 지하철 왕조 <span>GDD</span></>}
       homeHref={toPublicHref('/')}
       navigation={navigation}
       navLabel="GDD 문서 분류"
@@ -72,10 +92,10 @@ function Shell({ children }: { children: React.ReactNode }) {
 function HomePage() {
   return (
     <article>
-      <PageHeader kicker="서울:전국 개발 문서" title="게임 설계 문서" lead="공식 위키가 세계 안의 사실과 서사를 맡는다면, 이곳은 플레이 규칙·판정·데이터셋·설정값·아키텍처를 다룬다." />
+      <PageHeader kicker="서울 지하철 왕조 개발 문서" title="게임 설계 문서" lead="플레이 규칙과 판정 기준을 읽고, 설계에 쓰이는 데이터와 구현 계획을 확인하세요." />
       <section className="gdd-boundary" aria-label="게시 경계">
-        <div><strong>/wiki</strong><span>세계관·인물·지역·서사</span></div>
-        <div><strong>/gdd</strong><span>설계·규칙·데이터·구현 계획</span></div>
+        <div><strong>/wiki</strong><span>세계관과 인물 이야기</span></div>
+        <div><strong>/gdd</strong><span>게임 규칙과 구현 계획</span></div>
       </section>
       <SectionHeading title="설계 영역" href={toPublicHref('/documents')} moreLabel={`전체 ${manifestDocuments.length}개 문서`} />
       <div className="gdd-category-grid">
@@ -258,7 +278,7 @@ function DataPage() {
                 <td><strong>{dataset.title}</strong><code>{dataset.ownerPath}</code></td>
                 <td>{dataset.format}</td>
                 <td><code>{dataset.schema}</code></td>
-                <td>{dataset.records.toLocaleString('ko-KR')}{'secondary' in dataset ? <small>{dataset.secondary}</small> : null}</td>
+                <td className="gdd-record-count">{dataset.records.toLocaleString('ko-KR')}{'secondary' in dataset ? <small>{dataset.secondary}</small> : null}</td>
                 <td>{dataset.status}</td>
                 <td>{dataset.validation}</td>
               </tr>

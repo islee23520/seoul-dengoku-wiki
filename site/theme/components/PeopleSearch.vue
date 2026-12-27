@@ -111,14 +111,15 @@ const isDefault = computed(() => (Object.keys(defaultFilters) as (keyof typeof d
 .people-search { margin: 16px 0; }
 .ps-search { display: block; margin-bottom: 12px; }
 .ps-search span { display: block; font-size: 13px; color: var(--vp-c-text-2); margin-bottom: 4px; }
-.ps-search input, .ps-filters input, .ps-filters select { width: 100%; padding: 8px 10px; border: 1px solid var(--vp-c-divider); border-radius: 8px; background: var(--vp-c-bg-alt); color: var(--vp-c-text-1); font: inherit; }
+.ps-search input, .ps-filters input, .ps-filters select { width: 100%; padding: 8px 10px; border: 1px solid var(--vp-c-divider); border-radius: 2px; background: var(--vp-c-bg-alt); color: var(--vp-c-text-1); font: inherit; }
 .ps-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; align-items: end; margin-bottom: 12px; }
 .ps-filters label { font-size: 13px; color: var(--vp-c-text-2); display: grid; gap: 4px; }
-.ps-reset, .ps-more { padding: 8px 14px; border: 1px solid var(--vp-c-divider); border-radius: 8px; background: var(--vp-c-bg-soft); color: var(--vp-c-text-1); cursor: pointer; font: inherit; }
+.ps-reset, .ps-more { padding: 8px 14px; border: 1px solid var(--vp-c-divider); border-radius: 2px; background: var(--vp-c-bg-soft); color: var(--vp-c-text-1); cursor: pointer; font: inherit; }
 .ps-reset:disabled { opacity: .5; cursor: default; }
-.ps-count { margin: 8px 0; font-weight: 600; }
+.ps-count { margin: 8px 0; font-weight: 600; font-variant-numeric: tabular-nums; }
 .ps-status { padding: 12px 0; color: var(--vp-c-text-2); }
-.ps-error { color: var(--vp-c-danger-1, #b63c32); }
+.ps-error { color: var(--vp-c-danger-1, #A9504F); }
 .ps-more { margin-top: 12px; }
+.ps-table { font-variant-numeric: tabular-nums; }
 .table-wrap { overflow-x: auto; }
 </style>

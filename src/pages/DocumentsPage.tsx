@@ -16,7 +16,7 @@ export default function DocumentsPage() {
   return (
     <article>
       <Breadcrumbs label="현재 위치" resolveHref={wikiAnchorHref} items={[{ title: '대문', href: '/' }, { title: '정본 문서 전체' }]} />
-      <PageHeader kicker="서울:전국 공식 위키 · 색인" title="정본 문서 전체" badge={`${wikiCatalog.length}개`} />
+      <PageHeader kicker="서울 지하철 왕조 공식 위키 · 색인" title="정본 문서 전체" badge={`${wikiCatalog.length}개`} />
       <QueryControl
         id="document-query"
         label="문서 제목 검색"

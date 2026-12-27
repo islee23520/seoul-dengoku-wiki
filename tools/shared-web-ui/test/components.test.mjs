@@ -19,7 +19,7 @@ test('the contract exports fifteen named components and the breakpoint token', (
 
 test('document and hub shells expose the appropriate landmarks and theme identity', () => {
   const navigation = React.createElement(ui.CategoryTree, { items: categories, currentHref: '/wiki/world/opening', emptyLabel: '문서 없음' })
-  const doc = render(React.createElement(ui.SiteShell, { brand: '서울:전국', homeHref: '/wiki/', site: 'wiki', navLabel: '문서 분류', menuLabel: '전체 메뉴', skipLabel: '본문으로 건너뛰기', navigation, children: React.createElement('p', null, '본문') }))
+  const doc = render(React.createElement(ui.SiteShell, { brand: '서울 지하철 왕조', homeHref: '/wiki/', site: 'wiki', navLabel: '문서 분류', menuLabel: '전체 메뉴', skipLabel: '본문으로 건너뛰기', navigation, children: React.createElement('p', null, '본문') }))
   assert.match(doc, /data-sui-theme="light" data-sui-site="wiki"/)
   assert.match(doc, /href="#main-content"/)
   assert.equal((doc.match(/<main\b/g) ?? []).length, 1)
@@ -55,9 +55,17 @@ test('discovery primitives expose current links, labels, and results', () => {
 test('tokens carry light, dark, site slots and narrow layout rules', async () => {
   const tokens = await readFile(new URL('../dist/tokens.css', import.meta.url), 'utf8')
   const css = await readFile(new URL('../dist/styles.css', import.meta.url), 'utf8')
-  for (const name of ['canvas', 'surface', 'nav-ink', 'ink', 'accent', 'accent-strong', 'accent-soft', 'signal', 'focus', 'table-head', 'code-ink']) assert.match(tokens, new RegExp(`--sui-color-${name}:`))
+  for (const name of ['canvas', 'surface', 'surface-sunken', 'surface-raised', 'nav-ink', 'ink', 'accent', 'accent-strong', 'accent-ink', 'accent-soft', 'signal', 'focus', 'table-head', 'code-ink']) assert.match(tokens, new RegExp(`--sui-color-${name}:`))
+  for (const faction of ['gov', 'gov-map', 'free', 'free-map', 'arc', 'arc-map', 'neutral', 'neutral-map']) assert.match(tokens, new RegExp(`--sui-faction-${faction}:`))
   assert.match(tokens, /\[data-sui-theme="dark"\]/)
   assert.match(tokens, /\[data-sui-site="gdd"\]\[data-sui-theme="light"\]/)
+  assert.match(tokens, /#0D1116/)
+  assert.match(tokens, /#A9D1E3/)
+  assert.match(tokens, /#F4F6F8/)
+  assert.match(tokens, /#2E5B7A/)
+  assert.doesNotMatch(tokens, /#C9A227|#b63c32|#f7f7f4/i)
+  assert.match(css, /\.smd-l-bracket\s*\{/)
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\)/)
   assert.match(css, /@media \(max-width: 767px\)/)
   assert.match(css, /@media \(max-width: 639px\)/)
   assert.match(css, /\.sui-table-viewport \{[^}]*overflow-x: auto/)

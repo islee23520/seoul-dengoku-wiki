@@ -1,4 +1,4 @@
-# 서울전국 초상 작업대 Design System
+# 서울 지하철 왕조 초상 작업대 Design System
 
 ## Current local-first scope override
 
@@ -89,38 +89,38 @@ Ownership: frontend may edit this document and `public/index.html`, `public/port
 
 ## 1. Atmosphere & Identity
 
-A Korean operational portrait workbench: steel navigation, warm paper, restrained rust actions, and a large unmasked checkerboard portrait. The memorable object is the actual PNG with its source and generation receipts next to it, not marketing chrome. The user journey is GitHub login, select a registered identity or upload a recognized sheet, inspect structured source data and generation conditions, explicitly generate once, then inspect the real output and mechanical verdict. Missing or unknown data remains visible as missing or unknown.
+The 서울 지하철 왕조 image workbench puts the original PNG, source and receipts together. Its dark navigation stays fixed in color across themes. Winter-Stone reading surfaces and ice-blue controls distinguish active tasks. Keep the checkerboard visible behind transparent pixels. Show unknown inputs and missing evidence explicitly.
 
 Frontend decision: native HTML/CSS and ES modules in `public/`, consuming shared CSS variables without importing React JSX. No React, Vite, Tailwind, UI package, icon package or webfont installation. Backend uses the agreed Node HTTP TypeScript service and pure source/generator APIs. Backend controls how the existing token CSS is served; frontend must not add a package dependency or alter package configuration to achieve this.
 
 ## 2. Color
 
-Use the existing `--sui-*` tokens under one `data-sui-theme` root; the package defaults remain the authority. Do not invent a `data-sui-site="portal"` shared-package variant. Theme defaults to the existing light baseline, with the same token set supporting dark when selected.
+The portal loads the shared token sheet from `/tools/tokens.css` before `portal.css`. The document starts in light mode. The system option follows the OS, and the light and dark options set `data-sui-theme` on the document root. Switching themes preserves the editor and its selection.
 
-| Role | Token | Light | Dark |
+| Role | Token | Winter-Stone | UE dark |
 |---|---|---|---|
-| Canvas | `--sui-color-canvas` | `#f7f7f4` | `#0B111C` |
-| Surface | `--sui-color-surface` | `#ffffff` | `#141C2A` |
-| Sunken/checker alternate | `--sui-color-surface-sunken` | `#f2f3f5` | `#0E1622` |
-| Navigation | `--sui-color-nav` | `#1a1f2e` | same |
-| Navigation text | `--sui-color-nav-ink-strong` | `#ffffff` | same |
-| Primary text | `--sui-color-ink` | `#27313d` | `#E6EAF0` |
-| Secondary text | `--sui-color-ink-secondary` | `#697586` | `#9AA6B2` |
-| Neutral boundary | `--sui-color-line` | `#d9dee5` | `#2A3548` |
-| Primary action | `--sui-color-accent-strong` | `#8f2d27` | `#C9A227` |
-| Keyboard focus | `--sui-color-focus` | `#8f2d27` | `#C9A227` |
+| Canvas | `--sui-color-canvas` | `#F4F6F8` | `#0D1116` |
+| Surface | `--sui-color-surface` | `#FFFFFF` | `#1A222C` |
+| Inset and checker | `--sui-color-surface-sunken` | `#E9EEF3` | `#141A21` |
+| Dialog | `--sui-color-surface-raised` | `#F8FAFC` | `#222D3A` |
+| Primary text | `--sui-color-ink` | `#141A21` | `#EEF3F8` |
+| Secondary text | `--sui-color-ink-secondary` | `#334150` | `#D0DDE8` |
+| Muted ink | `--sui-color-ink-muted` | `#4A5A6B` | `#BCCAD8` |
+| Panel boundary | `--sui-color-line` | `#CFD8E2` | `#394B5E` |
+| Primary action and keyboard focus | `--sui-color-accent`, `--sui-color-focus` | `#2E5B7A` | `#A9D1E3` |
+| Action text | `--sui-color-accent-ink` | `#FFFFFF` | `#0D1116` |
 
-Primary action text uses surface in light mode and canvas in dark mode. Secondary text in light mode belongs on surface, not canvas (existing contract identifies the canvas contrast gap). On dark surface use secondary, not muted. Status is conveyed by literal text and structure, not red/green inference: mechanical `PASS`, `FAIL`, `NOTRUN`; human `HOLD` only from an explicit human record; absent/unrecognized evidence is `미확인`. No new verdict palette is needed. Selected rows use sunken wash plus visible selection text/check, never an accent edge. Only keyboard focus may use a colored ring.
+The header uses `#141A21` with `#EEF3F8` text and `#A9D1E3` keyboard focus in both themes. Pair the visible selection label with a recessed surface and stronger type. Reserve faction colors for affiliation. Mechanical verdicts use the literal values `PASS`, `FAIL` and `NOTRUN`. Only explicit human records can show `HOLD`. Missing or unrecognized evidence displays as `미확인`.
 
 ## 3. Typography
 
-Body inherits `--sui-font-body`: Pretendard, Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif. No downloads. Hashes, identifiers, schema names and numbers use `--sui-font-mono` (ui-monospace, SFMono-Regular, Menlo, Consolas). No display serif.
+Use Pretendard and Noto Sans KR for body text, Baekya for the workbench title when installed, and JetBrains Mono with tabular figures for identifiers, hashes, dimensions and coordinates. Use the shared system fallbacks without fetching fonts.
 
 | Job | Token/value | Weight | Leading |
 |---|---|---|---|
 | Workbench title | `--sui-type-h3` / 1.15rem | 600 | `--sui-type-h3-leading` / 1.45 |
 | Main heading | `--sui-type-h2` / 1.45rem | 600 | 1.35 |
-| Body and controls | `--sui-type-body` / 1rem | 400 or 600 | 1.75 |
+| Body and controls | `--sui-type-body` / 1rem | 400 or 600 | 1.6 |
 | Compact readable metadata | local `--portal-type-meta` / .875rem | 400 | 1.5 |
 
 The local metadata token is declared here because existing .8rem small text is below the 14px workbench readability floor. Korean text uses keep-all and anywhere wrapping; long source strings never force page overflow. Every heading is functional, one h1 per page, and labels are always visible above inputs.
@@ -166,19 +166,19 @@ Suggested Korean copy: `GitHub으로 로그인`, `인물 선택`, `시트 불러
 
 ## 6. Motion & Interaction
 
-Use shared `--sui-motion-color` (150ms ease-out) for color/background feedback only; reduced motion sets 0ms as existing tokens specify. No entry animations, ambient motion, shimmer, marketing interactions, opacity loops or animated progress. The requested operational scope needs no external motion catalog mechanism.
+Use the shared 150ms transition for control backgrounds and borders. Disable transitions under `prefers-reduced-motion: reduce`. Use a 2px solid `:focus-visible` ring with 2px clearance.
 
 Async actions disable the initiating control immediately and announce their actual state. Keep focus stable during data loading. On rejected upload, retain previous valid data with an explicit non-applied message. On session expiry clear protected DOM, revoke client-owned blob URLs if any, and return to signed-out UI. Superseded selection responses must not replace the current selection. Download/output links point only to owner-authorized server file IDs.
 
 ## 7. Depth & Surface
 
-Borders-only, matching shared UI: neutral 1px `--sui-color-line` boundaries, surface/sunken hierarchy, no shadows, glass, gradients or tinted selected borders. Radii 0, `--sui-radius-sm` 2px and `--sui-radius-md` 4px; image frame is square. No rust left stripe on section titles, even though the legacy document component uses one: the new workbench uses typography and spacing instead. Do not alter shared components to make this local choice.
+Separate panels with 1px hairlines and surface steps. Frame only the current task heading with two opposing 10px corner marks. Keep the image frame square and the remaining corners at 0–2px. The transparency checker is the only patterned background. Avoid shadows and glass effects.
 
 ## 8. Accessibility Constraints & Accepted Debt
 
 WCAG 2.2 AA: 4.5:1 body contrast, visible focus, real labels, 44px targets, all tasks keyboard reachable, source order preserved. Provide skip link to main, Korean document language/title, readable errors, status announcements without reading entire sheets repeatedly. Test keyboard-only editor, screen-reader operator inspecting unknown facts, and low-vision/mobile operator checking PNG and all failure rows. No hidden information dependent on hover; hashes can wrap and full values remain accessible.
 
-No user-accepted accessibility debt is recorded. Outstanding verification is NOTRUN, not accepted debt: desktop/mobile both themes, 200% zoom, long names and unbroken SHA stress, keyboard and screen-reader checks, source/receipt binding, signed-out/loading/invalid-sheet/provider-error/unknown states, and actual PNG transparency. Lane C critique follows real screenshots/interaction evidence; it has not run on this document. Perfection production-browser audits are also NOTRUN because no UI is implemented. Implementation must report real scores/evidence rather than infer them from this contract.
+Check desktop and mobile widths, both themes, 200% zoom, long names and hashes, keyboard and screen-reader navigation, and the binding between source and receipt. Verify signed-out, loading, invalid-sheet, provider-error and unknown states separately. Check transparency with an actual PNG.
 
 ### Backend coordination and release boundaries
 

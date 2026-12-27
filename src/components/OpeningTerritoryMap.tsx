@@ -4,6 +4,7 @@ import { presentationStations } from './stationPresentation'
 import { segmentPointerChoices } from './segmentPointerSelection'
 import HoldingSelectionPanel, { type ConfirmedHoldings, personById as holdingPersonById } from './HoldingSelectionPanel'
 import type { CurrentHegemon, CurrentBase } from '../generated/stateCatalog'
+import { factionColor } from '../factionColor'
 import './OpeningTerritoryMap.css'
 import { titlesAtRank, validateGeographicMap, resolveGeographicTitle, resolveGeographicSelection, geographicTitleColor, geographicPoliticalAffiliation, type GeographicTitles, type GeographicRank } from './geographicTitleMap.mjs'
 
@@ -22,9 +23,7 @@ type TerritoryData = { geography: GeographicTitles; hegemons: Hegemon[]; width: 
 type Underground = { stations: Record<string, Record<string, { platformM: number | null; railM: number | null; floors: string | null; platformType: string | null; exits: number | null; transfers: string[] | null }>> }
 type Box = { x: number; y: number; width: number; height: number }
 
-const colors = ['#b54b4b', '#9b6a34', '#7360a7', '#347b74', '#735377', '#426f99', '#8b7242', '#567b46', '#875b5b', '#2f7584', '#64708a', '#7c5f3f', '#9b525f', '#496b56', '#956f28', '#58649a']
-const unassignedColor = '#8a969b'
-const titleDomainPalette = ['#7a4f9e', '#9e6a2f', '#3d7d8c', '#8c3d5c', '#5a7d2f', '#2f5d7d']
+const unassignedColor = factionColor('중립', 'map')
 const passageLabel = (passage: string) => passage === 'open' ? '통행' : passage === 'checkpoint' ? '검문 통행' : '기록 없음'
 // Opening-day snapshot has no disputes (#651); every segment and station is effectively held by one polity.
 const segmentStatusLabel = (status: string) => controlLabel(status)
@@ -124,7 +123,7 @@ export default function OpeningTerritoryMap() {
     setSegmentChoices([])
   }, [layer, selectedLine, selectedSegmentId, selectedId, selectedStation, selectedLandmark, stateFilter])
 
-  const states = useMemo(() => new Map(data?.states.map((state, index) => [state.id, { ...state, color: colors[index] }]) ?? []), [data])
+  const states = useMemo(() => new Map(data?.states.map(state => [state.id, { ...state, color: factionColor(state.currentHegemon.name, 'map') }]) ?? []), [data])
   useEffect(() => {
     const controller = new AbortController()
     void fetch(`${import.meta.env.BASE_URL}confirmed-person-holdings.json`, { signal: controller.signal })
@@ -143,28 +142,6 @@ export default function OpeningTerritoryMap() {
     for (const holding of holdings?.holdings ?? []) for (const ref of holding.adminRefs) if (!index.has(ref.id)) index.set(ref.id, holding)
     return index
   }, [holdings])
-  const titleRootOf = useMemo(() => {
-    const titles = new Map((holdings?.titles ?? []).map(title => [title.id, title]))
-    return (holding: ConfirmedHoldings['holdings'][number]) => {
-      let title = holding.titleId ? titles.get(holding.titleId) : undefined
-      while (title?.parentTitleId) title = titles.get(title.parentTitleId)
-      return title?.holderPersonId ?? holding.directLiegePersonId ?? holding.holderPersonId
-    }
-  }, [holdings])
-  const titleDomains = useMemo(() => {
-    const domains = new Map<string, { color: string; direct: number; vassal: number }>()
-    for (const holding of holdings?.holdings ?? []) {
-      const count = holding.adminRefs.length + (holding.componentRefs?.length ?? 0)
-      if (!count) continue
-      const root = titleRootOf(holding)
-      const entry = domains.get(root) ?? { color: '', direct: 0, vassal: 0 }
-      if (holding.directLiegePersonId === null) entry.direct += count
-      else entry.vassal += count
-      domains.set(root, entry)
-    }
-    [...domains.keys()].sort().forEach((root, index) => { domains.get(root)!.color = titleDomainPalette[index % titleDomainPalette.length] })
-    return domains
-  }, [holdings, titleRootOf])
   const stations = useMemo(() => presentationStations(data?.stations ?? []), [data])
   const selectableHoldings = useMemo(() => {
     if (!data || !holdings) return []
@@ -191,7 +168,7 @@ export default function OpeningTerritoryMap() {
     const affiliation = geographicPoliticalAffiliation(title, data!.geography, data!.regions)
     if (affiliation.kind === 'unknown') return { name: '정치 관할 미확인', color: unassignedColor }
     const name = affiliation.names[0]
-    return { name, color: data!.hegemons.find((hegemon) => hegemon.name === name)?.color ?? unassignedColor }
+    return { name, color: factionColor(name, 'map') }
   }
   const selectTitle = (id: string | null) => {
     setTitleId(id)
@@ -213,14 +190,14 @@ export default function OpeningTerritoryMap() {
       {layer === 'surface' && titlesAtRank(data.geography, mode === 'titles' ? rank : 'county').map(title => {
         const political = politicalTitle(title)
         const label = `${title.name} · ${mode === 'titles' ? title.holderPersonId ?? '소유 미확인' : political.name}`
-        return <path key={title.id} d={title.path} fillRule="evenodd" className="territory-flat-region" data-title-id={title.id} data-title-rank={title.rank} data-political-affiliation={mode === 'political' ? political.name : undefined} role="button" tabIndex={0} aria-label={label} aria-pressed={titleId === title.id} fill={mode === 'titles' ? geographicTitleColor(title.id, titlesAtRank(data.geography, rank).map(entry => entry.id)) : political.color} fillOpacity={titleId === title.id ? 0.92 : 0.62} stroke="#35434b" strokeWidth="1" vectorEffect="non-scaling-stroke" onClick={() => { if (!dragged.current) selectTitle(title.id) }} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); selectTitle(title.id) } }}><title>{label}</title></path>
+        return <path key={title.id} d={title.path} fillRule="evenodd" className="territory-flat-region" data-title-id={title.id} data-title-rank={title.rank} data-political-affiliation={mode === 'political' ? political.name : undefined} role="button" tabIndex={0} aria-label={label} aria-pressed={titleId === title.id} fill={mode === 'titles' ? geographicTitleColor(title.id, titlesAtRank(data.geography, rank).map(entry => entry.id)) : political.color} fillOpacity={titleId === title.id ? 0.92 : 0.62} stroke="var(--sui-color-nav-hover)" strokeWidth="1" vectorEffect="non-scaling-stroke" onClick={() => { if (!dragged.current) selectTitle(title.id) }} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); selectTitle(title.id) } }}><title>{label}</title></path>
       })}
       {layer === 'surface' && selectedHolding && titlesAtRank(data.geography, 'county').filter(title => title.currentSlots.some(slot => selectedHoldingRegions.has(slot.dongId))).map(title => <path key={`holding-${title.id}`} data-holding-county={title.id} data-holding-id={selectedHolding.id} d={title.path} fill="var(--wiki-text)" fillOpacity="0.15" pointerEvents="none" />)}
       {layer === 'surface' && showRail && displayedRail.map(path => <polyline key={path.id} className="territory-metro-line" data-physical-rail-piece={path.id} points={path.points.map(([east, north]) => toMap(east, north).join(',')).join(' ')} fill="none" stroke="var(--wiki-line)" strokeWidth="2.8" vectorEffect="non-scaling-stroke" pointerEvents="none"><title>서울 시계 안 실측 철도 · {path.mode} · 노선·역 연결 미확인</title></polyline>)}
-      {layer === 'surface' && showLandmarks && data.landmarks.map((site) => <circle key={site.id} cx={site.x} cy={site.y} r="5" fill={states.get(site.holderId)?.color} stroke="#fff" strokeWidth="1.8" vectorEffect="non-scaling-stroke" onClick={() => { setSelectedLandmark(site.id); setSelectedStation(null); setSelectedId(null); setSelectedSegmentId(null); setStateFilter('all'); setDetailOpen(true) }}><title>{site.name} · {site.role}</title></circle>)}
+      {layer === 'surface' && showLandmarks && data.landmarks.map((site) => <circle key={site.id} cx={site.x} cy={site.y} r="5" fill={states.get(site.holderId)?.color} stroke="var(--sui-color-nav-ink-strong)" strokeWidth="1.8" vectorEffect="non-scaling-stroke" onClick={() => { setSelectedLandmark(site.id); setSelectedStation(null); setSelectedId(null); setSelectedSegmentId(null); setStateFilter('all'); setDetailOpen(true) }}><title>{site.name} · {site.role}</title></circle>)}
       {layer === 'underground' && displayedEdges.map((edge) => { const a = stationPoints.get(edge.a), b = stationPoints.get(edge.b); if (!a || !b) return null; return <line key={edge.id} className="territory-underground-segment" data-underground-segment={edge.id} data-control-status={edge.control.status} role="button" tabIndex={0} aria-label={`${a.name}–${b.name} 구간 · ${controlLabel(edge.control.status)}`} x1={a.x} y1={a.y} x2={b.x} y2={b.y} stroke={segmentColor(edge.control)} strokeWidth={selectedSegmentId === edge.id ? '7' : '4'} strokeDasharray={edge.control.status === 'held' ? undefined : '3 4'} vectorEffect="non-scaling-stroke" onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); handlers.current?.selectSegment(edge) } }}><title>{a.name}–{b.name} · {segmentStatusLabel(edge.control.status)}</title></line> })}
-      {layer === 'underground' && showStations && stations.filter((station) => selectedLine === 'all' || station.lineIds.includes(selectedLine)).map((station) => <circle key={station.id} className="territory-station-area" data-station-area={station.id} data-control-status={station.control.status} cx={station.x} cy={station.y} r={station.lineIds.length > 1 ? 5.5 : 3.8} fill={segmentColor(station.control)} stroke="#f4fbff" strokeWidth="1.6" vectorEffect="non-scaling-stroke" onClick={() => { if (!dragged.current) handlers.current?.selectStation(station) }}><title>{station.names.join(' · ')} 역 구역 · {controlLabel(station.control.status)}</title></circle>)}
-      {showStations && stations.filter((station) => (station.lineIds.length > 1 || station.memberIds.length > 1 || data.majorStationIds.includes(station.id)) && (selectedLine === 'all' || station.lineIds.includes(selectedLine))).map((station) => <g key={station.id} className="territory-flat-station" data-station-id={station.id} onClick={() => handlers.current?.selectStation(station)}><circle cx={station.x} cy={station.y} r={station.lineIds.length > 1 ? 6 : 4} fill="#fff" stroke={data.lines[station.lineIds[0]]?.color ?? '#264655'} strokeWidth="2" vectorEffect="non-scaling-stroke" /><title>{station.names.join(' · ')} · {station.lineIds.map((id) => data.lines[id]?.name).join(' · ')}</title></g>)}
+      {layer === 'underground' && showStations && stations.filter((station) => selectedLine === 'all' || station.lineIds.includes(selectedLine)).map((station) => <circle key={station.id} className="territory-station-area" data-station-area={station.id} data-control-status={station.control.status} cx={station.x} cy={station.y} r={station.lineIds.length > 1 ? 5.5 : 3.8} fill={segmentColor(station.control)} stroke="var(--sui-color-nav-ink-strong)" strokeWidth="1.6" vectorEffect="non-scaling-stroke" onClick={() => { if (!dragged.current) handlers.current?.selectStation(station) }}><title>{station.names.join(' · ')} 역 구역 · {controlLabel(station.control.status)}</title></circle>)}
+      {showStations && stations.filter((station) => (station.lineIds.length > 1 || station.memberIds.length > 1 || data.majorStationIds.includes(station.id)) && (selectedLine === 'all' || station.lineIds.includes(selectedLine))).map((station) => <g key={station.id} className="territory-flat-station" data-station-id={station.id} onClick={() => handlers.current?.selectStation(station)}><circle cx={station.x} cy={station.y} r={station.lineIds.length > 1 ? 6 : 4} fill="var(--sui-color-nav-ink-strong)" stroke={data.lines[station.lineIds[0]]?.color ?? 'var(--sui-color-nav)'} strokeWidth="2" vectorEffect="non-scaling-stroke" /><title>{station.names.join(' · ')} · {station.lineIds.map((id) => data.lines[id]?.name).join(' · ')}</title></g>)}
       {layer === 'surface' && mode === 'titles' && holdings && selectableHoldings.filter((holding) => holding.stationRef || holding.facilityRef || holding.landmarkRef).map((holding) => {
         const station = holding.stationRef ? stations.find((entry) => entry.memberIds.includes(holding.stationRef!.stationId) || entry.id === holding.stationRef!.stationId) : holding.facilityRef ? stations.find((entry) => entry.names.includes(holding.facilityRef!.stationName) || entry.memberIds.includes(holding.facilityRef!.stationName)) : null
         const landmark = holding.landmarkRef ? data.landmarks.find((site) => site.id === holding.landmarkRef!.landmarkId) : null
@@ -229,10 +206,10 @@ export default function OpeningTerritoryMap() {
         if (x == null || y == null) return null
         const holder = holdingPersonById(holding.holderPersonId)
         const liege = holding.directLiegePersonId === null ? null : holdingPersonById(holding.directLiegePersonId)
-        return <circle key={holding.id} className="territory-title-holding-marker" data-title-holding-marker={holding.id} data-title-relation={holding.directLiegePersonId === null ? 'direct' : 'vassal'} cx={x} cy={y} r="6.5" stroke="#fff6de" strokeWidth="2" vectorEffect="non-scaling-stroke" onClick={() => { if (dragged.current) return; if (station) handlers.current?.selectStation(station); else if (landmark) { setSelectedLandmark(landmark.id); setSelectedStation(null); setSelectedId(null); setSelectedSegmentId(null); setStateFilter('all'); setDetailOpen(true) } }}><title>{holding.name.ko} · {holder?.name ?? holding.holderPersonId}{liege ? ` · 직속 ${liege.name ?? holding.directLiegePersonId}` : ''}</title></circle>
+        return <circle key={holding.id} className="territory-title-holding-marker" data-title-holding-marker={holding.id} data-title-relation={holding.directLiegePersonId === null ? 'direct' : 'vassal'} cx={x} cy={y} r="6.5" stroke="var(--sui-color-nav-ink-strong)" strokeWidth="2" vectorEffect="non-scaling-stroke" onClick={() => { if (dragged.current) return; if (station) handlers.current?.selectStation(station); else if (landmark) { setSelectedLandmark(landmark.id); setSelectedStation(null); setSelectedId(null); setSelectedSegmentId(null); setStateFilter('all'); setDetailOpen(true) } }}><title>{holding.name.ko} · {holder?.name ?? holding.holderPersonId}{liege ? ` · 직속 ${liege.name ?? holding.directLiegePersonId}` : ''}</title></circle>
       })}
     </>
-  }, [rank, titleId, selectedHolding, selectedHoldingRegions, data, projectToMap, states, stations, stationPoints, displayedEdges, layer, mode, holdings, holdingsByAdminRef, titleRootOf, titleDomains, selectableHoldings, selectedSegmentId, showRail, showStations, showLandmarks, selectedLine, selectedId, stateFilter])
+  }, [rank, titleId, selectedHolding, selectedHoldingRegions, data, projectToMap, states, stations, stationPoints, displayedEdges, layer, mode, holdings, holdingsByAdminRef, selectableHoldings, selectedSegmentId, showRail, showStations, showLandmarks, selectedLine, selectedId, stateFilter])
   if (geographyMissing) return <p role="status" className="wiki-domain-label">서울 지역구의 검증된 지리 자료가 아직 게시되지 않아 지도를 표시하지 않습니다. 행정동·서울 밖 옛 경계로 대신하지 않습니다.</p>
   if (failed) return <p className="wiki-domain-label">영토 지도를 불러오지 못했습니다. 새로고침해 주세요.</p>
   if (!data || !box) return <div className="wiki-loading territory-map-loading">서울 지리 작위 경계를 불러오고 있습니다.</div>
@@ -407,7 +384,7 @@ export default function OpeningTerritoryMap() {
         {selectedLandmarkData && <section><p className="wiki-domain-label">주요 시설</p><h3>{selectedLandmarkData.name}</h3><p>{selectedLandmarkData.role}</p><p>{selectedLandmarkData.detail}</p></section>}
       </aside>}
     </div></div>
-    {mode === 'political' && <div className="territory-legend" aria-label="서울 정치 권역 범례">{[...data.hegemons.map((hegemon) => ({ name: hegemon.name, color: hegemon.color })), { name: '중립', color: unassignedColor }].map((entry) => <span key={entry.name}><span className="territory-legend-swatch" style={{ backgroundColor: entry.color }} /><span>{entry.name}</span></span>)}</div>}
+    {mode === 'political' && <div className="territory-legend" aria-label="서울 정치 권역 범례">{[...data.hegemons.map((hegemon) => ({ name: hegemon.name, color: factionColor(hegemon.name, 'map') })), { name: '중립', color: unassignedColor }].map((entry) => <span key={entry.name}><span className="territory-legend-swatch" style={{ backgroundColor: entry.color }} /><span>{entry.name}</span></span>)}</div>}
     <p className="wiki-domain-label">{data.epoch.label} · {data.attribution} · 지리 작위 경계 {data.geography.spatialDate}{showRail && data.physicalRail ? ` · ${data.physicalRail.attribution}` : ''}</p>
   </section>
 }

@@ -1,41 +1,129 @@
-[data-sui-theme] {
-  --sui-color-canvas: #f7f7f4; --sui-color-surface: #ffffff; --sui-color-surface-sunken: #f2f3f5;
-  --sui-color-nav: #1a1f2e; --sui-color-nav-hover: #2a3045;
-  --sui-color-nav-ink: #b8c4d2; --sui-color-nav-ink-strong: #ffffff;
-  --sui-color-ink: #27313d; --sui-color-ink-secondary: #697586; --sui-color-ink-muted: #697586;
-  --sui-color-line: #d9dee5; --sui-color-focus: #8f2d27;
-  --sui-color-accent: #b63c32; --sui-color-accent-strong: #8f2d27;
-  --sui-color-accent-soft: #fbf4f1; --sui-color-signal: #8f2d27;
-  --sui-color-table-head: #263649; --sui-color-code-bg: #edf5f3; --sui-color-code-ink: #176f65;
-  --sui-space-4: 4px; --sui-space-8: 8px; --sui-space-12: 12px; --sui-space-16: 16px;
-  --sui-space-20: 20px; --sui-space-24: 24px; --sui-space-32: 32px; --sui-space-40: 40px;
-  --sui-space-56: 56px; --sui-space-80: 80px;
-  --sui-type-h1: 2rem; --sui-type-h1-leading: 1.25;
-  --sui-type-h2: 1.45rem; --sui-type-h2-leading: 1.35;
-  --sui-type-h3: 1.15rem; --sui-type-h3-leading: 1.45;
-  --sui-type-body: 1rem; --sui-type-body-leading: 1.75;
-  --sui-type-small: .8rem; --sui-type-small-leading: 1.5;
-  --sui-type-kicker: .75rem; --sui-type-kicker-leading: 1.5;
-  --sui-radius-sm: 2px; --sui-radius-md: 4px;
-  --sui-motion-color: 150ms ease-out;
-  --sui-font-body: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-  --sui-font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --sui-shell-nav-width: 220px; --sui-shell-content-max: 1200px;
+/* @seoul-dengoku/shared-web-ui — Converged Dual-Polarity Design Tokens
+ * Dark: Canonical UE 5.8.4 SmdSlice1Theme baseline
+ * Light: Winter-Stone counterpart (zero warm cream / retired gold / red drift)
+ * Factions: v4 3-Faction + Neutral semantic palette
+ */
+[data-sui-theme],
+[data-sui-theme="light"] {
+  color-scheme: light;
+  --sui-color-canvas: #F4F6F8;
+  --sui-color-surface: #FFFFFF;
+  --sui-color-surface-sunken: #E9EEF3;
+  --sui-color-surface-raised: #F8FAFC;
+  --sui-color-nav: #141A21;
+  --sui-color-nav-hover: #222D3A;
+  --sui-color-nav-ink: #D0DDE8;
+  --sui-color-nav-ink-strong: #EEF3F8;
+  --sui-color-nav-focus: #A9D1E3;
+  --sui-color-ink: #141A21;
+  --sui-color-ink-secondary: #334150;
+  --sui-color-ink-muted: #4A5A6B;
+  --sui-color-line: #CFD8E2;
+  --sui-color-focus: #2E5B7A;
+  --sui-color-accent: #2E5B7A;
+  --sui-color-accent-strong: #234963;
+  --sui-color-accent-ink: #FFFFFF;
+  --sui-color-accent-soft: #E9EEF3;
+  --sui-color-signal: #2E5B7A;
+  --sui-color-danger: #A9504F;
+  --sui-color-table-head: #1A222C;
+  --sui-color-code-bg: #E9EEF3;
+  --sui-color-code-ink: #2E5B7A;
+
+  /* v4 3-Faction & Neutral Semantic Tokens (shared across polarities) */
+  --sui-faction-gov: #4F7294;
+  --sui-faction-gov-map: #426F99;
+  --sui-faction-free: #5F7F55;
+  --sui-faction-free-map: #567B46;
+  --sui-faction-arc: #A9504F;
+  --sui-faction-arc-map: #B54B4B;
+  --sui-faction-neutral: #8C979C;
+  --sui-faction-neutral-map: #8A969B;
+
+  /* 4px Micro-Unit Spacing Scale */
+  --sui-space-4: 4px;
+  --sui-space-8: 8px;
+  --sui-space-12: 12px;
+  --sui-space-16: 16px;
+  --sui-space-20: 20px;
+  --sui-space-24: 24px;
+  --sui-space-32: 32px;
+  --sui-space-40: 40px;
+  --sui-space-48: 48px;
+  --sui-space-56: 56px;
+  --sui-space-80: 80px;
+
+  /* Typography Scale */
+  --sui-type-h1: 2rem;
+  --sui-type-h1-leading: 1.25;
+  --sui-type-h2: 1.45rem;
+  --sui-type-h2-leading: 1.35;
+  --sui-type-h3: 1.15rem;
+  --sui-type-h3-leading: 1.45;
+  --sui-type-body: 1rem;
+  --sui-type-body-leading: 1.75;
+  --sui-type-small: .8rem;
+  --sui-type-small-leading: 1.5;
+  --sui-type-kicker: .75rem;
+  --sui-type-kicker-leading: 1.5;
+  --sui-font-display: "Baekya", "Pretendard", "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  --sui-font-body: "Pretendard", "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  --sui-font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* Structural Geometry & L-Bracket Motif */
+  --sui-radius-none: 0px;
+  --sui-radius-sm: 2px;
+  --sui-radius-md: 2px;
+  --sui-bracket-size: 10px;
+  --sui-bracket-width: 2px;
+
+  /* Composited Motion */
+  --sui-motion-color: 150ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Shell Metrics */
+  --sui-shell-nav-width: 220px;
+  --sui-shell-content-max: 1200px;
 }
+
 [data-sui-theme="dark"] {
-  --sui-color-canvas: #0B111C; --sui-color-surface: #141C2A; --sui-color-surface-sunken: #0E1622;
-  --sui-color-ink: #E6EAF0; --sui-color-ink-secondary: #9AA6B2; --sui-color-ink-muted: #77828F;
-  --sui-color-line: #2A3548; --sui-color-focus: #C9A227;
-  --sui-color-accent: #7FB0D6; --sui-color-accent-strong: #C9A227;
-  --sui-color-accent-soft: #141C2A; --sui-color-signal: #C9A227;
-  --sui-color-table-head: #2A3548; --sui-color-code-bg: #0E1622; --sui-color-code-ink: #C9A227;
+  color-scheme: dark;
+  --sui-color-canvas: #0D1116;
+  --sui-color-surface: #1A222C;
+  --sui-color-surface-sunken: #141A21;
+  --sui-color-surface-raised: #222D3A;
+  --sui-color-nav: #141A21;
+  --sui-color-nav-hover: #222D3A;
+  --sui-color-nav-ink: #D0DDE8;
+  --sui-color-nav-ink-strong: #EEF3F8;
+  --sui-color-nav-focus: #A9D1E3;
+  --sui-color-ink: #EEF3F8;
+  --sui-color-ink-secondary: #D0DDE8;
+  --sui-color-ink-muted: #BCCAD8;
+  --sui-color-line: #394B5E;
+  --sui-color-focus: #A9D1E3;
+  --sui-color-accent: #A9D1E3;
+  --sui-color-accent-strong: #C1DFEC;
+  --sui-color-accent-ink: #0D1116;
+  --sui-color-accent-soft: #141A21;
+  --sui-color-signal: #A9D1E3;
+  --sui-color-danger: #D98280;
+  --sui-color-table-head: #222D3A;
+  --sui-color-code-bg: #141A21;
+  --sui-color-code-ink: #A9D1E3;
 }
+
 [data-sui-site="gdd"][data-sui-theme="light"] {
-  --sui-color-accent: #258b7c; --sui-color-accent-strong: #217c70;
-  --sui-color-accent-soft: #eaf3f1;
+  --sui-color-accent: #2E5B7A;
+  --sui-color-accent-strong: #234963;
+  --sui-color-accent-soft: #E9EEF3;
 }
+
 [data-sui-site="hub"][data-sui-theme="dark"] {
-  --sui-color-accent: #7FB0D6; --sui-color-accent-strong: #C9A227;
-  --sui-color-signal: #C9A227;
+  --sui-color-accent: #A9D1E3;
+  --sui-color-accent-strong: #C1DFEC;
+  --sui-color-signal: #A9D1E3;
 }
-@media (prefers-reduced-motion: reduce) { [data-sui-theme] { --sui-motion-color: 0ms; } }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-sui-theme] { --sui-motion-color: 0ms; }
+}

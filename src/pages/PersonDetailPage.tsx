@@ -228,8 +228,8 @@ export default function PersonDetailPage() {
 
   useEffect(() => {
     if (!summary) return
-    document.title = `${summary.name} | 서울:전국 공식 위키`
-    return () => { document.title = '서울:전국 — 공식 위키' }
+    document.title = `${summary.name} | 서울 지하철 왕조 공식 위키`
+    return () => { document.title = '서울 지하철 왕조 — 공식 위키' }
   }, [summary])
 
   if (!summary || failed) return <Navigate to="/people" replace />
@@ -269,7 +269,7 @@ export function PersonDetailContent({ detail, personId, feedback = null, feedbac
       <nav aria-label="현재 위치" className="wiki-breadcrumbs"><Link to="/">대문</Link><span aria-hidden="true">›</span><Link to="/people">등장인물 전체</Link><span aria-hidden="true">›</span><strong>{detail.name}</strong></nav>
       <header className="wiki-article-header">
         <div>
-          <p className="wiki-domain-label">서울:전국 공식 위키 · 인물</p>
+          <p className="wiki-domain-label">서울 지하철 왕조 공식 위키 · 인물</p>
           <h1>{detail.name}</h1>
           <p>{detail.stateName || '무소속'} · {detail.title}</p>
           {detail.clan ? (

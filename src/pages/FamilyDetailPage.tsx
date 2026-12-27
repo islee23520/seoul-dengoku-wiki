@@ -42,14 +42,14 @@ export default function FamilyDetailPage() {
   return (
     <article className="wiki-page">
       <header className="wiki-header mb-8">
-        <div className="flex gap-4 items-start">
+        <div className="flex flex-wrap gap-4 items-start">
           <div className="flex-1">
             <div className="wiki-meta mb-2"><Link to="/families" className="wiki-link">본관 가문</Link></div>
             <h1>{family.bongwan} {family.surname}씨</h1>
             {family.hanja && <div className="text-xl text-[var(--wiki-muted)] mt-1">{family.hanja}</div>}
           </div>
           {family.crest && (
-            <div className="flex-shrink-0 bg-[var(--wiki-paper)] p-4 border border-[var(--wiki-line)] rounded-lg">
+            <div className="max-w-full bg-table-alt p-4 border border-line rounded-sm">
               <img
                 src={`${import.meta.env.BASE_URL}clan-crests/${family.id}.svg`}
                 alt={`${family.bongwan} ${family.surname}씨 문장`}
@@ -57,7 +57,7 @@ export default function FamilyDetailPage() {
                 width="128" height="128"
               />
               <div className="text-center text-xs text-[var(--wiki-muted)] mt-2">
-                {family.crest.source === 'researched' ? '기록된 문양을 참고해 다시 그린 문장' : '서울전국 가문 문장'}
+                {family.crest.source === 'researched' ? '기록된 문양을 참고해 다시 그린 문장' : '서울 지하철 왕조 가문 문장'}
               </div>
             </div>
           )}
