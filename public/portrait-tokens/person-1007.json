@@ -23,7 +23,16 @@
     "upper": "Plain deep navy high-collared civilian coat over light gray shirt",
     "lower": "light gray wool breeches with buttoned cuffs",
     "footwear": "polished leather oxford shoes",
-    "accessories": "eyeglasses mandatory, not large round lenses"
+    "accessories": "eyeglasses mandatory, not large round lenses",
+    "dressCodeCanon": {
+      "faction": "S06",
+      "votingTier": "T2_MINISTER_CANDIDATE",
+      "sharedOutfitMeshId": "s06_statesman_overcoat_8h_v1",
+      "textureVariantId": "t2_minister_obsidian_charcoal",
+      "referenceLeader": "person-1007",
+      "proportionTarget": "8.0H",
+      "policyDate": "2026-12-28"
+    }
   },
   "style": {
     "styleId": "owner-gender-reference-20261002",

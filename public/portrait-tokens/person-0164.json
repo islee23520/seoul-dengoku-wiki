@@ -13,17 +13,26 @@
   "artProposal": {
     "face": "Adult man with a calm, restrained expression, visible crow's feet and forehead lines",
     "hair": "short side-parted hair combed neatly",
-    "upper": "khaki buttoned wool vest over a long-sleeved collared shirt",
-    "outfit": "khaki buttoned wool vest over a long-sleeved collared shirt",
+    "upper": "대한민국정부 관료 격식 다크차콜 테일러드 정장 코트(단정한 칼라 셔츠)",
+    "outfit": "다크차콜 테일러드 정장 코트·칼라 셔츠·정장 슬랙스·가죽 구두 (정부 투표 계층 관료 정복)",
     "palette": [
-      "khaki",
-      "burgundy",
-      "forest green"
+      "dark charcoal",
+      "ivory",
+      "dark charcoal"
     ],
     "carriedWeapons": "none depicted; no ownership inferred",
-    "lower": "burgundy high-waisted pleated trousers",
-    "footwear": "laced leather walking shoes",
-    "accessories": "brass key ring and a small ledger satchel"
+    "lower": "tailored dark-charcoal formal dress trousers",
+    "footwear": "matte black leather derby dress shoes",
+    "accessories": "brass key ring and a small ledger satchel",
+    "dressCodeCanon": {
+      "faction": "S06",
+      "votingTier": "T3_GOV_OFFICIAL_VOTER",
+      "sharedOutfitMeshId": "s06_statesman_overcoat_8h_v1",
+      "textureVariantId": "t3_official_charcoal_grey",
+      "referenceLeader": "person-1007",
+      "proportionTarget": "8.0H",
+      "policyDate": "2026-12-28"
+    }
   },
   "style": {
     "styleId": "derived-cast-default-20261019",
