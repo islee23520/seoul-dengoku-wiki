@@ -132,7 +132,7 @@ export default function CharacterArtToolPage() {
   const packet = selected && detail ? makeArtSourcePacket(selected, detail) : null
   return <article className="wiki-article" data-wiki-shell="react-official" data-person-id={selected?.id ?? ''}>
     <nav aria-label="현재 위치" className="wiki-breadcrumbs"><Link to="/people">등장인물 전체</Link><span aria-hidden="true">›</span><strong>인물 아트 도구</strong></nav>
-    <header className="wiki-article-header"><div><p className="wiki-domain-label">서울:전국 공식 위키 · 인물</p><h1>인물 아트 도구</h1></div></header>
+    <header className="wiki-article-header"><div><p className="wiki-domain-label">서울 지하철 왕조 공식 위키 · 인물</p><h1>인물 아트 도구</h1></div></header>
     <div className="wiki-prose">
       <StyleDownloadPanel source={originalStyleExport} />
       <label className="people-search"><span>인물 선택</span><select value={selected?.id ?? ''} onChange={(event) => setParams(event.target.value ? { person: event.target.value } : {})}>

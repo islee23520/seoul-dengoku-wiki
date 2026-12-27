@@ -18,7 +18,7 @@ const loadMermaid = () => import('mermaid')
 
 const locale = 'ko' as const
 const text = {
-  breadcrumbs: '현재 위치', home: '대문', world: '세계관', site: '서울:전국 공식 위키', badge: '세계관 문서',
+  breadcrumbs: '현재 위치', home: '대문', world: '세계관', site: '서울 지하철 왕조 공식 위키', badge: '세계관 문서',
   loading: '문서를 불러오고 있습니다.', table: '본문 표', contents: '문서 목차',
   error: '문서를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.',
 } as const
@@ -70,7 +70,7 @@ export default function ArticlePage() {
   useEffect(() => {
     if (!apiDocument) return
     window.document.title = `${apiDocument.title} | ${text.site}`
-    return () => { document.title = '서울:전국 — 공식 위키' }
+    return () => { document.title = '서울 지하철 왕조 — 공식 위키' }
   }, [apiDocument, text.site])
 
   const content = useMemo(() => blocks ? wikiArticleContent(blocks) : [], [blocks])

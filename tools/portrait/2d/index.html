@@ -1,17 +1,85 @@
 <!doctype html>
 <html lang="ko">
 <meta charset="utf-8">
-<title>서울:전국 인물 아트 템플릿</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서울 지하철 왕조 인물 아트 템플릿</title>
 <style>
-body{font:15px/1.5 system-ui,sans-serif;color:#e5e7e5;background:#171c1d;margin:0}
-main{max-width:900px;margin:32px auto;padding:0 24px}h1{font-size:26px}p{color:#b5c3bd}
-.panel{background:#26302f;padding:22px;border:1px solid #50615b;border-radius:8px}
-.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-label{display:block;margin:0 0 14px}select,input{display:block;width:100%;box-sizing:border-box;background:#111817;color:#f6f7f4;border:1px solid #71857b;border-radius:4px;padding:10px;font:inherit}
-button{background:#a8c3ad;color:#16221d;border:0;border-radius:4px;padding:10px 16px;font:inherit;cursor:pointer;margin:0 8px 0 0}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e5ca8c}
-pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f1515;padding:18px;border:1px solid #50615b;border-radius:4px}
+:root {
+  color-scheme: dark;
+  --bg: var(--sui-color-canvas, #0D1116);
+  --panel: var(--sui-color-surface, #1A222C);
+  --panel-deep: var(--sui-color-surface-sunken, #141A21);
+  --raised: var(--sui-color-surface-raised, #222D3A);
+  --line: var(--sui-color-line, #394B5E);
+  --line-bright: #8C979C;
+  --text: var(--sui-color-ink, #EEF3F8);
+  --secondary: var(--sui-color-ink-secondary, #D0DDE8);
+  --accent: var(--sui-color-accent, #A9D1E3);
+  --accent-ink: var(--sui-color-accent-ink, #0D1116);
+  --mono: var(--sui-font-mono, "JetBrains Mono", ui-monospace, Consolas, monospace);
+  font-family: var(--sui-font-body, "Pretendard", "Noto Sans KR", system-ui, sans-serif);
+  font-synthesis: none;
+  accent-color: var(--accent);
+}
+:root[data-sui-theme="light"] {
+  color-scheme: light;
+  --bg: #F4F6F8;
+  --panel: #FFFFFF;
+  --panel-deep: #E9EEF3;
+  --raised: #F8FAFC;
+  --line: #CFD8E2;
+  --line-bright: #4F7294;
+  --text: #141A21;
+  --secondary: #334150;
+  --accent: #2E5B7A;
+  --accent-ink: #FFFFFF;
+}
+* { box-sizing: border-box; }
+body { margin: 0; word-break: keep-all; overflow-wrap: anywhere; font-size: 15px; line-height: 1.6; color: var(--text); background: var(--bg); }
+main { max-width: 900px; margin: 32px auto; padding: 0 24px; }
+.brand { color: var(--accent); font-size: 14px; font-weight: 700; }
+h1 { margin-block: 4px 16px; font: 700 32px/1.25 "Baekya", "Pretendard", "Noto Sans KR", sans-serif; letter-spacing: -.03em; }
+h2 { font-size: 20px; }
+p { max-width: 65ch; color: var(--secondary); word-break: keep-all; }
+.panel { position: relative; background: var(--panel); padding: 24px; border: 1px solid var(--line); }
+.panel::before, .panel::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  box-sizing: border-box;
+  border: solid var(--accent);
+  pointer-events: none;
+}
+.panel::before { inset: -1px auto auto -1px; border-width: 1px 0 0 1px; }
+.panel::after { inset: auto -1px -1px auto; border-width: 0 1px 1px 0; }
+.row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 16px; }
+label { display: block; min-width: 0; color: var(--secondary); }
+select, input, textarea, button {
+  padding: 8px 12px;
+  min-height: 44px;
+  border: 1px solid var(--line-bright);
+  border-radius: 2px;
+  font: inherit;
+  background: var(--panel-deep);
+  color: var(--text);
+  transition: border-color 150ms ease-out;
+}
+select, input, textarea { display: block; width: 100%; margin-top: 4px; }
+button { background: var(--raised); padding-inline: 16px; cursor: pointer; margin: 4px 8px 4px 0; }
+#generate { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+:is(select, input, textarea, button):hover { border-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+pre, textarea, #variantId, #selectedReferenceSha256 { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--panel-deep); padding: 16px; border: 1px solid var(--line); }
+@media (max-width: 640px) {
+  main { padding: 0 16px; }
+  .panel { padding: 16px; }
+  .row { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { select, input, textarea, button { transition: none; } }
 </style>
-<main><h1>인물 아트 템플릿</h1><p>선택한 이미지 화풍을 공유하고 인물별 외관·의복을 분리합니다. 미승인 값은 연구 시안으로만 생성됩니다.</p>
+<main><span class="brand">서울 지하철 왕조</span><h1>인물 아트 템플릿</h1><p>선택한 이미지 화풍을 공유하고 인물별 외관·의복을 분리합니다. 미승인 값은 연구 시안으로만 생성됩니다.</p>
 <div class="panel"><div class="row">
 <label>인물<select id="character"></select></label><label>구도<select id="mode"><option value="portrait">초상</option><option value="full-body">전신</option><option value="turntable">턴테이블</option></select></label>
 <label>얼굴 방식<select id="faceMode"><option value="">명시적으로 선택</option><option value="unique">UNIQUE · 고유 얼굴</option><option value="template">TEMPLATE · 공용 얼굴 변형</option></select></label>

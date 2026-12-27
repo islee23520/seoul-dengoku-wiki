@@ -32,7 +32,7 @@ export default function CategoriesPage() {
           : [{ title: '대문', href: '/' }, { title: '분류' }]}
       />
       <PageHeader
-        kicker="서울:전국 공식 위키 · 분류"
+        kicker="서울 지하철 왕조 공식 위키 · 분류"
         title={selected ? selected.label : '분류'}
         badge={selected ? `${categoryEntityCount(selected) || selected.documents.length}개` : `${categoryIndex.categories.length}개 분류`}
       />

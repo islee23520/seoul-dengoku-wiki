@@ -60,7 +60,7 @@ export default function GeographyPage() {
   const selected = data?.counties.find(county => county.id === selectedId)
   return <article className="wiki-article geography-page" data-wiki-shell="react-official" data-geography-status={data ? 'ready' : error ? 'error' : 'loading'}>
     <nav aria-label="현재 위치" className="wiki-breadcrumbs"><Link to="/">대문</Link><span aria-hidden="true">›</span><strong>서울 관찰 지리</strong></nav>
-    <header className="wiki-article-header"><div><p className="wiki-domain-label">서울:전국 공식 위키 · 관찰 자료</p><h1>서울 관찰 지리</h1></div></header>
+    <header className="wiki-article-header"><div><p className="wiki-domain-label">서울 지하철 왕조 공식 위키 · 관찰 자료</p><h1>서울 관찰 지리</h1></div></header>
     <div className="wiki-prose geography-introduction">
       <p>SGIS 2025년 6월 30일 통계 경계 판본 (sgis-20250630)을 표시합니다. 최신 행정 경계를 뜻하지 않습니다.</p>
       <p>서울 국회의원 지역구 단위로 선택합니다. 행정동 슬롯은 상세 목록으로만 표시합니다. 이 지도는 인물 위치·정치 관할·보유·수여·소유권을 판정하지 않으며, 기존 승인·게시 보류는 유지됩니다.</p>

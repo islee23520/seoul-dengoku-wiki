@@ -31,7 +31,7 @@ export default function StateDetailPage() {
         <strong>{state.name}</strong>
       </nav>
       <header className="wiki-article-header">
-        <div><p className="wiki-domain-label">서울:전국 공식 위키 · 국가</p><h1>{state.name}</h1></div>
+        <div><p className="wiki-domain-label">서울 지하철 왕조 공식 위키 · 국가</p><h1>{state.name}</h1></div>
         <span className="wiki-canon-badge">정본</span>
       </header>
       <dl className="state-detail-grid">

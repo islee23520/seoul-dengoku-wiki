@@ -1,6 +1,6 @@
 const $ = selector => document.querySelector(selector);
 const api = Object.freeze({ assets: './api/assets', jobs: './api/jobs', generate: './api/generate', health: './healthz', catalog: './catalog.json' });
-const allowedFormats = new Set(['glb', 'gltf', 'fbx', 'blend']);
+const allowedFormats = new Set(['fbx', 'blend']);
 
 let assets = [];
 let jobs = [];

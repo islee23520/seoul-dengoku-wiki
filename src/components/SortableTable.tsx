@@ -34,7 +34,7 @@ export default function SortableTable({ headers, rows }: SortableTableProps) {
     if (typeof cell === 'string') return cell
     if (cell.badge) {
       return <span className={`inline-block rounded px-2 py-0.5 text-xs font-semibold ${
-        cell.badge === 'power' ? 'bg-red-50 text-red-700' : cell.badge === 'mid' ? 'bg-amber-50 text-amber-800' : 'bg-green-50 text-green-700'
+        cell.badge === 'power' ? 'bg-accent text-accent-ink' : cell.badge === 'mid' ? 'bg-table-alt text-ink' : 'bg-canvas text-secondary'
       }`}>{cell.text}</span>
     }
     if (cell.link) return <Link to={cell.link} className="font-medium text-accent hover:underline">{cell.text}</Link>
@@ -42,22 +42,22 @@ export default function SortableTable({ headers, rows }: SortableTableProps) {
   }
 
   return (
-    <div className="w-full min-w-0 max-w-full overflow-x-auto rounded border border-gray-200">
-      <table className="min-w-[760px] w-full border-collapse bg-white">
+    <div className="w-full min-w-0 max-w-full overflow-x-auto rounded border border-line">
+      <table className="min-w-[760px] w-full border-collapse bg-surface">
         <thead>
           <tr>
             {headers.map((h, i) => (
               <th
                 key={h}
                 aria-sort={sortCol === i ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}
-                className={`select-none whitespace-nowrap bg-table-header p-0 text-left text-xs font-semibold uppercase tracking-wide text-white ${
+                className={`select-none whitespace-nowrap bg-table-header p-0 text-left text-xs font-semibold uppercase tracking-wide text-sidebar-strong ${
                   sortCol === i ? (sortDir === 'asc' ? 'sorted-asc' : 'sorted-desc') : ''
                 }`}
               >
                 <button
                   type="button"
                   onClick={() => handleSort(i)}
-                  className="flex w-full items-center px-3 py-2.5 text-left hover:bg-gray-700 focus-visible:bg-gray-700"
+                  className="flex w-full items-center px-3 py-2.5 text-left hover:bg-sidebar-bg focus-visible:bg-sidebar-bg"
                 >
                   {h}
                   <span className="ml-1 text-[0.6rem] opacity-60" aria-hidden="true">
@@ -70,7 +70,7 @@ export default function SortableTable({ headers, rows }: SortableTableProps) {
         </thead>
         <tbody>
           {sorted.map((row, ri) => (
-            <tr key={ri} className={`border-b border-gray-200 transition-colors hover:bg-orange-50 ${
+            <tr key={ri} className={`border-b border-line transition-colors hover:bg-line ${
               ri % 2 === 1 ? 'bg-table-alt' : ''
             }`}>
               {row.map((cell, ci) => (

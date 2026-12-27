@@ -102,7 +102,7 @@ export default function FeedbackPage() {
 
   return <article className="wiki-article" data-wiki-shell="react-official">
     <nav aria-label="현재 위치" className="wiki-breadcrumbs"><Link to="/">대문</Link><span aria-hidden="true">›</span><strong>내 제보</strong></nav>
-    <header className="wiki-article-header"><div><p className="wiki-domain-label">서울:전국 공식 위키 · 제보</p><h1>내 제보</h1></div></header>
+    <header className="wiki-article-header"><div><p className="wiki-domain-label">서울 지하철 왕조 공식 위키 · 제보</p><h1>내 제보</h1></div></header>
     <div className="wiki-prose">
       {page.kind === 'loading' && <p role="status">제보 내역을 불러오고 있습니다.</p>}
       {page.kind === 'login' && <section><h2>GitHub 로그인이 필요합니다</h2><p>로그인하면 직접 제출한 제보만 볼 수 있습니다.</p><p><a href="/api/feedback/auth/login">GitHub로 로그인</a></p></section>}

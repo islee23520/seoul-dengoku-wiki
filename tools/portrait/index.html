@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101619">
-  <title>잔선 | 3D 초상 렌더</title>
+  <meta name="theme-color" content="#0D1116">
+  <title>서울 지하철 왕조 | 3D 초상 렌더</title>
   <link rel="stylesheet" href="portrait.css">
   <script type="module" src="portrait-ui.mjs"></script>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="./" aria-label="잔선 3D 초상 렌더 홈"><span class="brand-mark" aria-hidden="true">잔</span><span>잔선</span><span class="brand-divider">/</span><span class="brand-context">PORTRAIT SYSTEM</span></a>
+    <a class="brand" href="./" aria-label="서울 지하철 왕조 3D 초상 렌더 홈"><span class="brand-mark" aria-hidden="true">SMD</span><span>서울 지하철 왕조</span><span class="brand-divider">/</span><span class="brand-context">PORTRAIT SYSTEM</span></a>
     <div class="system-state"><span class="status-light" aria-hidden="true"></span><span id="mode-label">3D 렌더러 확인 중</span></div>
   </header>
 
@@ -38,7 +38,7 @@
 
         <div class="preview-stage" id="preview-stage">
           <div class="frame-guides" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-          <img id="portrait-preview" alt="렌더한 3D 인물 초상" hidden>
+          <img id="portrait-preview" width="512" height="640" alt="렌더한 3D 인물 초상" hidden>
           <div id="preview-empty" class="preview-empty">
             <span class="axis-mark" aria-hidden="true"><i>X</i><i>Y</i><i>Z</i></span>
             <strong>렌더 대기</strong>
@@ -70,7 +70,7 @@
           <fieldset>
             <legend>오브젝트</legend>
             <label class="field" for="asset-select"><span>프리베이크 모델</span><select id="asset-select" name="assetId" required disabled><option value="">목록을 불러오는 중</option></select></label>
-            <p id="asset-empty" class="field-note" hidden>등록된 프리베이크 오브젝트가 없습니다. 서버의 assets 디렉터리에 .glb, .gltf, .fbx 또는 .blend 파일을 등록하세요.</p>
+            <p id="asset-empty" class="field-note" hidden>등록된 프리베이크 오브젝트가 없습니다. 서버의 assets 디렉터리에 .fbx 또는 .blend 파일을 등록하세요.</p>
             <p id="asset-meta" class="field-note">서버에 등록된 실제 3D 파일만 표시합니다.</p>
           </fieldset>
 
@@ -110,6 +110,6 @@
     </section>
   </main>
 
-  <footer><span>잔선 · PREBAKED 3D PORTRAIT</span><span>LOCAL BLENDER / PNG OUTPUT / NO PROVIDER</span></footer>
+  <footer><span>서울 지하철 왕조 · PREBAKED 3D PORTRAIT</span><span>LOCAL BLENDER / PNG OUTPUT / NO PROVIDER</span></footer>
 </body>
 </html>
