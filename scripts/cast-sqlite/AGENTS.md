@@ -1,7 +1,7 @@
 # SQLite 이관 archive 공용 모듈 지침 (은퇴한 경로)
 
 ## OVERVIEW
-**2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다. 현재 저작 정본은 `data/sql`이다. 은퇴한 PostgreSQL typed CLI(`document-cli.mjs`, `*-pg.mjs`), `build.mjs`, `query.mjs`, `verify.mjs`는 2026-12-05 정리로 제거됐다. 이 디렉터리에는 InkOS 어댑터·외부 SQLite 읽기용 공용 모듈만 남아 있으며 현재 저작 수단이 아니다. 삭제된 JSON에서 정본을 재구축하지 않는다.
+**2026-12-05, 리나:** 비공개 호스트의 PostgreSQL 저작은 완전히 은퇴했다. 현재 저작 정본은 `data/sql`이다. 은퇴한 PostgreSQL typed CLI(`document-cli.mjs`, `*-pg.mjs`), `build.mjs`, `query.mjs`, `verify.mjs`는 2026-12-05 정리로 제거됐다. 이 디렉터리에는 외부 SQLite 읽기용 공용 모듈만 남아 있으며 현재 저작 수단이 아니다. 삭제된 JSON에서 정본을 재구축하지 않는다.
 
 ## WHERE TO LOOK
 | 작업 | 위치 | 계약 |

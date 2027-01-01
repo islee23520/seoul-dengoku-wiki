@@ -14,7 +14,7 @@
 | JSON 렌더·검사 | `lore-json-render.mjs`, `lore-json-validate.mjs`, `check-lore-links.mjs` | 원천 schema, anchor, 링크 |
 | 지도·역·지형 | `physical_rail.py`, `bake-regional-terrain.py`, `station-catalog-geography.mjs` | 원천 지리와 공개 투영 구별 |
 | 초상 선택·공개 경계 | `portrait-public-boundary.mjs`, `portrait-source-documents.mjs` | 승인된 선택과 SQLite 이관 읽기 |
-| SQLite 이관·어댑터 공용 모듈 | `cast-sqlite/` | 은퇴한 PG CLI는 제거됨. SQLite 공용 모듈은 하위 지침과 README 우선 |
+| SQLite 이관 공용 모듈 | `cast-sqlite/` | 은퇴한 PG CLI는 제거됨. SQLite 공용 모듈은 하위 지침과 README 우선 |
 | 비공개 문서·증거 DB | `document-store/` | 내부 capability와 고정 identity |
 | 보조 입력 | `fixtures/`, `data/`, `historical-inputs/` | 검사 fixture·행정 자료·보존 입력 구별 |
 
@@ -25,7 +25,7 @@
 - 원천 해시·승인 receipt·현재성·공개 편입은 별도 판단이다. materialize 성공을 승인으로 취급하지 않는다.
 - `historical-inputs/`의 보존 자료를 현재 서울 자료의 자동 대체재로 쓰지 않는다.
 - 공개 사이트는 영어와 한국어로 게시된다. 서울 유일 세계·무협 제거 기준은 루트 `WORLD_BUILDING_GUIDE.md`를 따른다. 과거 원천 보존과 현재 공개 편입을 구분한다.
-- 소유자 결정으로 일반 테스트 스위트와 package-level `npm test`는 제거됐다. 새 테스트 스크립트를 작성하지 않고 기존 데이터 검증 도구와 실제 실행 결과를 사용한다. 별도로 남아 있는 InkOS·어댑터 격리 진입점은 해당 안내를 따르며 일반 빌드·CI로 확대하지 않는다.
+- 소유자 결정으로 일반 테스트 스위트와 package-level `npm test`는 제거됐다. 새 테스트 스크립트를 작성하지 않고 기존 데이터 검증 도구와 실제 실행 결과를 사용한다.
 - Python GIS 도구는 각 파일의 실행·의존성 선언을 확인한다.
 
 ## COMMANDS

@@ -46,7 +46,7 @@ flowchart LR
 |`deploy/`|은퇴한 WSL owner 배포 기록 및 보조 점검 스크립트|Pages 배포는 `.github/workflows/pages.yml`. PG/API compose·Dockerfile은 제거됨|
 |`snapshots/build-inputs/`|고정 외부 입력(atlas-data.js 등)|generate 소비 대상, 재수집 아님|
 |`.omo/`|비공개 작업·증거·editorial/Soul DB|git·공개 산출물에서 제외|
-|`docs/`, `assets/`, `vendor/`|운영 계약·문장 모티프 원본·tgz 의존성 + InkOS 서브모듈|`vendor/seoul-dengoku-inkos`는 격리 사용|
+|`docs/`, `assets/`, `vendor/`|운영 계약·문장 모티프 원본·tgz 의존성·보존 이력|보존 이력은 읽기 전용|
 |`tools/`|seoul-dengoku-tools에서 이관한 위키·인물 소관 도구(2026-11-02): `portal/`(로컬 도구 포털), `local-ai/`, `portrait/`(2D·3D 초상·`character-tool` ARP 리깅), `shared-web-ui/`, `document-renderer/`, `people-cli/`, `cast-cli/`, `people/`, `portrait-template/`|각 패키지는 독립 `package.json`·자체 테스트. 루트 `npm`/vite/tsconfig 범위 밖. 상세는 `tools/AGENTS.md`|
 |`.agents/skills/`|에이전트 스킬(`seoul-cast`, `seoul-character-images`, `mda-framework`)|스킬 본문의 실행 경로는 `tools/` 기준|
 |`gdd/`|seoul-dengoku-gdd(private)를 공개용으로 정리해 통합한 설계 정본(2026-11-02)|라이선스 미확인 경로는 이력에서 제거됨(`gdd/THIRD_PARTY_NOTICES.md` 참조). GDD 저작·빌드는 `gdd/AGENTS.md` 기준|
@@ -61,7 +61,7 @@ SITE_BASE=/ node site/build.mjs                           # data/sql → dist-pa
 SITE_BASE=/ node site/check-site.mjs                      # 링크·언어·산출 검사
 ```
 
-아래는 잔존 React·SQLite 이관·InkOS 관련 명령이며, 현재 공개 정본 편집이나 사이트 빌드가 아니다(2026-12-05 은퇴한 PG·release·seed·API 경로는 제거됨).
+아래는 잔존 React·SQLite 이관 관련 명령이며, 현재 공개 정본 편집이나 사이트 빌드가 아니다(2026-12-05 은퇴한 PG·release·seed·API 경로는 제거됨).
 
 ```bash
 npm ci --ignore-scripts                                  # 루트 설치(postinstall 미실행)
@@ -69,8 +69,6 @@ npm run dev                                              # 잔존 React Vite dev
 npm run check:artifacts                                  # dist/ ↔ artifact-allowlist.json 대조
 node scripts/check-contract.mjs                          # 산출 계약 검사(npm 스크립트 없음 — 직접 실행)
 WIKI_DOCUMENT_DB=/absolute/path/to/migration.sqlite node scripts/lore-json-validate.mjs --strict # 외부 SQLite 이관 진단
-# 어댑터 7파일은 아래 Testing & QA의 삭제 DB 고정경로 의존으로 현재 실행 제한
-node --test scripts/test-inkos.mjs                        # 격리 InkOS pin·CLI 스모크
 ```
 
 테스트 npm 스크립트(`npm test`, `test:parent`, `test:cast-sqlite` 등)는 PR #625에서 제거됐다. 검사·시험은 위처럼 직접 node 실행한다.
@@ -108,9 +106,8 @@ node --test scripts/test-inkos.mjs                        # 격리 InkOS pin·CL
 |`src/documentApi.ts`|문서 fetch controller(요청 검증·경합 가드)|
 |`src/pages/ArticlePage.tsx`, `src/pages/PersonDetailPage.tsx`|기사 본문·공개 인물 상세 대표 화면|
 |`src/components/mapBridge.ts`|Unity 지도 브리지 계약|
-|`scripts/cast-sqlite/db.mjs`|SQLite 이관·어댑터 읽기 도구(PG 전용 reader/CLI는 제거됨)|
+|`scripts/cast-sqlite/db.mjs`|SQLite 이관 읽기 도구(PG 전용 reader/CLI는 제거됨)|
 |`scripts/document-store/`|비공개 문서·receipt·pinned reader|
-|`scripts/inkos-adapter/README.md`|InkOS 후보 전용·읽기 전용 경계|
 |`renders/`|과거 렌더 provenance 기록(`PROVENANCE.md`)|
 |`deploy/call-owner.mjs`, `deploy/check-live-contract.mjs`, `deploy/README.md`|은퇴한 외부 owner 배포 기록(PG/API 배포 설정 파일은 제거됨)|
 |`docs/repo-pg-orm.md`|은퇴한 repo↔PG 계약 역사 기록(관련 코드·마이그레이션·시드는 제거됨)|
@@ -120,16 +117,14 @@ node --test scripts/test-inkos.mjs                        # 격리 InkOS pin·CL
 
 ## Runtime/Tooling Preferences
 
-- **Node:** (은퇴한 `.woodpecker/deploy.yaml`은 Node 26 이미지였다. 현재 Pages 빌드는 `.github/workflows/pages.yml`의 Node 24.) 잔존 SQLite 이관 도구(`node:sqlite` `DatabaseSync`)는 `>=24.15.0`, 격리 InkOS 포크 도구는 `>=22.16.0`을 요구한다. `package.json`에는 `engines`/`packageManager` 필드가 없다.
-- **패키지 매니저:** npm(package-lock). `npm ci --ignore-scripts`가 표준. pnpm은 InkOS 포크 전용 — `npm run inkos:install`이 `npm exec --package=pnpm@10`으로 격리 설치·빌드한다.
-- **InkOS 포크**(`vendor/seoul-dengoku-inkos` 서브모듈)는 별도 작업 디렉터리·별도 프로세스에서만. 공개 정본·비공개 DB를 읽거나 쓰도록 연결하지 않고, 위키 검사·생성·배포 입력에 포함하지 않는다.
+- **Node:** (은퇴한 `.woodpecker/deploy.yaml`은 Node 26 이미지였다. 현재 Pages 빌드는 `.github/workflows/pages.yml`의 Node 24.) 잔존 SQLite 이관 도구(`node:sqlite` `DatabaseSync`)는 `>=24.15.0`을 요구한다. `package.json`에는 `engines`/`packageManager` 필드가 없다.
+- **패키지 매니저:** npm(package-lock). `npm ci --ignore-scripts`가 표준.
 - 로어 schema 검사는 Python `jsonschema` 필요. release lock은 Python `fcntl.flock`(Windows 즉시 실행 단정 금지, exit 73 = `E_RELEASE_LOCKED`). lock은 협조하는 generate/build만 보호하므로 생성 중 dev·직접 tsc/vite reader는 중지한다.
 - build/gate/검사는 MongoDB 없이 동작한다(`db:load`는 별개).
 
 ## Testing & QA
 
 - **테스트 인프라 제거(#625):** vitest·jsdom, npm 테스트 스크립트 전부, GitHub Actions 2종, `deploy/test-*.mjs`가 삭제됐다. 테스트 npm 스크립트·vitest 의존 재추가 금지(postgres 이관 Wave 0 계약). `.woodpecker/ci.yaml`은 2026-11-15에 Pages와 같은 빌드 검사 레인으로 다시 두었다.
-- **잔존 회귀와 실행 한계:** 승인 경계 어댑터 7파일은 남아 있지만 fixture가 `authoring-schema-documents.mjs`에서 제거된 `data/canonical/wiki-cast.sqlite`를 고정경로로 연다. `WIKI_DOCUMENT_DB`만 지정해도 이 의존성은 바뀌지 않는다. 2026-10-31 `node --test --test-concurrency=1 scripts/cast-sqlite/test-inkos-adapter-*.mjs scripts/test-inkos.mjs` 실행은 110개 중 11개 성공·99개 실패했으며 어댑터 fixture에서 `E_DB_OPEN`이 관측됐다. 테스트를 통과시키려고 삭제 DB를 복원하지 않는다. 별도 코드 이관 전에는 checkout 단독 실행 가능한 회귀로 안내하지 않는다. 같은 실행에서 격리 InkOS pin·owner remote·master 설정 검사와 CLI 전달·한국어 프로젝트 초기화 스모크 두 개는 통과했다. 어댑터를 다시 이관·검증할 때는 `io.mjs` 조상 ctime 검사의 병렬 오탐을 피하도록 직렬 실행한다.
 - **품질 장치:** lint·포맷터 없음 — tsc strict + 검사 스크립트(`check-contract.mjs`, `check-links.mjs`, `check-artifact-allowlist.mjs`, `lore-json-validate.mjs` 등). 커버리지 설정 없음.
 - **CI(은퇴·삭제됨, 2026-11-10):** 이전 `.woodpecker/deploy.yaml` 흐름 — `deploy/check-lfs-inputs.mjs` → `npm ci --ignore-scripts` → `deploy/call-owner.mjs`(외부 owner) → `deploy/check-live-contract.mjs --public-edge`.
 - **사전 조건:** 공개 사이트 검사는 `site/build.mjs`와 `site/check-site.mjs`다. `check-links.mjs`·`lore-json-validate`는 일반 Markdown 검사기가 아니라 은퇴한 생성 카탈로그·SQLite 이관 진단이다. Git LFS 입력은 실제 필요한 작업의 계약을 확인한다.
