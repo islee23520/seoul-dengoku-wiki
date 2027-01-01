@@ -44,32 +44,9 @@ The PostgreSQL authoring CLI, release generator, migration/seed scripts, and `/w
 
 The current publication check is `site/build.mjs` followed by `site/check-site.mjs`, as above. `lore-json-validate.mjs` and `check-contract.mjs` are retained migration/legacy tools, not the current site gate.
 
-The former `test:*` npm scripts/workflows were removed by owner decision (2026-10-26). Retained InkOS adapter tests are not the publication gate and currently fail on a deleted hardcoded SQLite dependency.
+The former `test:*` npm scripts/workflows were removed by owner decision (2026-10-26).
 
 ## Character creation tools
-
-### Owner's InkOS fork
-
-`vendor/seoul-dengoku-inkos` is a Git submodule of [the owner's fork](https://github.com/islee23520/seoul-dengoku-inkos), pinned to `3d64cb3b796f0d49c023069840c0b4be54ff97dd` on `master` (the merged Korean support). This keeps third-party code beside the existing vendored packages, outside wiki source and publication inputs. Installation always uses the committed pin, not the latest remote branch.
-
-Requires Node.js >=22.16.0, Git and npm. No global InkOS or pnpm installation is needed:
-
-```sh
-npm run inkos:install                     # initialize pin, pnpm 10 frozen install and build
-npm run inkos -- --help
-npm run inkos -- --version
-```
-
-Create InkOS projects outside the wiki checkout. The wrapper preserves the caller's working directory, including when npm selects this repository using `--prefix`:
-
-```sh
-cd /path/to/separate-writing-directory
-npm --prefix /path/to/seoul-dengoku-wiki run inkos -- init --lang ko
-```
-
-InkOS runs as a separate process. Do not give it database credentials or SQLite migration databases to read or write. It does not participate in wiki generation, approval, publication or deployment. The existing [candidate-only, read-only database adapter](scripts/inkos-adapter/README.md) remains the boundary; this integration does not connect InkOS directly to it or change its approval rules. LLM configuration remains global at `~/.inkos/.env`; never commit credentials. Help, version and project initialization do not require model calls.
-
-Woodpecker explicitly disables recursive submodule cloning for CI and deployment; the runtime Dockerfile copies only the required `vendor/*.tgz` packages, never the InkOS source or build. The former GitHub Actions test workflows are not a current integration gate.
 
 Character creation sheets and portrait generation tools are maintained in [seoul-dengoku-tools](https://github.com/islee23520/seoul-dengoku-tools), not in a sibling checkout required by this wiki. Reference the [character sheet tool](https://github.com/islee23520/seoul-dengoku-tools/tree/main/TOOL/tools/sheet-local) and [portrait generation tools](https://github.com/islee23520/seoul-dengoku-tools/tree/main/TOOL/avatar-gen/portrait) through their remote GitHub URLs. The wiki owns the character canon and published sheets; the tools repository owns their authoring tools.
 

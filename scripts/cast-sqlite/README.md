@@ -18,7 +18,7 @@ DB의 존재, export 성공, 검증 통과, 렌더링 완료, 공개 배포, 게
 
 ## 준비
 
-SQLite 이관·대사 도구에는 Node.js 24.15.0 이상을 사용한다. SQLite 접근은 Node 내장 기능을 이용한다. 일반 SQLite 도구로 닫힌 DB를 읽을 때에는 Node가 필요하지 않다. 이 하위 도구 요구를 전체 프런트엔드·InkOS의 최소 Node 버전과 혼동하지 않는다.
+SQLite 이관·대사 도구에는 Node.js 24.15.0 이상을 사용한다. SQLite 접근은 Node 내장 기능을 이용한다. 일반 SQLite 도구로 닫힌 DB를 읽을 때에는 Node가 필요하지 않다. 이 하위 도구 요구를 전체 프런트엔드의 최소 Node 버전과 혼동하지 않는다.
 
 SQLite 이관·대사 작업에는 해당 캡처의 실제 SQLite 파일과 정확한 식별·해시가 필요하다. 파일이 없거나 열리지 않으면 중단한다. 삭제된 JSON이나 다른 파일로 대체 정본을 만들지 않는다. PG 저작·문서 API는 이 SQLite 파일을 요구하지 않는다.
 
@@ -125,4 +125,4 @@ sqlite3 -readonly -json "$castCopy" "SELECT research_source_id,source_url,access
 
 문서에는 새 테스트 수, 전체 통과, source freshness, 원격 반영 또는 소유자 승인을 만들어 적지 않는다. 최종 보고는 저장 검증, 의미 검토, 생성 완료, 게시 확인, 게임 구현, 승인 상태를 각각 분리한다.
 
-일반 테스트 스위트와 package-level `npm test`는 제거됐다. 별도로 남아 있는 격리 InkOS·어댑터 진입점은 해당 안내를 확인하며 일반 CI·빌드에 편입하거나 삭제된 suite를 복원하지 않는다. 문서 정비 자체는 검사 실행 증거가 아니다.
+일반 테스트 스위트와 package-level `npm test`는 제거됐으며 삭제된 suite를 복원하지 않는다. 문서 정비 자체는 검사 실행 증거가 아니다.

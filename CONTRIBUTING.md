@@ -10,8 +10,6 @@ Use a dedicated branch and a pull request. Merge only when the approved scope in
 
 The current publication check is `site/build.mjs` followed by `site/check-site.mjs`. The former `test:*` npm scripts/workflows were removed by owner decision (2026-10-26). `lore-json-validate.mjs` is a retained migration/legacy tool, not the current site gate. Do not add new test scripts. Keep one-off verification out of the committed tree. Do not bypass missing secrets or provenance checks.
 
-Retained adapter regression files are not self-contained in a default checkout: their fixture/schema reader opens the removed, hardcoded `data/canonical/wiki-cast.sqlite` through `authoring-schema-documents.mjs`. That reader does not honor `WIKI_DOCUMENT_DB`. Do not restore the deleted database or treat those failures as validation of current production behavior.
-
 ## Historical person sheets
 
 The following describes the retired PostgreSQL generation path (retired and code removed 2026-12-05). It is kept as a record of how sealed history was handled; it is not a current authoring procedure.

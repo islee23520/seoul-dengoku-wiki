@@ -4,8 +4,6 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "inkos:install": "node scripts/inkos-install.mjs",
-    "inkos": "node scripts/inkos.mjs",
     "dev": "vite",
     "build:showcase": "node scripts/build-showcase.mjs",
     "preview": "vite preview",
